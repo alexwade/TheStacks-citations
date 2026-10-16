@@ -1,5 +1,34 @@
 # Data citations for The Stacks
 
+Finds out who cites publications in The Stacks, and shows it on the page.
+
+Arcadia Science (`10.57844`) and Radial (`10.82153`) register their DOIs with
+DataCite, which records that a publication exists but not who went on to cite
+it. No single index answers that: OpenAlex and OpenCitations read parsed
+reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
+Count Data Citation Corpus text-mines data mentions, and Google Scholar sees
+things none of them do but has no API. Of the 104 distinct citation edges
+currently held, **64 are reported by exactly one source** — so this harvests
+all of them, keeps
+one deduplicated store with provenance per source, and publishes a static JSON
+feed that a small JavaScript widget renders as *"Show citing publications"* on
+a Stacks page.
+
+Two problems get most of the attention here. **Counting DOIs is not counting
+works** — one paper can be cited as a bioRxiv preprint, a journal article and
+three eLife reviewed-preprint versions, and one Radial work can be cited under
+any of its version DOIs — so edges are clustered into works before anything is
+counted or displayed. And **a zero is ambiguous**: a source reporting nothing
+new looks identical to a source that has silently broken, so provenance,
+per-source health and the raw-versus-clustered counts are all kept separate and
+reported separately.
+
+Day to day it is meant to run itself. `poller.py` is the cron entry point: it
+checks DataCite for newly registered publications, polls only the sources whose
+turn has come — each on an interval that contracts when it yields and expands
+when it does not — and posts a summary to Slack. It invokes no model, so a
+quiet week costs nothing. (No cron entry is installed yet; see *Not done yet*.)
+
 Three tiers, each independently runnable:
 
 ```
