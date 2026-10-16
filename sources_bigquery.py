@@ -22,11 +22,20 @@ discovered rather than guessed:  `python3 sources_bigquery.py --discover`
 lists candidate tables and writes the match to bq_table.txt.
 
 Needs: brew install --cask google-cloud-sdk
-       gcloud auth login && gcloud config set project YOUR_PROJECT
-(The query is billed to YOUR_PROJECT; BigQuery's 1 TB/month free tier covers
-this comfortably — the prefix filters scan a small fraction of the table.)
+       gcloud auth login
+       BQ_BILLING_PROJECT=<your project id> in .env
+
+The query is billed to BQ_BILLING_PROJECT, not to the public project hosting
+the data. That is passed explicitly on every bq call rather than left to
+`gcloud config set project`: ambient gcloud state is invisible at the call
+site, shared with every other tool on the machine, and a wrong value bills a
+project you did not intend without anything in this repo looking different.
+BigQuery's 1 TB/month free tier covers this comfortably — the prefix filter
+scans ~474 MB per query.
 """
 import json, os, re, subprocess, sys
+
+from config import env, require
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE_FILE = os.path.join(HERE, "bq_table.txt")
@@ -39,8 +48,17 @@ KNOWN_DATASETS = ["make_data_count"]
 PREFIXES = ("10.57844", "10.82153")          # Arcadia, Radial
 
 def _bq(args, timeout=180):
+    """Run bq with the billing project pinned explicitly.
+
+    --project_id is prepended as a global flag (bq requires globals before the
+    subcommand). Discovery can run without it; anything that costs money
+    cannot, which is what require() enforces at the call site.
+    """
+    proj = env("BQ_BILLING_PROJECT")
+    pre = [f"--project_id={proj}"] if proj else []
     try:
-        p = subprocess.run(["bq"] + args, capture_output=True, text=True, timeout=timeout)
+        p = subprocess.run(["bq"] + pre + args, capture_output=True, text=True,
+                           timeout=timeout)
         return p.returncode, p.stdout, p.stderr
     except FileNotFoundError:
         return 127, "", "bq CLI not found — brew install --cask google-cloud-sdk"
@@ -130,6 +148,11 @@ def discover():
     return found
 
 def table():
+    """BQ_TABLE in .env wins; bq_table.txt remains as a fallback so an existing
+    checkout keeps working without an edit."""
+    t = env("BQ_TABLE")
+    if t:
+        return t
     if os.path.exists(TABLE_FILE):
         t = open(TABLE_FILE).read().strip()
         if t and not t.startswith("#"):
@@ -138,9 +161,12 @@ def table():
 
 def fetch(prefixes=PREFIXES, dry_run=False):
     """Return (cited, citing, source_ref) triples for our prefixes."""
+    require("BQ_BILLING_PROJECT",
+            "the GCP project id queries are billed to, e.g. asteraradial")
     tbl = table()
     if not tbl:
-        raise RuntimeError(f"no table configured — run `python3 {os.path.basename(__file__)} --discover`")
+        raise RuntimeError(f"no table configured — set BQ_TABLE in .env or run "
+                           f"`python3 {os.path.basename(__file__)} --discover`")
     where = " OR ".join(f'STARTS_WITH(LOWER(dataset_id), "{p}")' for p in prefixes)
     sql = f"""
         SELECT LOWER(dataset_id)      AS cited,

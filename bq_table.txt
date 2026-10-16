@@ -1,1 +1,3 @@
+# Superseded by BQ_TABLE in .env — kept as a fallback for existing checkouts.
+# Discover with: python3 sources_bigquery.py --discover
 ds-open-datasets.make_data_count.data_citations_latest

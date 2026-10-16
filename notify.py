@@ -28,21 +28,11 @@ API_SOURCES = ["openalex", "opencitations", "europepmc", "datacite-events",
 
 
 def load_env(path=None):
-    """Minimal .env reader — avoids a python-dotenv dependency for two keys."""
-    env = {}
-    path = path or os.path.join(HERE, ".env")
-    if os.path.exists(path):
-        for line in open(path):
-            line = line.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            k, v = line.split("=", 1)
-            env[k.strip()] = v.strip().strip('"').strip("'")
-    # a real environment variable wins over the file
-    for k in ("SLACK_WEBHOOK_URL", "SLACK_ENABLED"):
-        if os.environ.get(k):
-            env[k] = os.environ[k]
-    return env
+    """Kept as a thin alias so callers (and tests) that passed an explicit path
+    still work; the parsing itself lives in config.py now that three modules
+    read .env."""
+    import config
+    return config.load(path, refresh=path is not None)
 
 
 def summary_rows(con, only=None):

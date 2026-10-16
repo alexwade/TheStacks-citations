@@ -30,6 +30,28 @@ it has not already resolved (`--refresh` overrides). `cluster.py` must run
 before `export.py` — export reads `work_cluster`, and a stale clustering
 publishes new edges un-deduplicated.
 
+## Configuration
+
+Everything that varies by machine or is secret lives in `.env` (gitignored);
+`.env.example` is the template. A real environment variable of the same name
+always overrides the file, so a one-off needs no edit:
+
+```bash
+BQ_BILLING_PROJECT=other-project python3 harvest.py data-citation-corpus
+python3 config.py            # show what is loaded, secrets redacted
+```
+
+| key | what it does |
+| --- | --- |
+| `SLACK_WEBHOOK_URL` | Incoming Webhook for harvest summaries. **Secret** — Slack scans for leaked URLs and revokes them |
+| `SLACK_ENABLED` | `0` mutes posting without removing the URL |
+| `BQ_BILLING_PROJECT` | GCP project the corpus queries are billed to (`asteraradial`) |
+| `BQ_TABLE` | Fully-qualified corpus table; falls back to `bq_table.txt` |
+
+`config.py` is the only module that parses `.env`. `require()` fails with a
+message naming the file and the fix, and never includes the value — a
+half-configured webhook must not end up in a log.
+
 ## Tier 1 — harvest
 
 Sources are adapters returning `(cited, citing, source_ref)`; the store handles
@@ -271,10 +293,15 @@ ds-open-datasets.make_data_count.data_citations_latest
 ```
 
 8.7M rows / ~700 MB, refreshed monthly from `ds-make-data-count.public`, CC0,
-US region. Needs `gcloud auth login` and a billing project — queries are billed
-to **yours**, not to the public project that hosts the data. Our prefix filter
-scans **474 MB per query**, so BigQuery's 1 TB/month free tier covers roughly
-2,100 runs; the poller asks for it every 14–90 days.
+US region. Needs `gcloud auth login` and `BQ_BILLING_PROJECT` in `.env` —
+queries are billed to **yours**, not to the public project that hosts the data.
+Our prefix filter scans **474 MB per query**, so BigQuery's 1 TB/month free
+tier covers roughly 2,100 runs; the poller asks for it every 14–90 days.
+
+The project id is passed to every `bq` call explicitly rather than left to
+`gcloud config set project`. Ambient gcloud state is invisible at the call
+site, shared with every other tool on the machine, and a wrong value bills a
+project you did not intend while nothing in the repo looks any different.
 
 ```bash
 python3 sources_bigquery.py --discover   # find the table, print its schema
@@ -616,6 +643,7 @@ is not in the code. `serve.py` is the same server with `no-store` set.
 | `harvest.py` | Tier 1, source adapters |
 | `enrich.py` | Tier 2, Crossref + DataCite |
 | `cluster.py` | Version clustering → `work_cluster` |
+| `config.py` | Reads `.env` — the only place that does |
 | `notify.py` | Slack harvest summaries (Incoming Webhook) |
 | `poller.py` | The bot: adaptive scheduling, seed-first, no model |
 | `run_poller.sh` | Cron wrapper (logging, PATH, rotation) |
