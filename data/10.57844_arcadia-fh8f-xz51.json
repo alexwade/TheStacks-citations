@@ -1,0 +1,60 @@
+{
+ "doi": "10.57844/arcadia-fh8f-xz51",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-fh8f-xz51"
+ ],
+ "citations": [
+  {
+   "doi": "10.1038/s41467-026-68562-6",
+   "title": "Breaking the cell wall for efficient DNA delivery to diatoms",
+   "container": "Nature Communications",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Walker",
+     "given": "E. J. L.",
+     "orcid": "0000-0002-1353-3899"
+    },
+    {
+     "family": "Pampuch",
+     "given": "M.",
+     "orcid": "0000-0003-4912-1439"
+    },
+    {
+     "family": "Deng",
+     "given": "L.",
+     "orcid": ""
+    },
+    {
+     "family": "Li",
+     "given": "Y.",
+     "orcid": ""
+    },
+    {
+     "family": "Tran",
+     "given": "G.",
+     "orcid": ""
+    },
+    {
+     "family": "Mock",
+     "given": "T.",
+     "orcid": "0000-0001-9604-0362"
+    },
+    {
+     "family": "Karas",
+     "given": "B. J.",
+     "orcid": "0000-0002-1199-4245"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41467-026-68562-6",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

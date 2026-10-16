@@ -1,0 +1,230 @@
+{
+ "doi": "10.57844/arcadia-jfbp-7p11",
+ "count": 6,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-jfbp-7p11"
+ ],
+ "citations": [
+  {
+   "doi": "10.3389/fbinf.2026.1891949",
+   "title": "A machine learning framework for interpreting phylogenetic tree patterns in interkingdom horizontal gene transfer",
+   "container": "Frontiers in Bioinformatics",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Aguirre-Carvajal",
+     "given": "Kevin",
+     "orcid": ""
+    },
+    {
+     "family": "Munteanu",
+     "given": "Cristian R.",
+     "orcid": ""
+    },
+    {
+     "family": "Armijos-Jaramillo",
+     "given": "Vinicio",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.3389/fbinf.2026.1891949",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": [
+    "10.64898/2026.05.21.726852"
+   ]
+  },
+  {
+   "doi": "10.1007/s11274-026-05118-2",
+   "title": "Horizontal gene transfer in Saccharomyces cerevisiae and other Saccharomycotina yeasts: a review",
+   "container": "World Journal of Microbiology and Biotechnology",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Grassi",
+     "given": "Arianna",
+     "orcid": ""
+    },
+    {
+     "family": "Rogo",
+     "given": "Ugo",
+     "orcid": ""
+    },
+    {
+     "family": "Fambrini",
+     "given": "Marco",
+     "orcid": "0000-0003-3665-3954"
+    },
+    {
+     "family": "Pugliesi",
+     "given": "Claudio",
+     "orcid": ""
+    },
+    {
+     "family": "Agnolucci",
+     "given": "Monica",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1007/s11274-026-05118-2",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.04.14.718449",
+   "title": "The pangenome of Aspergillus fumigatus highlights the dynamics of gene gain-loss over evolutionary timescales in a human fungal pathogen",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Chown",
+     "given": "Harry",
+     "orcid": "0000-0002-5331-4711"
+    },
+    {
+     "family": "Rhodes",
+     "given": "Johanna",
+     "orcid": "0000-0002-1338-7860"
+    },
+    {
+     "family": "Fisher",
+     "given": "Matthew C.",
+     "orcid": "0000-0002-1862-6402"
+    },
+    {
+     "family": "Bromley",
+     "given": "Michael J.",
+     "orcid": "0000-0002-7611-0201"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.04.14.718449",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1093/molbev/msaf107",
+   "title": "Multiple Horizontal Transfers of Immune Genes Between Distantly Related Teleost Fishes",
+   "container": "Molecular Biology and Evolution",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Policarpo",
+     "given": "Maxime",
+     "orcid": "0000-0001-8057-7800"
+    },
+    {
+     "family": "Salzburger",
+     "given": "Walter",
+     "orcid": "0000-0002-9988-1674"
+    },
+    {
+     "family": "Maumus",
+     "given": "Florian",
+     "orcid": "0000-0001-7325-0527"
+    },
+    {
+     "family": "Gilbert",
+     "given": "Clément",
+     "orcid": "0000-0002-2131-7467"
+    }
+   ],
+   "url": "https://doi.org/10.1093/molbev/msaf107",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1016/j.microb.2025.100282",
+   "title": "Nocardia nepalensis sp. nov., a novel actinobacterium isolated from forest soil in Pokhara, Nepal",
+   "container": "The Microbe",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Aryal",
+     "given": "Sagar",
+     "orcid": ""
+    },
+    {
+     "family": "Neupane",
+     "given": "Laxmi",
+     "orcid": ""
+    },
+    {
+     "family": "Adhikari",
+     "given": "Rameshwar",
+     "orcid": ""
+    },
+    {
+     "family": "Regmi",
+     "given": "Balmukunda",
+     "orcid": ""
+    },
+    {
+     "family": "Joshi",
+     "given": "Dev Raj",
+     "orcid": "0000-0003-4698-6322"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.microb.2025.100282",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1101/2024.12.17.628919",
+   "title": "Strong evidence for multiple horizontal transfers of immune genes between teleost fishes",
+   "container": "bioRxiv",
+   "year": 2024,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Policarpo",
+     "given": "Maxime",
+     "orcid": "0000-0001-8057-7800"
+    },
+    {
+     "family": "Salzburger",
+     "given": "Walter",
+     "orcid": "0000-0002-9988-1674"
+    },
+    {
+     "family": "Maumus",
+     "given": "Florian",
+     "orcid": "0000-0001-7325-0527"
+    },
+    {
+     "family": "Gilbert",
+     "given": "Clément",
+     "orcid": "0000-0002-2131-7467"
+    }
+   ],
+   "url": "https://doi.org/10.1101/2024.12.17.628919",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  }
+ ]
+}

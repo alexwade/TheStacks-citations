@@ -1,0 +1,57 @@
+{
+ "doi": "10.82153/jkxj-tw08",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.82153/ettm-xg90",
+  "10.82153/jkxj-tw08",
+  "10.82153/jkxj-tw08.3",
+  "10.82153/nptr-qp17"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.08.26.747373",
+   "title": "WaterFlow: Prediction of Ordered Water Molecule Positions on Protein Structures",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Srivastava",
+     "given": "Vratin",
+     "orcid": "0000-0001-9341-2570"
+    },
+    {
+     "family": "Mai",
+     "given": "Huanghao",
+     "orcid": "0000-0003-2278-0768"
+    },
+    {
+     "family": "Collins",
+     "given": "Marcus",
+     "orcid": "0000-0002-2342-8056"
+    },
+    {
+     "family": "Holton",
+     "given": "James",
+     "orcid": "0000-0002-0596-0137"
+    },
+    {
+     "family": "Wall",
+     "given": "Michael",
+     "orcid": "0000-0003-1000-688X"
+    },
+    {
+     "family": "Wankowicz",
+     "given": "Stephanie A.",
+     "orcid": "0000-0002-4225-7459"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.08.26.747373",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

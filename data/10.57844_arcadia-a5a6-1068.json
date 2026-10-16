@@ -1,0 +1,832 @@
+{
+ "doi": "10.57844/arcadia-a5a6-1068",
+ "count": 24,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-a5a6-1068"
+ ],
+ "citations": [
+  {
+   "doi": "10.1021/acs.biochem.6c00170",
+   "title": "A Systematic Analysis of Lipid–Protein Interactions in the Protein Data Bank",
+   "container": "Biochemistry",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Puri",
+     "given": "Nandita",
+     "orcid": ""
+    },
+    {
+     "family": "McShan",
+     "given": "Andrew C.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1021/acs.biochem.6c00170",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.02.27.708593",
+   "title": "Explainable AI for end-to-end pathogen target discovery and molecular design",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Jiménez-Castro",
+     "given": "Lucía",
+     "orcid": "0009-0003-5189-4913"
+    },
+    {
+     "family": "Fernández-Ortuño",
+     "given": "Dolores",
+     "orcid": "0000-0002-3134-3095"
+    },
+    {
+     "family": "Pérez-García",
+     "given": "Alejandro",
+     "orcid": "0000-0002-1065-0360"
+    },
+    {
+     "family": "Polonio",
+     "given": "Álvaro",
+     "orcid": "0000-0002-4977-9305"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.02.27.708593",
+   "sources": [
+    "google-scholar",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1111/pbi.70526",
+   "title": "LUCID: An Integrative Approach for Target Discovery and dsRNA Design in Plant Fungal Pathogens",
+   "container": "Plant Biotechnology Journal",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Jiménez‐Castro",
+     "given": "Lucía",
+     "orcid": "0009-0003-5189-4913"
+    },
+    {
+     "family": "López‐Laguna",
+     "given": "Alba",
+     "orcid": "0009-0002-1158-8885"
+    },
+    {
+     "family": "Férnandez‐Ortuño",
+     "given": "Dolores",
+     "orcid": "0000-0002-3134-3095"
+    },
+    {
+     "family": "Pérez‐García",
+     "given": "Alejandro",
+     "orcid": "0000-0002-1065-0360"
+    },
+    {
+     "family": "Polonio",
+     "given": "Álvaro",
+     "orcid": "0000-0002-4977-9305"
+    }
+   ],
+   "url": "https://doi.org/10.1111/pbi.70526",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.21203/rs.3.rs-9286338/v1",
+   "title": "Redefining bacterial Wzy polymerase families via three-dimensional structure-based clustering",
+   "container": "Research Square",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Kenyon",
+     "given": "Johanna",
+     "orcid": "0000-0002-1487-6105"
+    },
+    {
+     "family": "Stanton",
+     "given": "Thomas",
+     "orcid": ""
+    },
+    {
+     "family": "Ulacco",
+     "given": "Liam",
+     "orcid": ""
+    },
+    {
+     "family": "Hall",
+     "given": "Ruth",
+     "orcid": "0000-0003-2062-3312"
+    },
+    {
+     "family": "Wyres",
+     "given": "Kelly",
+     "orcid": "0000-0002-4033-6639"
+    }
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-9286338/v1",
+   "sources": [
+    "data-citation-corpus",
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1021/acs.jcim.6c01457",
+   "title": "The LiPP Benchmark Set for Modeling Lipid–Protein Complexes: Comparison of Co-Folding and Docking Methods",
+   "container": "Journal of Chemical Information and Modeling",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Yang",
+     "given": "Li-Yen",
+     "orcid": ""
+    },
+    {
+     "family": "Gupta",
+     "given": "Shreyas",
+     "orcid": "0009-0004-0909-1807"
+    },
+    {
+     "family": "Mullininx",
+     "given": "Lauren N.",
+     "orcid": ""
+    },
+    {
+     "family": "McShan",
+     "given": "Andrew C.",
+     "orcid": "0000-0002-3212-9867"
+    }
+   ],
+   "url": "https://doi.org/10.1021/acs.jcim.6c01457",
+   "sources": [
+    "europepmc",
+    "google-scholar",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-prc5-56p7",
+   "title": "Assembling and annotating an Asgard archaea and giant virus dataset of over 840,000 proteins",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Goldstein",
+     "given": "Stephen A.",
+     "orcid": "0000-0002-9397-1097"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-archaea-giant-virus-protein-annotation",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1093/molbev/msaf136",
+   "title": "Exploring Large Protein Sequence Space through Homology- and Representation-based Hierarchical Clustering",
+   "container": "Molecular Biology and Evolution",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Chen",
+     "given": "John Z",
+     "orcid": "0000-0002-2628-5820"
+    },
+    {
+     "family": "Gall",
+     "given": "Barnabas",
+     "orcid": "0009-0003-3182-9911"
+    },
+    {
+     "family": "Pulsford",
+     "given": "Sacha B",
+     "orcid": "0000-0001-9179-9214"
+    },
+    {
+     "family": "Tokuriki",
+     "given": "Nobuhiko",
+     "orcid": "0000-0002-8235-1829"
+    },
+    {
+     "family": "Jackson",
+     "given": "Colin J",
+     "orcid": "0000-0001-6150-3822"
+    }
+   ],
+   "url": "https://doi.org/10.1093/molbev/msaf136",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "google-scholar",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.1101/2024.11.13.623527"
+   ]
+  },
+  {
+   "doi": "10.57844/arcadia-77d4-1c5d",
+   "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-protease-inhibitor-target-prediction",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-bp0f-v1xx",
+   "title": "Modeling human monogenic diseases using the choanoflagellate Salpingoeca rosetta",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases-salpingoeca-rosetta",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1101/2025.08.13.669380",
+   "title": "PLM-ICE: A Protein Language Model-Based Approach for Prediction of Ice-Nucleating and Antifreeze Proteins",
+   "container": "bioRxiv",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Ullah",
+     "given": "Fawad",
+     "orcid": "0009-0008-5053-4816"
+    },
+    {
+     "family": "Pratyush",
+     "given": "Pawel",
+     "orcid": ""
+    },
+    {
+     "family": "Dukka",
+     "given": "KC",
+     "orcid": ""
+    },
+    {
+     "family": "Techtmann",
+     "given": "Stephen",
+     "orcid": "0000-0002-8702-9329"
+    }
+   ],
+   "url": "https://doi.org/10.1101/2025.08.13.669380",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1016/j.ijbiomac.2025.140113",
+   "title": "Polysaccharide degradation in an Antarctic bacterium: Discovery of glycoside hydrolases from remote regions of the sequence space",
+   "container": "International Journal of Biological Macromolecules",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Orlando",
+     "given": "Marco",
+     "orcid": ""
+    },
+    {
+     "family": "Marchetti",
+     "given": "Alessandro",
+     "orcid": ""
+    },
+    {
+     "family": "Bombardi",
+     "given": "Luca",
+     "orcid": ""
+    },
+    {
+     "family": "Lotti",
+     "given": "Marina",
+     "orcid": ""
+    },
+    {
+     "family": "Fusco",
+     "given": "Salvatore",
+     "orcid": ""
+    },
+    {
+     "family": "Mangiagalli",
+     "given": "Marco",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.ijbiomac.2025.140113",
+   "sources": [
+    "data-citation-corpus"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-a757-3651",
+   "title": "Structure-based protein clustering sometimes, but not always, provides insight into protein function",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-pc-validation-dck",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-cae9-96c4",
+   "title": "A strategy to validate protein function predictions in vitro",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Wood",
+     "given": "Harper",
+     "orcid": "0009-0006-0277-1855"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-how-to-validate-proteincartography",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-9768-f6c5",
+   "title": "A structurally divergent actin conserved in fungi has no association with specific traits",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Morin",
+     "given": "Manon",
+     "orcid": "0000-0003-2158-0473"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/negative-data-divergent-fungal-actins",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-a7cb-9f5c",
+   "title": "Exploring the actin family: A case study for ProteinCartography",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-actin-structural-clustering",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-74ad-345f",
+   "title": "How can we biochemically validate protein function predictions with the Ras GTPase family?",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Wood",
+     "given": "Harper",
+     "orcid": "0009-0006-0277-1855"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-rasgtpase-proteincartography",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-1e5d-e272",
+   "title": "How can we biochemically validate protein function predictions with the deoxycytidine kinase family?",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Wood",
+     "given": "Harper",
+     "orcid": "0009-0006-0277-1855"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-dck-proteincartography",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-14b2-6f27",
+   "title": "Identification of capsid-like proteins in venomous and parasitic animals",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Poskanzer",
+     "given": "Kira E.",
+     "orcid": "0000-0003-4830-8891"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-venom-capsids",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1016/j.crstbi.2024.100139",
+   "title": "Structural and functional profile of phytases across the domains of life",
+   "container": "Current Research in Structural Biology",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Scott",
+     "given": "Benjamin M.",
+     "orcid": "0000-0003-4782-7139"
+    },
+    {
+     "family": "Koh",
+     "given": "Kevin",
+     "orcid": ""
+    },
+    {
+     "family": "Rix",
+     "given": "Gregory D.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.crstbi.2024.100139",
+   "sources": [
+    "google-scholar",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-vw5e-2670",
+   "title": "Comparing gene expression across species based on protein structure",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Gehring",
+     "given": "Jase",
+     "orcid": "0000-0002-3894-9495"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-structure-based-expression-comparison",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-ac10-23e7",
+   "title": "Discovering shared protein structure signatures connected to polyphosphate accumulation in diverse bacteria",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-ppk1-homology",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-6ec1-0c09",
+   "title": "How can we identify the common molecular signatures underlying polyphosphate accumulation?",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Neal",
+     "given": "Jasmine",
+     "orcid": ""
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-polyphosphate-discovery",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-8c5c-e47c",
+   "title": "Icebox is a science-sharing strategy designed to encourage risk-taking",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-icebox-lessons",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.37099/mtu.dc.etdr/1925",
+   "title": "COMPUTATIONAL TOOLS FOR PROTEIN CLASSIFICATION IN METAGENOMES",
+   "container": "Michigan Technological University",
+   "year": null,
+   "type": "dissertation",
+   "authors": [
+    {
+     "family": "Ullah",
+     "given": "Fawad",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.37099/mtu.dc.etdr/1925",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

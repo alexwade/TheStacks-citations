@@ -1,0 +1,238 @@
+{
+ "doi": "10.57844/arcadia-35f0-3e16",
+ "count": 7,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-35f0-3e16"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-pdu7-q2zz",
+   "title": "Evaluation of Alcalase pretreatment for Chlamydomonas reinhardtii CRISPR knock-in",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Caddell",
+     "given": "Daniel",
+     "orcid": "0000-0003-4005-7151"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    },
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    }
+   ],
+   "url": "https://thestacks.org/publications/informative-failure-alcalase-crispr-chlamydomonas",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-q58n-51bk",
+   "title": "Morphological transformation of Chlamydomonas smithii grown in Marine Broth medium",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/observation-marine-broth-chlamy",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-9k9s-1pg7",
+   "title": "Chlamydomonas cpc1-1 mutant exhibits unexpected growth phenotypes",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/observation-chlamy-cpc1-growth",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-2d61-fb05",
+   "title": "A high-throughput imaging approach to track and quantify single-cell swimming",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-swimtracker-htp-swimming-assay",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-085e-3ecf",
+   "title": "Raman spectroscopy enables rapid and inexpensive exploration of biology",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-easy-raman-spectroscopy",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-112f-5023",
+   "title": "The phenotype-o-mat: A flexible tool for collecting visual phenotypes",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-automated-phenotype-imaging",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-d86f-498c",
+   "title": "Streamlining microscopy datasets by enriching for in-focus frames",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Cheveralls",
+     "given": "Keith",
+     "orcid": "0000-0002-4157-6087"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Garcia III",
+     "given": "Galo",
+     "orcid": "0000-0002-0790-0891"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-filtering-in-focus-frames",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  }
+ ]
+}

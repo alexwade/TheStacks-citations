@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citing publications widget — The Stacks demo</title>
+
+<!-- The Stacks' own three faces: DM Sans (body), Newsreader (titles), DM Mono (chips) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,400..700&display=swap">
+
+<link rel="stylesheet" href="citing-publications.css" id="cp-css">
+<style>
+  /* Palette lifted from thestacks.org's own tokens, not approximated. */
+  :root {
+    --font-sans:  "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --font-mono:  "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    --gray-blue-900: #212630;   /* headings, prose */
+    --gray-blue-700: #383f51;
+    --carbon-700:    #222;
+    --carbon-400:    #55525b;   /* muted */
+    --carbon-100:    #e5e4e7;   /* strong border */
+    --gray-200:      #f4f3f6;   /* border */
+    --sky-blue-400:  #d6dfeb;   /* chips */
+    --sky-blue-500:  #c2cddf;
+    --aqua-blue-600: #a7ced2;   /* accent */
+    --warm-sand-300: #f2ebdd;   /* page header band */
+    --info-900:      #0d4e98;   /* links */
+    --off-white:     #f7f7f7;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--gray-blue-900);
+    background: #fff;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* --- demo chrome: the picker, visually separated from the "page" --- */
+  .demo-bar {
+    background: var(--warm-sand-300);
+    border-bottom: 1px solid var(--carbon-100);
+    padding: 0.85rem 1.5rem;
+  }
+  .demo-bar-inner {
+    max-width: 52rem; margin: 0 auto;
+    display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;
+  }
+  .demo-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--carbon-400);
+  }
+  .demo-bar select {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    color: var(--gray-blue-900);
+    background: #fff;
+    border: 1px solid var(--carbon-100);
+    border-radius: 0.4rem;
+    padding: 0.4rem 0.65rem;
+    flex: 1 1 22rem;
+    min-width: 0;
+    cursor: pointer;
+  }
+  .demo-bar select:focus-visible { outline: 2px solid #ff9100; outline-offset: 1px; }
+
+  /* --- advanced panel --------------------------------------------------- */
+  .demo-adv-toggle {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    font-family: var(--font-mono); font-size: 0.72rem;
+    letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--carbon-400); cursor: pointer; user-select: none;
+    white-space: nowrap;
+  }
+  .demo-adv-toggle input { accent-color: var(--gray-blue-900); cursor: pointer; margin: 0; }
+
+  .demo-adv {
+    max-width: 52rem; margin: 0.7rem auto 0;
+    padding-top: 0.7rem;
+    border-top: 1px solid rgba(0,0,0,0.08);
+    display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;
+  }
+  .demo-adv[hidden] { display: none; }
+
+  .demo-adv-label {
+    font-family: var(--font-mono); font-size: 0.68rem;
+    letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--carbon-400); margin-right: 0.15rem;
+  }
+
+  /* A source filter: colour comes from the widget's registry via --hue, so the
+     chip and the badge on each citation always agree. */
+  .src-chip {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    font-size: 0.8rem;
+    padding: 0.22rem 0.6rem 0.22rem 0.45rem;
+    border-radius: 999px;
+    cursor: pointer; user-select: none;
+    border: 1px solid hsl(var(--hue) 40% 78%);
+    background: hsl(var(--hue) 70% 95%);
+    color: hsl(var(--hue) 55% 25%);
+    transition: opacity 0.12s ease, filter 0.12s ease;
+  }
+  .src-chip input { accent-color: hsl(var(--hue) 55% 35%); cursor: pointer; margin: 0; }
+  .src-chip.off { opacity: 0.45; filter: grayscale(0.85); }
+  .src-chip-code {
+    font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600;
+  }
+  .src-chip-n {
+    font-family: var(--font-mono); font-size: 0.68rem;
+    opacity: 0.75;
+  }
+  .demo-adv-actions { margin-left: auto; display: flex; gap: 0.5rem; }
+  .demo-adv-actions button {
+    font-family: var(--font-mono); font-size: 0.68rem;
+    text-transform: uppercase; letter-spacing: 0.04em;
+    color: var(--carbon-400); background: none;
+    border: 1px solid var(--carbon-100); border-radius: 0.3rem;
+    padding: 0.25rem 0.55rem; cursor: pointer;
+  }
+  .demo-adv-actions button:hover { color: var(--gray-blue-900); border-color: var(--carbon-400); }
+
+  /* --- the simulated publication page --- */
+  .pub { max-width: 52rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+
+  .pub-kicker {
+    display: inline-flex; align-items: center; gap: 0.5rem;
+    font-family: var(--font-mono); font-size: 0.72rem;
+    color: var(--gray-blue-900);
+    background: var(--sky-blue-400);
+    border-radius: 999px; padding: 0.3rem 0.8rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .pub-title {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    font-size: clamp(1.9rem, 4.2vw, 2.9rem);
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--gray-blue-900);
+    margin: 0 0 1rem;
+  }
+
+  .pub-authors { font-size: 0.95rem; color: var(--gray-blue-700); margin: 0 0 0.3rem; }
+  .pub-meta {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--carbon-400);
+    margin: 0 0 2rem;
+    padding-bottom: 1.75rem;
+    border-bottom: 1px solid var(--carbon-100);
+  }
+  .pub-meta a { color: var(--info-900); text-decoration: none; }
+  .pub-meta a:hover { text-decoration: underline; }
+
+  .pub-body p { margin: 0 0 1.2rem; }
+  .pub-body h2 {
+    font-family: var(--font-serif); font-weight: 600;
+    font-size: 1.4rem; margin: 2.5rem 0 0.75rem;
+  }
+
+  .demo-note {
+    margin-top: 3rem; padding: 0.9rem 1.1rem;
+    background: var(--off-white);
+    border-left: 3px solid var(--aqua-blue-600);
+    border-radius: 0 0.3rem 0.3rem 0;
+    font-size: 0.85rem; color: var(--carbon-400);
+  }
+  .demo-note code { font-family: var(--font-mono); font-size: 0.95em; }
+
+  /* Match the widget to the host page's type rather than leaving it generic. */
+  .cp-details {
+    --cp-fg:      var(--gray-blue-900);
+    --cp-muted:   var(--carbon-400);
+    --cp-faint:   #8a8792;
+    --cp-rule:    var(--carbon-100);
+    --cp-accent:  var(--info-900);
+    --cp-chip-bg: var(--sky-blue-400);
+    font-family: var(--font-sans);
+  }
+  .cp-title { font-family: var(--font-serif); font-size: 1.05rem; font-weight: 600; }
+  .cp-doi a, .cp-count { font-family: var(--font-mono); }
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  <div class="demo-bar-inner">
+    <label class="demo-label" for="pub-picker">Demo — pick a publication</label>
+    <select id="pub-picker"><option>Loading…</option></select>
+    <label class="demo-adv-toggle">
+      <input type="checkbox" id="adv-toggle"> Advanced
+    </label>
+  </div>
+
+  <div class="demo-adv" id="demo-adv" hidden>
+    <span class="demo-adv-label">Sources</span>
+    <span id="src-chips"></span>
+    <span class="demo-adv-actions">
+      <button type="button" id="src-all">All</button>
+      <button type="button" id="src-none">None</button>
+    </span>
+  </div>
+</div>
+
+<article class="pub">
+  <span class="pub-kicker" id="pub-kicker">Publication</span>
+  <h1 class="pub-title" id="pub-title">—</h1>
+  <p class="pub-authors" id="pub-authors"></p>
+  <p class="pub-meta" id="pub-meta"></p>
+
+  <div class="pub-body">
+    <p>The citing-publications widget appears below, reading the DOI from the
+    page's <code>citation_doi</code> metadata — the same way it would on a real
+    page, with no per-page configuration.</p>
+  </div>
+
+  <div id="citing-publications"></div>
+
+  <p class="demo-note" id="demo-note"></p>
+</article>
+
+<script>
+// Load the widget with a cache-busting query so the demo always runs the file
+// on disk. A plain <script src> gets cached hard, and a stale copy is genuinely
+// confusing: an unknown source falls back to `id.slice(0,4)`, so
+// "google-scholar" renders as "goog" with a grey badge while the chips — built
+// from the same registry — look correct, suggesting a bug that is not there.
+//
+// Demo-only. Production pages should load the file normally and use real cache
+// headers. `cpReady` exists because the load is async: the picker must not call
+// mount() before the script has defined it, or it silently renders nothing.
+var cpReady = (function () {
+  var v = Date.now();
+  var css = document.getElementById("cp-css");
+  if (css) css.href = "citing-publications.css?v=" + v;
+  return new Promise(function (resolve) {
+    var s = document.createElement("script");
+    s.src = "citing-publications.js?v=" + v;
+    s.setAttribute("data-base", "../data");
+    s.onload = resolve;
+    s.onerror = resolve;          // resolve anyway; the page degrades visibly
+    document.head.appendChild(s);
+  });
+})();
+</script>
+
+<script>
+// ---- demo picker: loads the manifest and re-mounts the widget on change ----
+(function () {
+  var picker = document.getElementById("pub-picker");
+  var BASE = "../data";
+
+  function setMeta(name, content) {
+    var m = document.querySelector('meta[name="' + name + '"]');
+    if (!m) { m = document.createElement("meta"); m.name = name; document.head.appendChild(m); }
+    m.content = content;
+  }
+
+  function show(doi, info) {
+    document.getElementById("pub-title").textContent = info.title || doi;
+    document.getElementById("pub-kicker").textContent =
+      doi.indexOf("10.82153") === 0 ? "Radial" : "Arcadia Science";
+    document.getElementById("pub-meta").innerHTML =
+      (info.year ? info.year + " &nbsp;·&nbsp; " : "") +
+      'DOI: <a href="https://doi.org/' + doi + '">' + doi + "</a>";
+    document.getElementById("demo-note").innerHTML =
+      info.count
+        ? "This work has <strong>" + info.count + "</strong> recorded citation" +
+          (info.count === 1 ? "" : "s") + ". The widget renders nothing for works with none — " +
+          "pick one showing <code>(0)</code> to see that."
+        : "This work has no recorded citations, so the widget renders nothing at all — " +
+          "an empty disclosure control would read as a failure.";
+
+    setMeta("citation_doi", doi);
+    var mount = document.getElementById("citing-publications");
+    mount.innerHTML = "";                       // clear the previous render
+    cpReady.then(function () {
+      if (!window.CitingPublications) return;   // script failed to load
+      window.CitingPublications.mount(mount, doi, BASE).then(function (d) {
+        buildChips(d);                          // counts are per-publication
+        applyFilter();
+      });
+    });
+  }
+
+  // ---- advanced mode -----------------------------------------------------
+  // Source filters are built from the widget's own registry, so the chips, the
+  // badges on each citation, and the colours all come from one definition.
+  var advOn = false;
+  var enabled = null;        // null = unfiltered; otherwise an array of source ids
+
+  function buildChips(data) {
+    var host = document.getElementById("src-chips");
+    var CP = window.CitingPublications;
+    if (!host || !CP) return;
+
+    // Count per source FOR THIS PUBLICATION, and show only sources that
+    // actually reported something here — a chip reading 0 is just noise.
+    var counts = {};
+    ((data && data.citations) || []).forEach(function (c) {
+      (c.sources || []).forEach(function (s) { counts[s] = (counts[s] || 0) + 1; });
+    });
+    var ids = Object.keys(CP.sources).filter(function (s) { return counts[s]; });
+
+    host.innerHTML = "";
+    ids.forEach(function (id) {
+      var m = CP.sourceMeta(id);
+      var on = !enabled || enabled.indexOf(id) !== -1;
+      var lab = document.createElement("label");
+      lab.className = "src-chip" + (on ? "" : " off");
+      lab.style.setProperty("--hue", m.hue);
+      lab.title = m.name;
+      lab.innerHTML =
+        '<input type="checkbox" value="' + id + '"' + (on ? " checked" : "") + ">" +
+        '<span class="src-chip-code">' + m.label + "</span>" +
+        '<span class="src-chip-n">' + counts[id] + "</span>";
+      lab.querySelector("input").addEventListener("change", function () {
+        var boxes = host.querySelectorAll("input");
+        enabled = [];
+        for (var i = 0; i < boxes.length; i++) if (boxes[i].checked) enabled.push(boxes[i].value);
+        // all boxes ticked is the same as no filter — keep the state honest
+        if (enabled.length === boxes.length) enabled = null;
+        syncChipStyles();
+        applyFilter();
+      });
+      host.appendChild(lab);
+    });
+  }
+
+  function syncChipStyles() {
+    var boxes = document.querySelectorAll("#src-chips input");
+    for (var i = 0; i < boxes.length; i++) {
+      boxes[i].closest(".src-chip").classList.toggle("off", !boxes[i].checked);
+    }
+  }
+
+  function applyFilter() {
+    var mount = document.getElementById("citing-publications");
+    if (!window.CitingPublications) return;
+    mount.classList.toggle("cp-advanced", advOn);
+    // Filtering only applies in advanced mode; plain mode always shows all.
+    window.CitingPublications.filter(mount, advOn ? enabled : null);
+  }
+
+  document.getElementById("adv-toggle").addEventListener("change", function (e) {
+    advOn = e.target.checked;
+    document.getElementById("demo-adv").hidden = !advOn;
+    applyFilter();
+  });
+  document.getElementById("src-all").addEventListener("click", function () {
+    document.querySelectorAll("#src-chips input").forEach(function (b) { b.checked = true; });
+    enabled = null; syncChipStyles(); applyFilter();
+  });
+  document.getElementById("src-none").addEventListener("click", function () {
+    document.querySelectorAll("#src-chips input").forEach(function (b) { b.checked = false; });
+    enabled = []; syncChipStyles(); applyFilter();
+  });
+
+  fetch(BASE + "/index.json")
+    .then(function (r) { return r.json(); })
+    .then(function (idx) {
+      var works = Object.keys(idx.works).map(function (doi) {
+        return Object.assign({ doi: doi }, idx.works[doi]);
+      }).sort(function (a, b) { return b.count - a.count || a.title.localeCompare(b.title); });
+
+      picker.innerHTML = "";
+      works.forEach(function (w) {
+        var o = document.createElement("option");
+        o.value = w.doi;
+        var t = w.title || w.doi;
+        o.textContent = "(" + w.count + ")  " + (t.length > 78 ? t.slice(0, 75) + "…" : t);
+        picker.appendChild(o);
+      });
+      // a known zero-citation DOI, so the empty case is reachable from the picker
+      var zero = document.createElement("option");
+      zero.value = "10.57844/arcadia-050a-q254";
+      zero.textContent = "(0)  The experiment begins: Arcadia publishing 1.0";
+      picker.appendChild(zero);
+
+      picker.addEventListener("change", function () {
+        var w = works.filter(function (x) { return x.doi === picker.value; })[0]
+                || { title: zero.textContent.slice(5), count: 0, year: 2022 };
+        show(picker.value, w);
+      });
+      show(works[0].doi, works[0]);
+    });
+})();
+</script>
+</body>
+</html>

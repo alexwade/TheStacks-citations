@@ -1,0 +1,50 @@
+{
+ "doi": "10.57844/arcadia-7vbd-n3ry",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-7vbd-n3ry"
+ ],
+ "citations": [
+  {
+   "doi": "10.1021/acs.analchem.6c00260",
+   "title": "An Integrated Raman Platform with Embedded AI for Intraoperative Real-Time Cancer Detection",
+   "container": "Analytical Chemistry",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Regmi",
+     "given": "Dinkar",
+     "orcid": "0009-0009-9740-2287"
+    },
+    {
+     "family": "Zhang",
+     "given": "Ya",
+     "orcid": ""
+    },
+    {
+     "family": "Wang",
+     "given": "Huaizhi",
+     "orcid": ""
+    },
+    {
+     "family": "Li",
+     "given": "Zheng",
+     "orcid": ""
+    },
+    {
+     "family": "Xu",
+     "given": "Jian",
+     "orcid": "0000-0002-6595-8602"
+    }
+   ],
+   "url": "https://doi.org/10.1021/acs.analchem.6c00260",
+   "sources": [
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

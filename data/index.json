@@ -1,0 +1,202 @@
+{
+ "generated": "2026-10-15",
+ "total_cited_works": 24,
+ "total_citations": 90,
+ "works": {
+  "10.57844/arcadia-14b2-6f27": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-14b2-6f27"
+   ],
+   "title": "Identification of capsid-like proteins in venomous and parasitic animals",
+   "year": 2024
+  },
+  "10.57844/arcadia-1896-ke33": {
+   "count": 5,
+   "versions": [
+    "10.57844/arcadia-1896-ke33"
+   ],
+   "title": "A new R package, sourmashconsumr, for analyzing and visualizing the outputs of sourmash",
+   "year": 2023
+  },
+  "10.57844/arcadia-1ey9-j808": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-1ey9-j808"
+   ],
+   "title": "A workflow to isolate phage DNA and identify nucleosides by HPLC and mass spectrometry",
+   "year": 2022
+  },
+  "10.57844/arcadia-33b4-4dc5": {
+   "count": 12,
+   "versions": [
+    "10.57844/arcadia-33b4-4dc5"
+   ],
+   "title": "Leveraging evolution to identify novel organismal models of human biology",
+   "year": 2024
+  },
+  "10.57844/arcadia-35f0-3e16": {
+   "count": 7,
+   "versions": [
+    "10.57844/arcadia-35f0-3e16"
+   ],
+   "title": "Phenotypic differences between interfertile Chlamydomonas species",
+   "year": 2023
+  },
+  "10.57844/arcadia-570f-5cfb": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-570f-5cfb"
+   ],
+   "title": "The known protein universe is phylogenetically biased",
+   "year": 2024
+  },
+  "10.57844/arcadia-5953-995f": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-5953-995f"
+   ],
+   "title": "Harnessing genotype-phenotype nonlinearity to accelerate biological prediction",
+   "year": 2023
+  },
+  "10.57844/arcadia-68c2-7g2y": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-68c2-7g2y"
+   ],
+   "title": "Biology needs to become prospective",
+   "year": 2026
+  },
+  "10.57844/arcadia-743p-ty94": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-743p-ty94"
+   ],
+   "title": "Isolation of a phage with an arabinosylated genome from a cheese microbial community",
+   "year": 2023
+  },
+  "10.57844/arcadia-7vbd-n3ry": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-7vbd-n3ry"
+   ],
+   "title": "AutoOpenRaman: Low-cost, automated Raman spectroscopy",
+   "year": 2025
+  },
+  "10.57844/arcadia-9b6j-q683": {
+   "count": 6,
+   "versions": [
+    "10.57844/arcadia-9b6j-q683"
+   ],
+   "title": "De novo assembly of a long-read Amblyomma americanum tick genome",
+   "year": 2023
+  },
+  "10.57844/arcadia-a5a6-1068": {
+   "count": 24,
+   "versions": [
+    "10.57844/arcadia-a5a6-1068"
+   ],
+   "title": "ProteinCartography: Comparing proteins with structure-based maps for interactive exploration",
+   "year": 2023
+  },
+  "10.57844/arcadia-a7cb-9f5c": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-a7cb-9f5c"
+   ],
+   "title": "Exploring the actin family: A case study for ProteinCartography",
+   "year": 2024
+  },
+  "10.57844/arcadia-cc5j-a519": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-cc5j-a519"
+   ],
+   "title": "Creating reproducible workflows for complex computational pipelines",
+   "year": 2023
+  },
+  "10.57844/arcadia-cd7e-443b": {
+   "count": 5,
+   "versions": [
+    "10.57844/arcadia-cd7e-443b"
+   ],
+   "title": "DIY Raman spectroscopy for biological research",
+   "year": 2025
+  },
+  "10.57844/arcadia-fh8f-xz51": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-fh8f-xz51"
+   ],
+   "title": "Inducing protoplast formation in Phaeodactylum tricornutum by silica deprivation, enzymatic treatment, or cytoskeletal inhibition",
+   "year": 2023
+  },
+  "10.57844/arcadia-jfbp-7p11": {
+   "count": 6,
+   "versions": [
+    "10.57844/arcadia-jfbp-7p11"
+   ],
+   "title": "PreHGT: A scalable workflow that screens for horizontal gene transfer within and between kingdoms",
+   "year": 2023
+  },
+  "10.57844/arcadia-tuvv-w59k": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-tuvv-w59k"
+   ],
+   "title": "Efficient GFP variant design with a simple neural network ensemble",
+   "year": 2025
+  },
+  "10.57844/arcadia-v1bg-6b60": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-v1bg-6b60"
+   ],
+   "title": "Gotta catch ‘em all: Agar microchambers for high-throughput single-cell live imaging",
+   "year": 2023
+  },
+  "10.57844/arcadia-w8xt-pc81": {
+   "count": 4,
+   "versions": [
+    "10.57844/arcadia-w8xt-pc81"
+   ],
+   "title": "Clustering the NCBI nr database to reduce database size and enable faster BLAST searches",
+   "year": 2023
+  },
+  "10.57844/arcadia-xdmk-yq0w": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-xdmk-yq0w"
+   ],
+   "title": "Leave-one-batch-out cross-validation reveals strong batch effects in Raman spectroscopy of yeast cultures",
+   "year": 2026
+  },
+  "10.57844/arcadia-z08x-v798": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-z08x-v798"
+   ],
+   "title": "NovelTree: Highly parallelized phylogenomic inference",
+   "year": 2023
+  },
+  "10.57844/arcadia-znum-bm22": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-znum-bm22"
+   ],
+   "title": "Phylogenies and biological foundation models",
+   "year": 2025
+  },
+  "10.82153/jkxj-tw08": {
+   "count": 1,
+   "versions": [
+    "10.82153/ettm-xg90",
+    "10.82153/jkxj-tw08",
+    "10.82153/jkxj-tw08.3",
+    "10.82153/nptr-qp17"
+   ],
+   "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
+   "year": 2026
+  }
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "doi": "10.57844/arcadia-5953-995f",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-5953-995f"
+ ],
+ "citations": [
+  {
+   "doi": "10.1093/molbev/msag183",
+   "title": "Evolutionary adaptation proceeds through a small number of phenotypic modules",
+   "container": "Molecular Biology and Evolution",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Donyavi",
+     "given": "Mohammad Hossein",
+     "orcid": "0000-0002-7754-5979"
+    },
+    {
+     "family": "Ghelich",
+     "given": "Reza",
+     "orcid": "0009-0003-6857-3489"
+    },
+    {
+     "family": "Schmidlin",
+     "given": "Kara",
+     "orcid": "0000-0001-6892-0928"
+    },
+    {
+     "family": "Kinsler",
+     "given": "Grant",
+     "orcid": "0000-0001-8308-4665"
+    },
+    {
+     "family": "Geiler-Samerotte",
+     "given": "Kerry",
+     "orcid": "0000-0003-4666-2192"
+    }
+   ],
+   "url": "https://doi.org/10.1093/molbev/msag183",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

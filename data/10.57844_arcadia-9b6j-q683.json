@@ -1,0 +1,293 @@
+{
+ "doi": "10.57844/arcadia-9b6j-q683",
+ "count": 6,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-9b6j-q683"
+ ],
+ "citations": [
+  {
+   "doi": "10.1017/s0031182026102273",
+   "title": "Tick genome assemblies: Overcoming biological limitations through advances in sequencing technologies",
+   "container": "Parasitology",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Dillon",
+     "given": "Katie C.",
+     "orcid": ""
+    },
+    {
+     "family": "Frederick",
+     "given": "Julia C.",
+     "orcid": ""
+    },
+    {
+     "family": "Sprong",
+     "given": "Hein",
+     "orcid": ""
+    },
+    {
+     "family": "Glenn",
+     "given": "Travis C.",
+     "orcid": ""
+    },
+    {
+     "family": "Ronai",
+     "given": "Isobel",
+     "orcid": "0000-0002-1658-857X"
+    }
+   ],
+   "url": "https://doi.org/10.1017/s0031182026102273",
+   "sources": [
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.1101/2025.11.11.687924"
+   ]
+  },
+  {
+   "doi": "10.1093/g3journal/jkaf116",
+   "title": "First transcriptome analysis of the winter tick (Dermacentor albipictus) reveals sex-specific expression patterns and potential targets for genetic control",
+   "container": "G3: Genes, Genomes, Genetics",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Edwards",
+     "given": "Rhodri T M",
+     "orcid": ""
+    },
+    {
+     "family": "Antoshechkin",
+     "given": "Igor",
+     "orcid": ""
+    },
+    {
+     "family": "Hill",
+     "given": "Eddie",
+     "orcid": ""
+    },
+    {
+     "family": "Perry",
+     "given": "Michael W",
+     "orcid": ""
+    },
+    {
+     "family": "Olafson",
+     "given": "Pia U",
+     "orcid": ""
+    },
+    {
+     "family": "Saelao",
+     "given": "Perot",
+     "orcid": ""
+    },
+    {
+     "family": "Lohmeyer",
+     "given": "Kimberly H",
+     "orcid": ""
+    },
+    {
+     "family": "Akbari",
+     "given": "Omar S",
+     "orcid": "0000-0002-6853-9884"
+    }
+   ],
+   "url": "https://doi.org/10.1093/g3journal/jkaf116",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1101/2025.02.17.638687",
+   "title": "Transcriptome analysis of the winter tick ( Dermacentor albipictus ) reveals sex-specific expression patterns",
+   "container": "bioRxiv",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Edwards",
+     "given": "Rhodri T.M.",
+     "orcid": ""
+    },
+    {
+     "family": "Antoshechkin",
+     "given": "Igor",
+     "orcid": ""
+    },
+    {
+     "family": "Hill",
+     "given": "Eddie",
+     "orcid": ""
+    },
+    {
+     "family": "Perry",
+     "given": "Michael W.",
+     "orcid": "0000-0002-5977-8031"
+    },
+    {
+     "family": "Olafson",
+     "given": "Pia U.",
+     "orcid": ""
+    },
+    {
+     "family": "Saelao",
+     "given": "Perot",
+     "orcid": ""
+    },
+    {
+     "family": "Lohmeyer",
+     "given": "Kimberly H.",
+     "orcid": ""
+    },
+    {
+     "family": "Akbari",
+     "given": "Omar S.",
+     "orcid": "0000-0002-6853-9884"
+    }
+   ],
+   "url": "https://doi.org/10.1101/2025.02.17.638687",
+   "sources": [
+    "data-citation-corpus",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.3389/fcimb.2024.1427562",
+   "title": "Analysis of Amblyomma americanum microRNAs in response to Ehrlichia chaffeensis infection and their potential role in vectorial capacity",
+   "container": "Frontiers in Cellular and Infection Microbiology",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Kumar",
+     "given": "Deepak",
+     "orcid": ""
+    },
+    {
+     "family": "Budachetri",
+     "given": "Khemraj",
+     "orcid": ""
+    },
+    {
+     "family": "Rikihisa",
+     "given": "Yasuko",
+     "orcid": ""
+    },
+    {
+     "family": "Karim",
+     "given": "Shahid",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.3389/fcimb.2024.1427562",
+   "sources": [
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.1101/2024.05.03.592465"
+   ]
+  },
+  {
+   "doi": "10.1016/j.ttbdis.2023.102256",
+   "title": "Identification, structural modeling, gene expression analysis and RNAi effect of putative phospholipase A2 in the lone star tick Amblyomma americanum",
+   "container": "Ticks and Tick-borne Diseases",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Lyu",
+     "given": "Bo",
+     "orcid": ""
+    },
+    {
+     "family": "Li",
+     "given": "Jingjing",
+     "orcid": ""
+    },
+    {
+     "family": "Niemeyer",
+     "given": "Brigid",
+     "orcid": "0009-0003-0263-5704"
+    },
+    {
+     "family": "Anderson",
+     "given": "Deborah",
+     "orcid": ""
+    },
+    {
+     "family": "Beerntsen",
+     "given": "Brenda",
+     "orcid": "0000-0003-0639-041X"
+    },
+    {
+     "family": "Song",
+     "given": "Qisheng",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.ttbdis.2023.102256",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1371/journal.pntd.0011943",
+   "title": "Vector-borne pathogen surveillance in a metagenomic world",
+   "container": "PLOS Neglected Tropical Diseases",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Ergunay",
+     "given": "Koray",
+     "orcid": "0000-0001-5422-1982"
+    },
+    {
+     "family": "Bourke",
+     "given": "Brian P.",
+     "orcid": ""
+    },
+    {
+     "family": "Achee",
+     "given": "Nicole",
+     "orcid": ""
+    },
+    {
+     "family": "Jiang",
+     "given": "Le",
+     "orcid": ""
+    },
+    {
+     "family": "Grieco",
+     "given": "John",
+     "orcid": ""
+    },
+    {
+     "family": "Linton",
+     "given": "Yvonne-Marie",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1371/journal.pntd.0011943",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

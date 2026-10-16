@@ -1,0 +1,130 @@
+{
+ "doi": "10.57844/arcadia-570f-5cfb",
+ "count": 3,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-570f-5cfb"
+ ],
+ "citations": [
+  {
+   "doi": "10.1016/j.sbi.2026.103250",
+   "title": "Steering generative models for protein design: Aligning and conditioning strategies",
+   "container": "Current Opinion in Structural Biology",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Stocco",
+     "given": "Filippo",
+     "orcid": ""
+    },
+    {
+     "family": "Garibbo",
+     "given": "Michele",
+     "orcid": ""
+    },
+    {
+     "family": "Ferruz",
+     "given": "Noelia",
+     "orcid": "0000-0003-4172-8201"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.sbi.2026.103250",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.48550/arxiv.2511.21476"
+   ]
+  },
+  {
+   "doi": "10.1101/2025.08.02.668173",
+   "title": "Scaling down protein language modeling with MSA Pairformer",
+   "container": "bioRxiv",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Akiyama",
+     "given": "Yo",
+     "orcid": "0000-0001-6662-1289"
+    },
+    {
+     "family": "Zhang",
+     "given": "Zhidian",
+     "orcid": "0000-0002-5658-7395"
+    },
+    {
+     "family": "Mirdita",
+     "given": "Milot",
+     "orcid": "0000-0001-8637-6719"
+    },
+    {
+     "family": "Steinegger",
+     "given": "Martin",
+     "orcid": "0000-0001-8781-9753"
+    },
+    {
+     "family": "Ovchinnikov",
+     "given": "Sergey",
+     "orcid": "0000-0003-2774-2744"
+    }
+   ],
+   "url": "https://doi.org/10.1101/2025.08.02.668173",
+   "sources": [
+    "data-citation-corpus",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1101/2025.10.30.685515",
+   "title": "Which pLM to choose?",
+   "container": "bioRxiv",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Senoner",
+     "given": "Tobias",
+     "orcid": "0000-0002-7900-5896"
+    },
+    {
+     "family": "Koludarov",
+     "given": "Ivan",
+     "orcid": "0000-0002-9073-4758"
+    },
+    {
+     "family": "Günther",
+     "given": "Joshua",
+     "orcid": "0009-0000-3475-479X"
+    },
+    {
+     "family": "Shehu",
+     "given": "Amarda",
+     "orcid": "0000-0001-5230-4610"
+    },
+    {
+     "family": "Rost",
+     "given": "Burkhard",
+     "orcid": "0000-0003-0179-8424"
+    },
+    {
+     "family": "Bromberg",
+     "given": "Yana",
+     "orcid": "0000-0002-8351-0844"
+    }
+   ],
+   "url": "https://doi.org/10.1101/2025.10.30.685515",
+   "sources": [
+    "data-citation-corpus",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  }
+ ]
+}

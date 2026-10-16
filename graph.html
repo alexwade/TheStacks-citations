@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Citation graph — Arcadia &amp; Radial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400..700&family=Newsreader:opsz,wght@6..72,400..600&display=swap">
+<style>
+  :root {
+    --font-sans:"DM Sans",ui-sans-serif,system-ui,-apple-system,sans-serif;
+    --font-serif:"Newsreader",Georgia,serif;
+    --font-mono:"DM Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+    --ink:#212630; --muted:#55525b; --faint:#8a8792;
+    --rule:#e5e4e7; --sand:#f2ebdd; --link:#0d4e98;
+    --corpus:#0d4e98;      /* Arcadia / Radial work */
+    --external:#b06a28;    /* third-party citing work */
+    --intra:#7b5cc4;       /* intra-corpus edge */
+    --extra:#2f8f6b;       /* external edge */
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{margin:0;font-family:var(--font-sans);color:var(--ink);background:#fff;
+       display:flex;flex-direction:column;overflow:hidden}
+
+  header{background:var(--sand);border-bottom:1px solid var(--rule);
+         padding:.7rem 1.2rem;flex:none}
+  .bar{max-width:78rem;margin:0 auto;display:flex;align-items:center;
+       gap:1.1rem;flex-wrap:wrap}
+  h1{font-family:var(--font-serif);font-size:1.15rem;font-weight:600;margin:0}
+  .ctl{display:inline-flex;align-items:center;gap:.45rem;font-size:.85rem;
+       cursor:pointer;user-select:none;padding:.22rem .6rem;border-radius:999px;
+       border:1px solid transparent}
+  .ctl input{cursor:pointer;margin:0}
+  .ctl.intra{background:color-mix(in srgb,var(--intra) 12%,#fff);
+             border-color:color-mix(in srgb,var(--intra) 35%,#fff);color:var(--intra)}
+  .ctl.extra{background:color-mix(in srgb,var(--extra) 12%,#fff);
+             border-color:color-mix(in srgb,var(--extra) 35%,#fff);color:var(--extra)}
+  .ctl.off{opacity:.45;filter:grayscale(.7)}
+  .ctl .n{font-family:var(--font-mono);font-size:.74rem;opacity:.8}
+  .spacer{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+  button{font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;
+         letter-spacing:.04em;color:var(--muted);background:none;
+         border:1px solid var(--rule);border-radius:.3rem;padding:.26rem .6rem;cursor:pointer}
+  button:hover{color:var(--ink);border-color:var(--muted)}
+  .stat{font-family:var(--font-mono);font-size:.72rem;color:var(--muted)}
+
+  #wrap{flex:1;position:relative;min-height:0}
+  svg{width:100%;height:100%;display:block;cursor:grab}
+  svg.dragging{cursor:grabbing}
+  .edge{stroke-width:1.1;opacity:.5}
+  .edge.intra{stroke:var(--intra)}
+  .edge.extra{stroke:var(--extra)}
+  .edge.hl{opacity:1;stroke-width:2.2}
+  .node{cursor:pointer;stroke:#fff;stroke-width:1.4}
+  .node.corpus{fill:var(--corpus)}
+  .node.external{fill:var(--external)}
+  .node.dim{opacity:.15}
+  .label{font-size:9px;fill:var(--muted);pointer-events:none;
+         font-family:var(--font-sans)}
+
+  #tip{position:absolute;pointer-events:none;background:#fff;
+       border:1px solid var(--rule);border-radius:.4rem;padding:.55rem .7rem;
+       font-size:.78rem;max-width:23rem;box-shadow:0 2px 10px rgba(0,0,0,.09);
+       opacity:0;transition:opacity .12s}
+  #tip .t{font-family:var(--font-serif);font-weight:600;display:block;margin-bottom:.2rem}
+  #tip .d{font-family:var(--font-mono);font-size:.68rem;color:var(--faint)}
+  #tip .m{color:var(--muted);font-size:.72rem;margin-top:.25rem}
+
+  #legend{position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.93);
+          border:1px solid var(--rule);border-radius:.4rem;padding:.6rem .75rem;
+          font-size:.75rem;color:var(--muted);line-height:1.7}
+  #legend b{display:block;font-family:var(--font-mono);font-size:.66rem;
+            text-transform:uppercase;letter-spacing:.05em;color:var(--faint);
+            margin-bottom:.25rem}
+  .sw{display:inline-block;width:.7rem;height:.7rem;border-radius:50%;
+      margin-right:.35rem;vertical-align:-1px}
+  .ln{display:inline-block;width:1.1rem;height:0;border-top:2px solid;
+      margin-right:.35rem;vertical-align:4px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <h1>Citation graph</h1>
+    <label class="ctl intra"><input type="checkbox" id="t-intra" checked>
+      intra-corpus <span class="n" id="n-intra"></span></label>
+    <label class="ctl extra"><input type="checkbox" id="t-extra" checked>
+      external <span class="n" id="n-extra"></span></label>
+    <span class="spacer">
+      <span class="stat" id="stat"></span>
+      <button id="relayout">Re-layout</button>
+      <button id="fit">Fit</button>
+    </span>
+  </div>
+</header>
+
+<div id="wrap">
+  <svg id="svg"></svg>
+  <div id="tip"></div>
+  <div id="legend">
+    <b>nodes</b>
+    <span class="sw" style="background:var(--corpus)"></span>Arcadia / Radial work<br>
+    <span class="sw" style="background:var(--external)"></span>external citing work<br>
+    <b style="margin-top:.45rem">edges</b>
+    <span class="ln" style="border-color:var(--intra)"></span>intra-corpus citation<br>
+    <span class="ln" style="border-color:var(--extra)"></span>external citation
+  </div>
+</div>
+
+<script>
+(async function () {
+  "use strict";
+  const SVG = document.getElementById("svg");
+  const TIP = document.getElementById("tip");
+  const NS  = "http://www.w3.org/2000/svg";
+
+  const data = await (await fetch("graph.json?v=" + Date.now())).json();
+  const nodes = data.nodes.map(n => ({...n}));
+  const byId  = new Map(nodes.map(n => [n.id, n]));
+  const edges = data.edges
+    .map(e => ({...e, s: byId.get(e.source), t: byId.get(e.target)}))
+    .filter(e => e.s && e.t);
+
+  document.getElementById("n-intra").textContent = edges.filter(e => e.kind === "intra").length;
+  document.getElementById("n-extra").textContent = edges.filter(e => e.kind === "extra").length;
+
+  // ---- layout: a small force simulation. ~120 nodes, so the naive O(n²)
+  // repulsion is fine and avoids a quadtree (and a library dependency).
+  let W = 0, H = 0;
+  function size() {
+    const r = SVG.getBoundingClientRect();
+    W = r.width; H = r.height;
+  }
+  size();
+
+  nodes.forEach((n, i) => {
+    const a = (i / nodes.length) * Math.PI * 2;
+    n.x = W / 2 + Math.cos(a) * Math.min(W, H) * 0.32 + (Math.random() - .5) * 40;
+    n.y = H / 2 + Math.sin(a) * Math.min(W, H) * 0.32 + (Math.random() - .5) * 40;
+    n.vx = n.vy = 0;
+  });
+
+  const R = n => 3.2 + Math.sqrt(n.cited_by || 0) * 2.6;
+
+  function tick(active, aEdges, alpha) {
+    // repulsion between every visible pair
+    for (let i = 0; i < active.length; i++) {
+      const a = active[i];
+      for (let j = i + 1; j < active.length; j++) {
+        const b = active[j];
+        let dx = b.x - a.x, dy = b.y - a.y;
+        let d2 = dx * dx + dy * dy || 0.01;
+        if (d2 > 90000) continue;                 // ignore distant pairs
+        const f = 950 / d2;
+        const d = Math.sqrt(d2);
+        const fx = (dx / d) * f, fy = (dy / d) * f;
+        a.vx -= fx; a.vy -= fy; b.vx += fx; b.vy += fy;
+      }
+    }
+    // springs along visible edges
+    for (const e of aEdges) {
+      let dx = e.t.x - e.s.x, dy = e.t.y - e.s.y;
+      const d = Math.hypot(dx, dy) || 0.01;
+      const f = (d - 70) * 0.012;
+      const fx = (dx / d) * f, fy = (dy / d) * f;
+      e.s.vx += fx; e.s.vy += fy; e.t.vx -= fx; e.t.vy -= fy;
+    }
+    // gravity toward centre, damping, integrate
+    for (const n of active) {
+      n.vx += (W / 2 - n.x) * 0.0016;
+      n.vy += (H / 2 - n.y) * 0.0016;
+      n.vx *= 0.86; n.vy *= 0.86;
+      if (n === dragging) continue;
+      n.x += n.vx * alpha; n.y += n.vy * alpha;
+      const r = R(n) + 2;
+      n.x = Math.max(r, Math.min(W - r, n.x));
+      n.y = Math.max(r, Math.min(H - r, n.y));
+    }
+  }
+
+  // ---- state
+  const show = {intra: true, extra: true};
+  let active = [], aEdges = [], alpha = 1, dragging = null, raf = null;
+
+  function recompute() {
+    aEdges = edges.filter(e => show[e.kind]);
+    // A node survives only if a VISIBLE edge still touches it — this is the
+    // "hide unlinked nodes" rule, and it is why filtering is done on the edge
+    // set first and the node set derived from it, never the other way round.
+    const keep = new Set();
+    aEdges.forEach(e => { keep.add(e.s.id); keep.add(e.t.id); });
+    active = nodes.filter(n => keep.has(n.id));
+    draw();
+    document.getElementById("stat").textContent =
+      `${active.length} nodes · ${aEdges.length} edges`;
+  }
+
+  // ---- render
+  const gE = document.createElementNS(NS, "g");
+  const gN = document.createElementNS(NS, "g");
+  const gL = document.createElementNS(NS, "g");
+  SVG.append(gE, gN, gL);
+
+  let eEls = new Map(), nEls = new Map(), lEls = new Map();
+
+  function draw() {
+    const liveE = new Set(aEdges.map(e => e.source + "|" + e.target));
+    for (const [k, el] of eEls) if (!liveE.has(k)) { el.remove(); eEls.delete(k); }
+    for (const e of aEdges) {
+      const k = e.source + "|" + e.target;
+      if (!eEls.has(k)) {
+        const l = document.createElementNS(NS, "line");
+        l.setAttribute("class", "edge " + e.kind);
+        l.__e = e; gE.appendChild(l); eEls.set(k, l);
+      }
+    }
+    const liveN = new Set(active.map(n => n.id));
+    for (const [k, el] of nEls) if (!liveN.has(k)) { el.remove(); nEls.delete(k); }
+    for (const [k, el] of lEls) if (!liveN.has(k)) { el.remove(); lEls.delete(k); }
+    for (const n of active) {
+      if (!nEls.has(n.id)) {
+        const c = document.createElementNS(NS, "circle");
+        c.setAttribute("class", "node " + (n.corpus ? "corpus" : "external"));
+        c.setAttribute("r", R(n));
+        c.__n = n; gN.appendChild(c); nEls.set(n.id, c);
+      }
+      // label only the better-connected nodes, or the graph becomes unreadable
+      const wants = (n.cited_by || 0) >= 3;
+      if (wants && !lEls.has(n.id)) {
+        const t = document.createElementNS(NS, "text");
+        t.setAttribute("class", "label");
+        t.textContent = (n.title || n.id).slice(0, 26);
+        gL.appendChild(t); lEls.set(n.id, t);
+      } else if (!wants && lEls.has(n.id)) {
+        lEls.get(n.id).remove(); lEls.delete(n.id);
+      }
+    }
+    alpha = 1;
+    if (!raf) raf = requestAnimationFrame(frame);
+  }
+
+  function position() {
+    for (const [, l] of eEls) {
+      const e = l.__e;
+      l.setAttribute("x1", e.s.x); l.setAttribute("y1", e.s.y);
+      l.setAttribute("x2", e.t.x); l.setAttribute("y2", e.t.y);
+    }
+    for (const [id, c] of nEls) {
+      const n = byId.get(id);
+      c.setAttribute("cx", n.x); c.setAttribute("cy", n.y);
+    }
+    for (const [id, t] of lEls) {
+      const n = byId.get(id);
+      t.setAttribute("x", n.x + R(n) + 3); t.setAttribute("y", n.y + 3);
+    }
+  }
+
+  function frame() {
+    tick(active, aEdges, alpha);
+    position();
+    alpha *= 0.985;
+    raf = alpha > 0.02 ? requestAnimationFrame(frame) : null;
+  }
+
+  // ---- interaction
+  SVG.addEventListener("mousemove", ev => {
+    const el = ev.target.closest(".node");
+    if (!el) { TIP.style.opacity = 0; highlight(null); return; }
+    const n = el.__n;
+    const inc = aEdges.filter(e => e.t === n).length;
+    const out = aEdges.filter(e => e.s === n).length;
+    TIP.innerHTML =
+      `<span class="t">${(n.title || "(untitled)").slice(0, 90)}</span>` +
+      `<span class="d">${n.id}${n.year ? " · " + n.year : ""}</span>` +
+      `<div class="m">${n.corpus ? "Arcadia / Radial work" : "external work"} — ` +
+      `cited by ${inc} here, cites ${out} here</div>`;
+    const r = SVG.getBoundingClientRect();
+    TIP.style.left = Math.min(ev.clientX - r.left + 14, r.width - 260) + "px";
+    TIP.style.top  = Math.min(ev.clientY - r.top + 14, r.height - 90) + "px";
+    TIP.style.opacity = 1;
+    highlight(n);
+  });
+  SVG.addEventListener("mouseleave", () => { TIP.style.opacity = 0; highlight(null); });
+
+  function highlight(n) {
+    for (const [, l] of eEls)
+      l.classList.toggle("hl", !!n && (l.__e.s === n || l.__e.t === n));
+    if (!n) { for (const [, c] of nEls) c.classList.remove("dim"); return; }
+    const near = new Set([n.id]);
+    aEdges.forEach(e => { if (e.s === n) near.add(e.t.id); if (e.t === n) near.add(e.s.id); });
+    for (const [id, c] of nEls) c.classList.toggle("dim", !near.has(id));
+  }
+
+  SVG.addEventListener("mousedown", ev => {
+    const el = ev.target.closest(".node");
+    if (!el) return;
+    dragging = el.__n; SVG.classList.add("dragging"); ev.preventDefault();
+  });
+  window.addEventListener("mousemove", ev => {
+    if (!dragging) return;
+    const r = SVG.getBoundingClientRect();
+    dragging.x = ev.clientX - r.left; dragging.y = ev.clientY - r.top;
+    dragging.vx = dragging.vy = 0;
+    alpha = Math.max(alpha, 0.35);
+    if (!raf) raf = requestAnimationFrame(frame);
+  });
+  window.addEventListener("mouseup", () => { dragging = null; SVG.classList.remove("dragging"); });
+
+  function bind(id, kind) {
+    const box = document.getElementById(id);
+    box.addEventListener("change", () => {
+      show[kind] = box.checked;
+      box.closest(".ctl").classList.toggle("off", !box.checked);
+      recompute();
+    });
+  }
+  bind("t-intra", "intra");
+  bind("t-extra", "extra");
+
+  document.getElementById("relayout").addEventListener("click", () => {
+    active.forEach(n => {
+      n.x = W / 2 + (Math.random() - .5) * W * .6;
+      n.y = H / 2 + (Math.random() - .5) * H * .6;
+      n.vx = n.vy = 0;
+    });
+    alpha = 1; if (!raf) raf = requestAnimationFrame(frame);
+  });
+  document.getElementById("fit").addEventListener("click", () => { alpha = 1; if (!raf) raf = requestAnimationFrame(frame); });
+  window.addEventListener("resize", () => { size(); alpha = .6; if (!raf) raf = requestAnimationFrame(frame); });
+
+  recompute();
+})();
+</script>
+</body>
+</html>

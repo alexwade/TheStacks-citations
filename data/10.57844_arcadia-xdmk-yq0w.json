@@ -1,0 +1,61 @@
+{
+ "doi": "10.57844/arcadia-xdmk-yq0w",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-xdmk-yq0w"
+ ],
+ "citations": [
+  {
+   "doi": "10.3389/fchem.2026.1914581",
+   "title": "From optical architectures to actual deployment a review of online process spectroscopy in industrial environments",
+   "container": "Frontiers in Chemistry",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Zhuo",
+     "given": "Huanqing",
+     "orcid": ""
+    },
+    {
+     "family": "Zeng",
+     "given": "Bo",
+     "orcid": ""
+    },
+    {
+     "family": "Ning",
+     "given": "Yinghao",
+     "orcid": ""
+    },
+    {
+     "family": "Zhang",
+     "given": "Luomeng",
+     "orcid": ""
+    },
+    {
+     "family": "Tian",
+     "given": "Congcong",
+     "orcid": ""
+    },
+    {
+     "family": "Yu",
+     "given": "Qianyuan",
+     "orcid": ""
+    },
+    {
+     "family": "Miao",
+     "given": "Qian",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.3389/fchem.2026.1914581",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

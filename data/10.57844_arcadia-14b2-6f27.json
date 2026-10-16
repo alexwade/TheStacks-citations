@@ -1,0 +1,49 @@
+{
+ "doi": "10.57844/arcadia-14b2-6f27",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-14b2-6f27"
+ ],
+ "citations": [
+  {
+   "doi": "10.1007/s11274-026-05118-2",
+   "title": "Horizontal gene transfer in Saccharomyces cerevisiae and other Saccharomycotina yeasts: a review",
+   "container": "World Journal of Microbiology and Biotechnology",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Grassi",
+     "given": "Arianna",
+     "orcid": ""
+    },
+    {
+     "family": "Rogo",
+     "given": "Ugo",
+     "orcid": ""
+    },
+    {
+     "family": "Fambrini",
+     "given": "Marco",
+     "orcid": "0000-0003-3665-3954"
+    },
+    {
+     "family": "Pugliesi",
+     "given": "Claudio",
+     "orcid": ""
+    },
+    {
+     "family": "Agnolucci",
+     "given": "Monica",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1007/s11274-026-05118-2",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

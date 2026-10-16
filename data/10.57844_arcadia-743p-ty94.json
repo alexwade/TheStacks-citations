@@ -1,0 +1,180 @@
+{
+ "doi": "10.57844/arcadia-743p-ty94",
+ "count": 2,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-743p-ty94"
+ ],
+ "citations": [
+  {
+   "doi": "10.1093/nar/gkag531",
+   "title": "A pair of DNA glucosyltransferases elevate counter-defense in bacteriophage T4",
+   "container": "Nucleic Acids Research",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Ramirez-Chamorro",
+     "given": "Luis",
+     "orcid": ""
+    },
+    {
+     "family": "Bonhomme",
+     "given": "Frédéric",
+     "orcid": ""
+    },
+    {
+     "family": "Wolff",
+     "given": "Anton Lukas Ipsen",
+     "orcid": "0009-0004-2694-1869"
+    },
+    {
+     "family": "Stouf",
+     "given": "Mathieu",
+     "orcid": ""
+    },
+    {
+     "family": "Lecointe",
+     "given": "François",
+     "orcid": "0000-0002-9596-2514"
+    },
+    {
+     "family": "Hollenstein",
+     "given": "Marcel",
+     "orcid": ""
+    },
+    {
+     "family": "Krupovic",
+     "given": "Mart",
+     "orcid": "0000-0001-5486-0098"
+    },
+    {
+     "family": "De Paepe",
+     "given": "Marianne",
+     "orcid": ""
+    },
+    {
+     "family": "Bhoobalan-Chitty",
+     "given": "Yuvaraj",
+     "orcid": "0000-0002-8104-7657"
+    }
+   ],
+   "url": "https://doi.org/10.1093/nar/gkag531",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1016/j.chom.2025.06.005",
+   "title": "Phage arabinosyl-hydroxy-cytosine DNA modifications result in distinct evasion and sensitivity responses to phage defense systems",
+   "container": "Cell Host & Microbe",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Mahler",
+     "given": "Marina",
+     "orcid": ""
+    },
+    {
+     "family": "Cui",
+     "given": "Liang",
+     "orcid": ""
+    },
+    {
+     "family": "Smith",
+     "given": "Leah M.",
+     "orcid": ""
+    },
+    {
+     "family": "Wandera",
+     "given": "Katharina G.",
+     "orcid": ""
+    },
+    {
+     "family": "Dietrich",
+     "given": "Oliver",
+     "orcid": ""
+    },
+    {
+     "family": "Mayo-Muñoz",
+     "given": "David",
+     "orcid": ""
+    },
+    {
+     "family": "Balamkundu",
+     "given": "Seetharamsing",
+     "orcid": ""
+    },
+    {
+     "family": "Lee",
+     "given": "Megan En",
+     "orcid": ""
+    },
+    {
+     "family": "Ye",
+     "given": "Hong",
+     "orcid": ""
+    },
+    {
+     "family": "Liu",
+     "given": "Chuan-Fa",
+     "orcid": ""
+    },
+    {
+     "family": "Wu",
+     "given": "Junzhou",
+     "orcid": ""
+    },
+    {
+     "family": "Mathew",
+     "given": "Juby",
+     "orcid": ""
+    },
+    {
+     "family": "Dubrulle",
+     "given": "Jeremy",
+     "orcid": ""
+    },
+    {
+     "family": "Malone",
+     "given": "Lucia M.",
+     "orcid": ""
+    },
+    {
+     "family": "Jackson",
+     "given": "Simon A.",
+     "orcid": ""
+    },
+    {
+     "family": "Fairbanks",
+     "given": "Antony J.",
+     "orcid": ""
+    },
+    {
+     "family": "Dedon",
+     "given": "Peter C.",
+     "orcid": ""
+    },
+    {
+     "family": "Brouns",
+     "given": "Stan J.J.",
+     "orcid": ""
+    },
+    {
+     "family": "Fineran",
+     "given": "Peter C.",
+     "orcid": "0000-0002-4639-6704"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.chom.2025.06.005",
+   "sources": [
+    "data-citation-corpus"
+   ],
+   "also_as": []
+  }
+ ]
+}

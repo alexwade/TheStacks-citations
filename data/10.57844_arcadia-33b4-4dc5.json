@@ -1,0 +1,438 @@
+{
+ "doi": "10.57844/arcadia-33b4-4dc5",
+ "count": 12,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-33b4-4dc5"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-mxf9-th4q",
+   "title": "Coherent Raman imaging of live, unfixed Saccharomyces cerevisiae and mutants aah1∆ and rad6∆",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-raman-imaging-cerevisiae-mutants",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-xemg-d6wv",
+   "title": "Coherent Raman imaging of live, unfixed Schizosaccharomyces pombe and mutants dea2 and pdf1",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-pombe-mutants-srs-cars/",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-61hk-a7gd",
+   "title": "Modular CRISPR landing pads for Chlamydomonas reinhardtii",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Caddell",
+     "given": "Daniel",
+     "orcid": "0000-0003-4005-7151"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron",
+     "orcid": "0000-0001-9504-6375"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-crispr-landing-pads-chlamy",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-ugg5-emyd",
+   "title": "A framework for modeling human monogenic diseases by deploying organism selection",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-b89a-7e76",
+   "title": "An experimental and computational workflow to characterize nematode motility behavior",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Cheveralls",
+     "given": "Keith",
+     "orcid": "0000-0002-4157-6087"
+    },
+    {
+     "family": "Donnelly",
+     "given": "Justin",
+     "orcid": "0009-0000-1480-7372"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-nematode-motility",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-prc5-56p7",
+   "title": "Assembling and annotating an Asgard archaea and giant virus dataset of over 840,000 proteins",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Goldstein",
+     "given": "Stephen A.",
+     "orcid": "0000-0002-9397-1097"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-archaea-giant-virus-protein-annotation",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-4e3b-bbea",
+   "title": "Comparative phylogenomic analysis of chelicerates points to gene families associated with long-term suppression of host detection",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chelicerate-detection-suppression",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1007/978-3-031-90252-9_19",
+   "title": "Decoding the Functional Interactome of Non-model Organisms with PHILHARMONIC",
+   "container": "Lecture Notes in Computer Science",
+   "year": 2025,
+   "type": "book-chapter",
+   "authors": [
+    {
+     "family": "Sledzieski",
+     "given": "Sam",
+     "orcid": ""
+    },
+    {
+     "family": "Versavel",
+     "given": "Charlotte",
+     "orcid": ""
+    },
+    {
+     "family": "Singh",
+     "given": "Rohit",
+     "orcid": ""
+    },
+    {
+     "family": "Ocitti",
+     "given": "Faith",
+     "orcid": ""
+    },
+    {
+     "family": "Devkota",
+     "given": "Kapil",
+     "orcid": ""
+    },
+    {
+     "family": "Kumar",
+     "given": "Lokender",
+     "orcid": ""
+    },
+    {
+     "family": "Shpilker",
+     "given": "Polina",
+     "orcid": ""
+    },
+    {
+     "family": "Roger",
+     "given": "Liza",
+     "orcid": ""
+    },
+    {
+     "family": "Yang",
+     "given": "Jinkyu",
+     "orcid": ""
+    },
+    {
+     "family": "Lewinski",
+     "given": "Nastassja",
+     "orcid": ""
+    },
+    {
+     "family": "Putnam",
+     "given": "Hollie",
+     "orcid": ""
+    },
+    {
+     "family": "Berger",
+     "given": "Bonnie",
+     "orcid": ""
+    },
+    {
+     "family": "Klein-Seetharaman",
+     "given": "Judith",
+     "orcid": ""
+    },
+    {
+     "family": "Cowen",
+     "given": "Lenore",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1007/978-3-031-90252-9_19",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-bp0f-v1xx",
+   "title": "Modeling human monogenic diseases using the choanoflagellate Salpingoeca rosetta",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases-salpingoeca-rosetta",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-084m-a3v2",
+   "title": "Modeling human monogenic diseases using the tunicate Ciona intestinalis",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases-ciona-intestinalis",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-48b0-607a",
+   "title": "A data-driven approach to match organisms and research problems",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-selecting-better-models",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-fe2a-711e",
+   "title": "Rescuing Chlamydomonas motility in mutants modeling spermatogenic failure",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlamy-spgf",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "doi": "10.57844/arcadia-tuvv-w59k",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-tuvv-w59k"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.02.17.706292",
+   "title": "Beyond additivity: zero-shot methods cannot predict impact of epistasis on protein properties and function",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Kolchina",
+     "given": "Anastasia",
+     "orcid": "0009-0001-3115-8279"
+    },
+    {
+     "family": "Dubanevics",
+     "given": "Igors",
+     "orcid": "0000-0002-9989-6649"
+    },
+    {
+     "family": "Kondrashov",
+     "given": "Fyodor A.",
+     "orcid": "0000-0001-8243-4694"
+    },
+    {
+     "family": "Kalinina",
+     "given": "Olga V.",
+     "orcid": "0000-0002-9445-477X"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.02.17.706292",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

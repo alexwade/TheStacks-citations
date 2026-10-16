@@ -1,0 +1,333 @@
+{
+ "doi": "10.57844/arcadia-w8xt-pc81",
+ "count": 4,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-w8xt-pc81"
+ ],
+ "citations": [
+  {
+   "doi": "10.1038/s41592-025-02625-2",
+   "title": "Efficient and robust search of microbial genomes via phylogenetic compression",
+   "container": "Nature Methods",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Břinda",
+     "given": "Karel",
+     "orcid": "0000-0003-0200-557X"
+    },
+    {
+     "family": "Lima",
+     "given": "Leandro",
+     "orcid": ""
+    },
+    {
+     "family": "Pignotti",
+     "given": "Simone",
+     "orcid": "0009-0003-3660-6960"
+    },
+    {
+     "family": "Quinones-Olvera",
+     "given": "Natalia",
+     "orcid": "0000-0002-4612-6819"
+    },
+    {
+     "family": "Salikhov",
+     "given": "Kamil",
+     "orcid": ""
+    },
+    {
+     "family": "Chikhi",
+     "given": "Rayan",
+     "orcid": "0000-0003-1099-8735"
+    },
+    {
+     "family": "Kucherov",
+     "given": "Gregory",
+     "orcid": "0000-0001-5899-5424"
+    },
+    {
+     "family": "Iqbal",
+     "given": "Zamin",
+     "orcid": "0000-0001-8466-7547"
+    },
+    {
+     "family": "Baym",
+     "given": "Michael",
+     "orcid": "0000-0003-1303-5598"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41592-025-02625-2",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.1101/2023.04.15.536996"
+   ]
+  },
+  {
+   "doi": "10.21203/rs.3.rs-7149250/v1",
+   "title": "In silico analysis indicate putative action modes of At2g47590 (GERALT) and At4g25290 (TATOOINE) proteins, two outcast of Arabidospsis thaliana cryptochrome/photolyase family",
+   "container": "Research Square",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Walczewska-Szewc",
+     "given": "Katarzyna",
+     "orcid": ""
+    },
+    {
+     "family": "Góralski",
+     "given": "Grzegorz",
+     "orcid": ""
+    },
+    {
+     "family": "Sztatelman",
+     "given": "Olga",
+     "orcid": ""
+    },
+    {
+     "family": "Leja",
+     "given": "Katarzyna",
+     "orcid": ""
+    },
+    {
+     "family": "Strzałka",
+     "given": "Wojciech",
+     "orcid": ""
+    },
+    {
+     "family": "Banaś",
+     "given": "Agnieszka Katarzyna",
+     "orcid": ""
+    },
+    {
+     "family": "Grzyb",
+     "given": "Joanna",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-7149250/v1",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1007/s10661-025-14781-1",
+   "title": "Multi-marker metagenomic assessment of eukaryotic communities in Najafgarh Drain reveals public health and ecological risks",
+   "container": "Environmental Monitoring and Assessment",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Singh",
+     "given": "Gaurav",
+     "orcid": ""
+    },
+    {
+     "family": "Tyagi",
+     "given": "Inderjeet",
+     "orcid": ""
+    },
+    {
+     "family": "Tyagi",
+     "given": "Kaomud",
+     "orcid": ""
+    },
+    {
+     "family": "Kumar",
+     "given": "Vikas",
+     "orcid": ""
+    },
+    {
+     "family": "Donthu",
+     "given": "Ravi Kiran",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1007/s10661-025-14781-1",
+   "sources": [
+    "data-citation-corpus",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.21203/rs.3.rs-7905776/v1",
+   "title": "Recent European origin of azole resistance in the critical priority fungal pathogen Aspergillus fumigatus",
+   "container": "Research Square",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Fisher",
+     "given": "Matthew",
+     "orcid": "0000-0002-1862-6402"
+    },
+    {
+     "family": "Rhodes",
+     "given": "Johanna",
+     "orcid": "0000-0002-1338-7860"
+    },
+    {
+     "family": "Chown",
+     "given": "Harry",
+     "orcid": "0000-0002-5331-4711"
+    },
+    {
+     "family": "Leitao",
+     "given": "Rodrigo",
+     "orcid": ""
+    },
+    {
+     "family": "Hemmings",
+     "given": "Sam",
+     "orcid": ""
+    },
+    {
+     "family": "Stanford",
+     "given": "Felicia",
+     "orcid": ""
+    },
+    {
+     "family": "Dyer",
+     "given": "Paul",
+     "orcid": "0000-0003-0237-026X"
+    },
+    {
+     "family": "Abdolrasouli",
+     "given": "Alireza",
+     "orcid": ""
+    },
+    {
+     "family": "Rhijn",
+     "given": "Norman van",
+     "orcid": "0000-0001-6722-2757"
+    },
+    {
+     "family": "Chaudhry",
+     "given": "Zain",
+     "orcid": ""
+    },
+    {
+     "family": "Simmons",
+     "given": "Ben",
+     "orcid": ""
+    },
+    {
+     "family": "Armstrong-James",
+     "given": "Darius",
+     "orcid": ""
+    },
+    {
+     "family": "Verweij",
+     "given": "Paul",
+     "orcid": "0000-0002-8600-9860"
+    },
+    {
+     "family": "Bromley",
+     "given": "Michael",
+     "orcid": "0000-0002-7611-0201"
+    },
+    {
+     "family": "Bottery",
+     "given": "Michael",
+     "orcid": "0000-0001-5790-1756"
+    },
+    {
+     "family": "Brackin",
+     "given": "Amelie",
+     "orcid": ""
+    },
+    {
+     "family": "Fraaije",
+     "given": "Bart",
+     "orcid": "0000-0001-8176-2258"
+    },
+    {
+     "family": "Bader",
+     "given": "Oliver",
+     "orcid": "0000-0002-1534-440X"
+    },
+    {
+     "family": "Fernandez",
+     "given": "Clara",
+     "orcid": ""
+    },
+    {
+     "family": "Shelton",
+     "given": "Jennifer",
+     "orcid": ""
+    },
+    {
+     "family": "Alghamdi",
+     "given": "Asmaa",
+     "orcid": "0000-0002-9117-7164"
+    },
+    {
+     "family": "Wu",
+     "given": "Chi-Jung",
+     "orcid": ""
+    },
+    {
+     "family": "Toyotome",
+     "given": "Takahito",
+     "orcid": ""
+    },
+    {
+     "family": "Duong",
+     "given": "Tra-My",
+     "orcid": ""
+    },
+    {
+     "family": "Lockhart",
+     "given": "Shawn",
+     "orcid": "0000-0002-4383-5994"
+    },
+    {
+     "family": "Bignell",
+     "given": "Elaine",
+     "orcid": "0000-0001-7748-1920"
+    },
+    {
+     "family": "Houbraken",
+     "given": "Jos",
+     "orcid": ""
+    },
+    {
+     "family": "Hagen",
+     "given": "Ferry",
+     "orcid": ""
+    },
+    {
+     "family": "Beardsley",
+     "given": "Justin",
+     "orcid": "0000-0003-1978-1559"
+    },
+    {
+     "family": "Tangwattanachuleeporn",
+     "given": "Marut",
+     "orcid": ""
+    },
+    {
+     "family": "Mushi",
+     "given": "Martha",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-7905776/v1",
+   "sources": [
+    "europepmc"
+   ],
+   "also_as": []
+  }
+ ]
+}

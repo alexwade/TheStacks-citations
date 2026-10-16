@@ -1,0 +1,39 @@
+{
+ "doi": "10.57844/arcadia-v1bg-6b60",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-v1bg-6b60"
+ ],
+ "citations": [
+  {
+   "doi": "10.1038/s41467-025-60470-5",
+   "title": "Experimental ecology and the balance between realism and feasibility in aquatic ecosystems",
+   "container": "Nature Communications",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Sasaki",
+     "given": "Matthew",
+     "orcid": "0000-0001-5560-5363"
+    },
+    {
+     "family": "Isanta-Navarro",
+     "given": "Jana",
+     "orcid": "0000-0002-6168-4499"
+    },
+    {
+     "family": "Govaert",
+     "given": "Lynn",
+     "orcid": "0000-0001-8326-3591"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41467-025-60470-5",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+citations.db
+harvest.log
+.env
+poller.log
+poller.log.1
+.DS_Store

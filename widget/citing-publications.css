@@ -1,0 +1,162 @@
+/* Citing-publications widget.
+   Scoped under .cp-* and theme-aware: tokens are defined for light, redefined
+   for dark via prefers-color-scheme, so the widget inherits the page's mood
+   without the host having to configure anything. Override any token to match
+   The Stacks' own palette. */
+
+.cp-details {
+  --cp-fg:        #1a1a1a;
+  --cp-muted:     #5c5c5c;
+  --cp-faint:     #8a8a8a;
+  --cp-rule:      #e2e2e2;
+  --cp-accent:    #0b5ea8;
+  --cp-chip-bg:   #eef2f6;
+  --cp-surface:   transparent;
+
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: var(--cp-fg);
+  background: var(--cp-surface);
+  border-top: 1px solid var(--cp-rule);
+  margin: 2rem 0 0;
+  padding-top: 0.5rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .cp-details {
+    --cp-fg:      #e8e8e8;
+    --cp-muted:   #a8a8a8;
+    --cp-faint:   #7d7d7d;
+    --cp-rule:    #343434;
+    --cp-accent:  #6fb3f2;
+    --cp-chip-bg: #262b31;
+  }
+}
+
+.cp-summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0;
+  font-weight: 600;
+  color: var(--cp-accent);
+  user-select: none;
+}
+.cp-summary::-webkit-details-marker { display: none; }
+
+/* Disclosure triangle drawn in CSS so there is no icon dependency. */
+.cp-summary::before {
+  content: "";
+  width: 0; height: 0;
+  border-left: 0.4em solid currentColor;
+  border-top: 0.3em solid transparent;
+  border-bottom: 0.3em solid transparent;
+  transition: transform 0.15s ease;
+  flex: none;
+}
+.cp-details[open] > .cp-summary::before { transform: rotate(90deg); }
+.cp-summary:hover .cp-summary-text { text-decoration: underline; }
+.cp-summary:focus-visible { outline: 2px solid var(--cp-accent); outline-offset: 2px; }
+
+.cp-count {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--cp-muted);
+  background: var(--cp-chip-bg);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+}
+
+.cp-list {
+  margin: 0.4rem 0 0;
+  padding-left: 1.5rem;
+}
+
+.cp-item { margin: 0 0 1.1rem; padding-left: 0.2rem; }
+.cp-item::marker { color: var(--cp-faint); font-variant-numeric: tabular-nums; }
+
+.cp-title {
+  color: var(--cp-fg);
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+.cp-title:hover { color: var(--cp-accent); text-decoration: underline; }
+
+.cp-authors { color: var(--cp-muted); font-size: 0.88rem; margin-top: 0.15rem; }
+.cp-meta    { color: var(--cp-muted); font-size: 0.88rem; font-style: italic; }
+
+.cp-doi { font-size: 0.82rem; margin-top: 0.15rem; }
+.cp-doi a {
+  color: var(--cp-faint);
+  text-decoration: none;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.cp-doi a:hover { color: var(--cp-accent); text-decoration: underline; }
+
+.cp-foot {
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--cp-rule);
+  font-size: 0.78rem;
+  color: var(--cp-faint);
+}
+
+@media (max-width: 480px) {
+  .cp-list { padding-left: 1.1rem; }
+  .cp-details { font-size: 0.9rem; }
+}
+
+/* --- source badges -------------------------------------------------------
+   Shown next to each citation's DOI in advanced mode. Each source gets a hue
+   (set inline from the JS registry) and the badge derives its background,
+   border and text from that one value, so adding a source needs no CSS.
+   Badges differ in lightness as well as hue, so they remain distinguishable
+   without colour. The title attribute carries the full source name. */
+
+.cp-badges {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin-left: 0.5rem;
+  vertical-align: middle;
+}
+
+.cp-badge {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  padding: 0 0.38rem;
+  border-radius: 0.22rem;
+  color:        hsl(var(--cp-badge-hue) 62% 28%);
+  background:   hsl(var(--cp-badge-hue) 70% 94%);
+  border:       1px solid hsl(var(--cp-badge-hue) 50% 84%);
+  cursor: help;
+  white-space: nowrap;
+}
+
+@media (prefers-color-scheme: dark) {
+  .cp-badge {
+    color:      hsl(var(--cp-badge-hue) 70% 78%);
+    background: hsl(var(--cp-badge-hue) 38% 18%);
+    border-color: hsl(var(--cp-badge-hue) 32% 32%);
+  }
+}
+
+/* Badges are advanced-mode only; hidden unless the host opts in. */
+.cp-badges { display: none; }
+.cp-advanced .cp-badges { display: inline-flex; }
+
+.cp-empty {
+  margin: 0.5rem 0 0;
+  padding-left: 1.5rem;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--cp-faint);
+}
+
+.cp-item[hidden] { display: none; }

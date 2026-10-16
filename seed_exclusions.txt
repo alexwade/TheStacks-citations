@@ -1,0 +1,6 @@
+# DOIs under our prefixes that are deliberately NOT tracked.
+# check_seed.py reads this so the same records are not re-proposed every run.
+# Format:  <doi>  # <label>: <reason> [<date>]
+10.57844/phze-aa86  # test-record: title matches /\bdo not cite\b/: 'DO NOT CITE - TEST' [2026-10-12]
+10.57844/1a71ef4d.4a6730eb  # duplicate-title: same title as 10.57844/arcadia-3w15-6f78, already tracked [2026-10-12]
+10.82153/jkxj-tw08.3  # duplicate-title: same title as 10.82153/nptr-qp17, already tracked [2026-10-16]

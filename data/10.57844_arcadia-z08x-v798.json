@@ -1,0 +1,89 @@
+{
+ "doi": "10.57844/arcadia-z08x-v798",
+ "count": 2,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-z08x-v798"
+ ],
+ "citations": [
+  {
+   "doi": "10.1128/mbio.01770-25",
+   "title": "Rethinking large-scale phylogenomics with EukPhylo v.1.0, a flexible toolkit to enable phylogeny-informed data curation and analyses of diverse eukaryotic lineages",
+   "container": "mBio",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Katz",
+     "given": "Laura A.",
+     "orcid": "0000-0002-9138-4702"
+    },
+    {
+     "family": "Leleu",
+     "given": "Marie",
+     "orcid": ""
+    },
+    {
+     "family": "Ani",
+     "given": "Godwin",
+     "orcid": ""
+    },
+    {
+     "family": "Gawron",
+     "given": "Rebecca",
+     "orcid": ""
+    },
+    {
+     "family": "Cote-L'Heureux",
+     "given": "Auden",
+     "orcid": "0000-0001-5793-7695"
+    }
+   ],
+   "url": "https://doi.org/10.1128/mbio.01770-25",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.1101/2024.08.19.607962"
+   ]
+  },
+  {
+   "doi": "10.1002/aps3.11627",
+   "title": "Different orthology inference algorithms generate similar predicted orthogroups among Brassicaceae species",
+   "container": "Applications in Plant Sciences",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Liao",
+     "given": "Irene T.",
+     "orcid": "0000-0002-2904-4117"
+    },
+    {
+     "family": "Sears",
+     "given": "Karen E.",
+     "orcid": ""
+    },
+    {
+     "family": "Hileman",
+     "given": "Lena C.",
+     "orcid": ""
+    },
+    {
+     "family": "Nikolov",
+     "given": "Lachezar A.",
+     "orcid": "0000-0003-1594-6416"
+    }
+   ],
+   "url": "https://doi.org/10.1002/aps3.11627",
+   "sources": [
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

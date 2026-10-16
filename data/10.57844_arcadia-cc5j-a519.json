@@ -1,0 +1,45 @@
+{
+ "doi": "10.57844/arcadia-cc5j-a519",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-cc5j-a519"
+ ],
+ "citations": [
+  {
+   "doi": "10.1109/cibcb58642.2024.10702116",
+   "title": "EURYALE: A versatile Nextflow pipeline for taxonomic classification and functional annotation of metagenomics data",
+   "container": "2024 IEEE Conference on Computational Intelligence in Bioinformatics and Computational Biology (CIBCB)",
+   "year": 2024,
+   "type": "proceedings-article",
+   "authors": [
+    {
+     "family": "Cavalcante",
+     "given": "João Vitor F.",
+     "orcid": ""
+    },
+    {
+     "family": "Dantas de Souza",
+     "given": "Iara",
+     "orcid": ""
+    },
+    {
+     "family": "Morais",
+     "given": "Diego A. A.",
+     "orcid": ""
+    },
+    {
+     "family": "Dalmolin",
+     "given": "Rodrigo J. S.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1109/cibcb58642.2024.10702116",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

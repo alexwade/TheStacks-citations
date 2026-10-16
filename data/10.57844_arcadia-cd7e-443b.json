@@ -1,0 +1,165 @@
+{
+ "doi": "10.57844/arcadia-cd7e-443b",
+ "count": 5,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-cd7e-443b"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-xemg-d6wv",
+   "title": "Coherent Raman imaging of live, unfixed Schizosaccharomyces pombe and mutants dea2 and pdf1",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-pombe-mutants-srs-cars/",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-kn60-kxsk",
+   "title": "SpectraLoRA: A graph neural network to predict simulated and experimental Raman spectra",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Khorana",
+     "given": "Rahul",
+     "orcid": "0000-0001-8795-1623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-spectralora-molecular-alignment",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-f4fe-ep62",
+   "title": "Spontaneous Raman spectroscopy detects chemical perturbation of protein structure",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Mavrici",
+     "given": "Daniela",
+     "orcid": "0000-0001-5843-423X"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-raman-protein-analysis",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-pcd5-kbze",
+   "title": "Which Raman spectroscopy methods scale for high-throughput biology?",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-7vbd-n3ry",
+   "title": "AutoOpenRaman: Low-cost, automated Raman spectroscopy",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-autoopenraman",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  }
+ ]
+}

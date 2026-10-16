@@ -1,0 +1,59 @@
+{
+ "doi": "10.57844/arcadia-1ey9-j808",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-1ey9-j808"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2025.12.10.693272",
+   "title": "The Incoming Influenza Genome Assembles a Host RBP Network that Orchestrates Viral RNA Synthesis",
+   "container": "bioRxiv",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Clarke",
+     "given": "Stephen",
+     "orcid": "0000-0003-0830-1388"
+    },
+    {
+     "family": "Patel",
+     "given": "Deep B.",
+     "orcid": "0009-0007-5310-6764"
+    },
+    {
+     "family": "Ascura",
+     "given": "Andrea",
+     "orcid": "0009-0009-2962-884X"
+    },
+    {
+     "family": "Wiser",
+     "given": "Caroline L.",
+     "orcid": "0000-0001-9100-8144"
+    },
+    {
+     "family": "Pennise",
+     "given": "Jennifer L.",
+     "orcid": ""
+    },
+    {
+     "family": "Lisy",
+     "given": "Samantha M.",
+     "orcid": "0000-0002-9161-4002"
+    },
+    {
+     "family": "Ascano",
+     "given": "Manuel",
+     "orcid": "0000-0002-9370-5493"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2025.12.10.693272",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "doi": "10.57844/arcadia-68c2-7g2y",
+ "count": 2,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-68c2-7g2y"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-kdw3-emfz",
+   "title": "Data Hub: Automated capture and processing of lab instrument data",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Wasim Amiri",
+     "given": "Wasim Amiri",
+     "orcid": "0009-0004-5815-6283"
+    },
+    {
+     "family": "Hosny",
+     "given": "Ahmed",
+     "orcid": "0000-0002-1844-481X"
+    },
+    {
+     "family": "Kohli",
+     "given": "Peter",
+     "orcid": "0009-0007-7637-2897"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-data-hub",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-3sg3-zwn1",
+   "title": "Strategizing the search for bio-utility: A framework for evolution-integrated in silico bioprospecting",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-search-strategy-bio-utility",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  }
+ ]
+}

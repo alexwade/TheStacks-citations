@@ -1,0 +1,46 @@
+{
+ "doi": "10.57844/arcadia-a7cb-9f5c",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-a7cb-9f5c"
+ ],
+ "citations": [
+  {
+   "doi": "10.1242/jcs.261660",
+   "title": "Actin network evolution as a key driver of eukaryotic diversification",
+   "container": "Journal of Cell Science",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Velle",
+     "given": "Katrina B.",
+     "orcid": "0000-0002-9985-9522"
+    },
+    {
+     "family": "Swafford",
+     "given": "Andrew J. M.",
+     "orcid": "0000-0001-7687-9662"
+    },
+    {
+     "family": "Garner",
+     "given": "Ethan",
+     "orcid": ""
+    },
+    {
+     "family": "Fritz-Laylin",
+     "given": "Lillian K.",
+     "orcid": "0000-0002-9237-9403"
+    }
+   ],
+   "url": "https://doi.org/10.1242/jcs.261660",
+   "sources": [
+    "europepmc",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  }
+ ]
+}

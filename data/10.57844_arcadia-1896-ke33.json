@@ -1,0 +1,285 @@
+{
+ "doi": "10.57844/arcadia-1896-ke33",
+ "count": 5,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-1896-ke33"
+ ],
+ "citations": [
+  {
+   "doi": "10.1371/journal.pone.0350824",
+   "title": "Cloacal microbiome variation in wild and captive Eastern Indigo Snakes (Drymarchon couperi) with and without Cryptosporidium serpentis infection",
+   "container": "PLOS One",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Brown",
+     "given": "Christopher Roger",
+     "orcid": "0009-0002-3587-3525"
+    },
+    {
+     "family": "Yacoub",
+     "given": "Mark Nikolaus",
+     "orcid": ""
+    },
+    {
+     "family": "Bogan",
+     "given": "James E.",
+     "orcid": ""
+    },
+    {
+     "family": "Buehler",
+     "given": "Matthew D.",
+     "orcid": ""
+    },
+    {
+     "family": "Hoffman",
+     "given": "Michelle Lea",
+     "orcid": ""
+    },
+    {
+     "family": "Krumbeck",
+     "given": "Janina Alessandra",
+     "orcid": ""
+    },
+    {
+     "family": "Loughman",
+     "given": "Zachary J.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1371/journal.pone.0350824",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1186/s13073-026-01724-9",
+   "title": "Decoding the microbiome and resistome of advanced chronic liver disease through long-read metagenomics",
+   "container": "Genome Medicine",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Trivett",
+     "given": "Hannah",
+     "orcid": ""
+    },
+    {
+     "family": "Dalby",
+     "given": "Matthew J.",
+     "orcid": ""
+    },
+    {
+     "family": "Peel",
+     "given": "Ned",
+     "orcid": ""
+    },
+    {
+     "family": "Heavens",
+     "given": "Darren",
+     "orcid": ""
+    },
+    {
+     "family": "Kiu",
+     "given": "Raymond",
+     "orcid": ""
+    },
+    {
+     "family": "Acuna-Gonzalez",
+     "given": "Antia",
+     "orcid": ""
+    },
+    {
+     "family": "Mohamad",
+     "given": "Merianne",
+     "orcid": ""
+    },
+    {
+     "family": "Humayun",
+     "given": "Gul",
+     "orcid": ""
+    },
+    {
+     "family": "Leggett",
+     "given": "Richard M.",
+     "orcid": ""
+    },
+    {
+     "family": "Patel",
+     "given": "Vishal C.",
+     "orcid": ""
+    },
+    {
+     "family": "Hall",
+     "given": "Lindsay J.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1186/s13073-026-01724-9",
+   "sources": [
+    "data-citation-corpus",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": [
+    "10.64898/2025.12.09.693164"
+   ]
+  },
+  {
+   "doi": "10.1111/1462-2920.70199",
+   "title": "Genome‐Resolved Approach of Guerrero Negro Hypersaline Microbial Mats Reveals the Metabolic Potential of Key Players in a Stratified Community",
+   "container": "Environmental Microbiology",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Martínez‐Mercado",
+     "given": "Miguel A.",
+     "orcid": "0000-0003-2429-8772"
+    },
+    {
+     "family": "Latisnere‐Barragán",
+     "given": "Hever",
+     "orcid": "0000-0003-4617-7584"
+    },
+    {
+     "family": "Ramírez‐Arenas",
+     "given": "Patricia J.",
+     "orcid": "0000-0002-5198-0390"
+    },
+    {
+     "family": "Vázquez‐Juárez",
+     "given": "Ricardo",
+     "orcid": ""
+    },
+    {
+     "family": "García‐Maldonado",
+     "given": "José Q.",
+     "orcid": "0000-0001-7023-3916"
+    },
+    {
+     "family": "López‐Cortés",
+     "given": "Alejandro",
+     "orcid": "0000-0002-7567-3133"
+    }
+   ],
+   "url": "https://doi.org/10.1111/1462-2920.70199",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.3897/mbmg.9.144935",
+   "title": "Markers or metagenomes: sequencing marine eukaryotic DNA for better biodiversity surveys",
+   "container": "Metabarcoding and Metagenomics",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Patin",
+     "given": "Nastassia V.",
+     "orcid": "0000-0001-8522-7682"
+    },
+    {
+     "family": "Pitz",
+     "given": "Kathleen J.",
+     "orcid": "0000-0002-4931-8592"
+    },
+    {
+     "family": "Baker",
+     "given": "Jacoby D.",
+     "orcid": "0000-0002-0673-7535"
+    },
+    {
+     "family": "Chavez",
+     "given": "Francisco P.",
+     "orcid": "0000-0002-0691-292X"
+    },
+    {
+     "family": "Goodwin",
+     "given": "Kelly D.",
+     "orcid": "0000-0001-9583-8073"
+    }
+   ],
+   "url": "https://doi.org/10.3897/mbmg.9.144935",
+   "sources": [
+    "data-citation-corpus",
+    "openalex",
+    "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1093/nar/gkae364",
+   "title": "Mibianto: ultra-efficient online microbiome analysis through k-mer based metagenomics",
+   "container": "Nucleic Acids Research",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Hirsch",
+     "given": "Pascal",
+     "orcid": "0000-0003-4152-9931"
+    },
+    {
+     "family": "Molano",
+     "given": "Leidy-Alejandra G",
+     "orcid": ""
+    },
+    {
+     "family": "Engel",
+     "given": "Annika",
+     "orcid": "0000-0001-5570-3115"
+    },
+    {
+     "family": "Zentgraf",
+     "given": "Jens",
+     "orcid": ""
+    },
+    {
+     "family": "Rahmann",
+     "given": "Sven",
+     "orcid": ""
+    },
+    {
+     "family": "Hannig",
+     "given": "Matthias",
+     "orcid": ""
+    },
+    {
+     "family": "Müller",
+     "given": "Rolf",
+     "orcid": ""
+    },
+    {
+     "family": "Kern",
+     "given": "Fabian",
+     "orcid": "0000-0002-8223-3750"
+    },
+    {
+     "family": "Keller",
+     "given": "Andreas",
+     "orcid": "0000-0002-5361-0895"
+    },
+    {
+     "family": "Schmartz",
+     "given": "Georges P",
+     "orcid": "0000-0002-9627-9223"
+    }
+   ],
+   "url": "https://doi.org/10.1093/nar/gkae364",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

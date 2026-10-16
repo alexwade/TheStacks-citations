@@ -1,0 +1,76 @@
+{
+ "doi": "10.57844/arcadia-znum-bm22",
+ "count": 1,
+ "generated": "2026-10-15",
+ "versions": [
+  "10.57844/arcadia-znum-bm22"
+ ],
+ "citations": [
+  {
+   "doi": "10.7554/elife.109644",
+   "title": "Separating selection from mutation in antibody language models",
+   "container": "eLife",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Matsen",
+     "given": "Frederick A",
+     "orcid": "0000-0003-0607-6025"
+    },
+    {
+     "family": "Dumm",
+     "given": "Will",
+     "orcid": "0000-0002-8617-476X"
+    },
+    {
+     "family": "Sung",
+     "given": "Kevin",
+     "orcid": "0000-0002-7289-845X"
+    },
+    {
+     "family": "Johnson",
+     "given": "Mackenzie M",
+     "orcid": "0000-0002-3915-2023"
+    },
+    {
+     "family": "Rich",
+     "given": "David H",
+     "orcid": ""
+    },
+    {
+     "family": "Starr",
+     "given": "Tyler N",
+     "orcid": "0000-0001-6713-6904"
+    },
+    {
+     "family": "Song",
+     "given": "Yun S",
+     "orcid": "0000-0002-0734-9868"
+    },
+    {
+     "family": "Fukuyama",
+     "given": "Julia",
+     "orcid": "0000-0002-7590-5563"
+    },
+    {
+     "family": "Haddox",
+     "given": "Hugh K",
+     "orcid": "0000-0001-8324-8324"
+    }
+   ],
+   "url": "https://doi.org/10.7554/elife.109644",
+   "sources": [
+    "data-citation-corpus",
+    "europepmc",
+    "openalex"
+   ],
+   "also_as": [
+    "10.1101/2025.10.21.683652",
+    "10.7554/elife.109644.1",
+    "10.7554/elife.109644.2",
+    "10.7554/elife.109644.3"
+   ]
+  }
+ ]
+}
