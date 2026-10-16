@@ -2,32 +2,31 @@
 
 Finds out who cites publications in The Stacks, and shows it on the page.
 
-Arcadia Science (`10.57844`) and Radial (`10.82153`) register their DOIs with
-DataCite, which records that a publication exists but not who went on to cite
+The Stacks DOIs - Arcadia Science (`10.57844`) and Radial (`10.82153`) - are registered 
+with DataCite, which records that a publication exists but not who went on to cite
 it. No single index answers that: OpenAlex and OpenCitations read parsed
 reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
 Count Data Citation Corpus text-mines data mentions, and Google Scholar sees
 things none of them do but has no API. Of the 104 distinct citation edges
 currently held, **64 are reported by exactly one source** — so this harvests
-all of them, keeps
-one deduplicated store with provenance per source, and publishes a static JSON
-feed that a small JavaScript widget renders as *"Show citing publications"* on
-a Stacks page.
+all of them, keeps one deduplicated store with provenance per source, and 
+publishes a static JSON feed that a small JavaScript widget renders as 
+*"Show citing publications"* on a The Stacks page.
 
-Two problems get most of the attention here. **Counting DOIs is not counting
-works** — one paper can be cited as a bioRxiv preprint, a journal article and
-three eLife reviewed-preprint versions, and one Radial work can be cited under
-any of its version DOIs — so edges are clustered into works before anything is
-counted or displayed. And **a zero is ambiguous**: a source reporting nothing
-new looks identical to a source that has silently broken, so provenance,
-per-source health and the raw-versus-clustered counts are all kept separate and
-reported separately.
+Two things to note:  **Counting DOIs is not counting
+works** — one paper can be cited by a bioRxiv preprint, a journal article and
+three eLife reviewed-preprint versions that are all versions of the same *Work*, 
+and one The Stacks pub can be cited under any of its version DOIs — so, edges 
+are clustered into **works** before anything is counted or displayed. 
+Also **a zero is ambiguous**: a source reporting nothing new looks identical to 
+a source that has silently broken, so provenance, per-source health and the 
+raw-versus-clustered counts are all kept separate and reported separately.
 
 Day to day it is meant to run itself. `poller.py` is the cron entry point: it
 checks DataCite for newly registered publications, polls only the sources whose
 turn has come — each on an interval that contracts when it yields and expands
 when it does not — and posts a summary to Slack. It invokes no model, so a
-quiet week costs nothing. (No cron entry is installed yet; see *Not done yet*.)
+quiet week costs nothing. 
 
 Three tiers, each independently runnable:
 
@@ -74,7 +73,7 @@ python3 config.py            # show what is loaded, secrets redacted
 | --- | --- |
 | `SLACK_WEBHOOK_URL` | Incoming Webhook for harvest summaries. **Secret** — Slack scans for leaked URLs and revokes them |
 | `SLACK_ENABLED` | `0` mutes posting without removing the URL |
-| `BQ_BILLING_PROJECT` | GCP project the corpus queries are billed to (`asteraradial`) |
+| `BQ_BILLING_PROJECT` | GCP project the corpus queries are billed to |
 | `BQ_TABLE` | Fully-qualified corpus table; falls back to `bq_table.txt` |
 
 `config.py` is the only module that parses `.env`. `require()` fails with a
@@ -93,7 +92,7 @@ deduplication, so an adapter never has to ask what is already known.
 | `data-citation-corpus` | 33 | 4 | Live on BigQuery, CC0, monthly release — see below |
 | `europepmc` | 21 | 1 | **Full-text** DOI match — finds Data Availability Statements |
 | `opencitations` | 19 | 0 | 180 req/min; citing ids arrive as a bundle |
-| `datacite-events` | 0 | 0 | Contributes nothing: its targets were all non-DOI (see below) |
+| `datacite-events` | 0 | 0 | So far contributes nothing: its targets were all non-DOI (see below) |
 
 171 source claims collapse to **104 raw edges** across 26 cited DOIs, and those
 collapse again to **90 citing works across 24 cited works** once version
@@ -104,7 +103,7 @@ clustering is applied (see *Versions*). Counts in this README are as of
 everything else: it matches the DOI as a literal string anywhere in full text,
 not in a parsed reference list. `FINDINGS.md` showed that is where data
 citations actually live, so it covers a blind spot the others share by
-construction.
+construction.  This may be superseded by the data-citation-corpus. Worth monitoring. 
 
 **DataCite Events currently contributes nothing.** Every relation it reported
 pointed at a non-DOI target — GitHub trees, `research.arcadiascience.com` pub
@@ -122,7 +121,7 @@ reported it. Corroboration across the 104 edges:
 | edges | 64 | 19 | 16 | 4 | 1 |
 
 Most edges are reported by exactly one source, which is the argument for
-keeping all of them wired up: no source is close to a superset of the others.
+keeping all of them wired up: no source so far is close to a superset of the others.
 
 Add a DOI to `seed_dois.txt` to start tracking it.
 
@@ -315,8 +314,6 @@ study, a 1999 jazz piece) correctly excluded.
 
 ### Data Citation Corpus on BigQuery
 
-Queried live, no TSV in the loop:
-
 ```
 ds-open-datasets.make_data_count.data_citations_latest
 ```
@@ -355,9 +352,8 @@ The classification survives into `edge_source.source_ref` as
 Primary**, which fits what `FINDINGS.md` says about reuse being the signal that
 matters here.
 
-**The live query returned exactly the 33 edges the one-off TSV had**, which is
-the result worth having: the migration is verified to change nothing except
-where the data comes from.
+**The live query returned exactly the 33 edges the previous one-off TSV had**, the 
+migration to live BQ query is verified to change nothing except where the data comes from.
 
 The `tsv` adapter is still in `harvest.py` (`python3 harvest.py tsv file.tsv`)
 but is no longer part of the flow — keep it for replaying an archived extract
