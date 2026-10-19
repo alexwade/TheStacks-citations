@@ -526,6 +526,17 @@
    ]
   },
   {
+   "id": "10.57844/arcadia-0zvp-xz86",
+   "title": "Paired long- and short-read metagenomics of cheese rind microbial communities at multiple time points",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-0zvp-xz86"
+   ]
+  },
+  {
    "id": "10.57844/arcadia-112f-5023",
    "title": "The phenotype-o-mat: A flexible tool for collecting visual phenotypes",
    "year": 2024,
@@ -552,7 +563,7 @@
    "title": "A new R package, sourmashconsumr, for analyzing and visualizing the outputs of sourmash",
    "year": 2023,
    "corpus": true,
-   "cited_by": 5,
+   "cited_by": 7,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-1896-ke33"
@@ -732,6 +743,17 @@
    "cites": 1,
    "versions": [
     "10.57844/arcadia-77d4-1c5d"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-7etp-pj24",
+   "title": "Quickly preprocessing and profiling microbial community sequencing data with a Nextflow workflow for metagenomics",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-7etp-pj24"
    ]
   },
   {
@@ -1242,6 +1264,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar",
     "openalex"
    ]
   },
@@ -1260,6 +1283,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex",
     "opencitations"
    ]
@@ -1270,7 +1294,8 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
-    "europepmc"
+    "europepmc",
+    "google-scholar"
    ]
   },
   {
@@ -1281,6 +1306,22 @@
     "data-citation-corpus",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-0zvp-xz86",
+   "target": "10.57844/arcadia-1896-ke33",
+   "kind": "intra",
+   "sources": [
+    "google-scholar"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-7etp-pj24",
+   "target": "10.57844/arcadia-1896-ke33",
+   "kind": "intra",
+   "sources": [
+    "google-scholar"
    ]
   },
   {

@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-1896-ke33",
- "count": 5,
+ "count": 7,
  "generated": "2026-10-19",
  "versions": [
   "10.57844/arcadia-1896-ke33"
@@ -52,7 +52,8 @@
    "url": "https://doi.org/10.1371/journal.pone.0350824",
    "sources": [
     "data-citation-corpus",
-    "europepmc"
+    "europepmc",
+    "google-scholar"
    ],
    "also_as": []
   },
@@ -122,6 +123,7 @@
    "url": "https://doi.org/10.1186/s13073-026-01724-9",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex",
     "opencitations"
    ],
@@ -277,7 +279,71 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-0zvp-xz86",
+   "title": "Paired long- and short-read metagenomics of cheese rind microbial communities at multiple time points",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/data-set-metagenomics-timecourse-cheese",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-7etp-pj24",
+   "title": "Quickly preprocessing and profiling microbial community sequencing data with a Nextflow workflow for metagenomics",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-metagenomics-workflow",
+   "sources": [
+    "google-scholar"
    ],
    "also_as": []
   }
