@@ -1,7 +1,7 @@
 {
- "generated": "2026-10-15",
+ "generated": "2026-10-19",
  "total_cited_works": 24,
- "total_citations": 90,
+ "total_citations": 97,
  "works": {
   "10.57844/arcadia-14b2-6f27": {
    "count": 1,
@@ -132,7 +132,7 @@
    "year": 2023
   },
   "10.57844/arcadia-jfbp-7p11": {
-   "count": 6,
+   "count": 13,
    "versions": [
     "10.57844/arcadia-jfbp-7p11"
    ],

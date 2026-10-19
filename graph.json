@@ -335,6 +335,17 @@
    ]
   },
   {
+   "id": "10.1111/2041-210x.70419",
+   "title": "HGTScanner : Detecting horizontal gene transfer at the fine scale using whole organelle genomes",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1111/2041-210x.70419"
+   ]
+  },
+  {
    "id": "10.1111/pbi.70526",
    "title": "LUCID: An Integrative Approach for Target Discovery and dsRNA Design in Plant Fungal Pathogens",
    "year": 2026,
@@ -419,7 +430,7 @@
    "year": 2025,
    "corpus": false,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.21203/rs.3.rs-7905776/v1"
    ]
@@ -531,7 +542,7 @@
    "year": 2024,
    "corpus": true,
    "cited_by": 1,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-14b2-6f27"
    ]
@@ -740,7 +751,7 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-8c5c-e47c"
    ]
@@ -784,7 +795,7 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 24,
-   "cites": 0,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-a5a6-1068"
    ]
@@ -926,10 +937,21 @@
    "title": "PreHGT: A scalable workflow that screens for horizontal gene transfer within and between kingdoms",
    "year": 2023,
    "corpus": true,
-   "cited_by": 6,
+   "cited_by": 13,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-jfbp-7p11"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-jqq0-y385",
+   "title": "Putative horizontal gene transfer events point to candidate genes involved in cross-species neuromodulation",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-jqq0-y385"
    ]
   },
   {
@@ -1106,6 +1128,17 @@
    "cites": 0,
    "versions": [
     "10.57844/arcadia-znum-bm22"
+   ]
+  },
+  {
+   "id": "10.59717/j.xinn-life.2026.100223",
+   "title": "Horizontal gene transfer in insects: Insights into origins, detection, and functional roles",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.59717/j.xinn-life.2026.100223"
    ]
   },
   {
@@ -1834,6 +1867,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex"
    ]
   },
@@ -1844,6 +1878,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar",
     "openalex",
     "opencitations"
    ]
@@ -1855,8 +1890,25 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.1111/2041-210x.70419",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "extra",
+   "sources": [
+    "google-scholar"
+   ]
+  },
+  {
+   "source": "10.21203/rs.3.rs-7905776/v1",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "extra",
+   "sources": [
+    "google-scholar"
    ]
   },
   {
@@ -1865,7 +1917,48 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-14b2-6f27",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "intra",
+   "sources": [
+    "google-scholar"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-8c5c-e47c",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "intra",
+   "sources": [
+    "google-scholar"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a5a6-1068",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "intra",
+   "sources": [
+    "google-scholar"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-jqq0-y385",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "intra",
+   "sources": [
+    "google-scholar"
+   ]
+  },
+  {
+   "source": "10.59717/j.xinn-life.2026.100223",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "extra",
+   "sources": [
+    "google-scholar"
    ]
   },
   {
@@ -1874,6 +1967,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex"
    ]
   },

@@ -262,7 +262,15 @@ def import_file(path, con, dry=False):
     print(f"  {fname:<34} rows={len(rows):>3}  resolved={len(pairs):>3} "
           f"(internal={internal})  unmatched={len(unmatched):>3}")
     if dry:
-        return 0, len(pairs)
+        # Count what WOULD be new rather than returning a placeholder zero.
+        # Returning 0 here made a dry run print "12 edges resolved, 0 new",
+        # which reads as "checked, found nothing" when nothing was checked --
+        # the same ambiguous-zero the harvest report works hard to avoid.
+        would_be_new = sum(
+            1 for c, g, _ in pairs
+            if not con.execute("SELECT 1 FROM edge WHERE cited_doi=? AND citing_doi=?",
+                               (c, g)).fetchone())
+        return would_be_new, len(pairs)
     new, seen = record_edges(con, pairs, "google-scholar")
     return new, seen
 

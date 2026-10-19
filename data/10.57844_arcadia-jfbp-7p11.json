@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-jfbp-7p11",
- "count": 6,
- "generated": "2026-10-15",
+ "count": 13,
+ "generated": "2026-10-19",
  "versions": [
   "10.57844/arcadia-jfbp-7p11"
  ],
@@ -32,11 +32,36 @@
    "url": "https://doi.org/10.3389/fbinf.2026.1891949",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex"
    ],
    "also_as": [
     "10.64898/2026.05.21.726852"
    ]
+  },
+  {
+   "doi": "10.1111/2041-210x.70419",
+   "title": "HGTScanner : Detecting horizontal gene transfer at the fine scale using whole organelle genomes",
+   "container": "Methods in Ecology and Evolution",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Cai",
+     "given": "Liming",
+     "orcid": "0000-0002-8982-2435"
+    },
+    {
+     "family": "Cohen",
+     "given": "Rachel O.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1111/2041-210x.70419",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
   },
   {
    "doi": "10.1007/s11274-026-05118-2",
@@ -78,6 +103,60 @@
    "also_as": []
   },
   {
+   "doi": "10.59717/j.xinn-life.2026.100223",
+   "title": "Horizontal gene transfer in insects: Insights into origins, detection, and functional roles",
+   "container": "The Innovation Life",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Zhan",
+     "given": "Dongwu",
+     "orcid": ""
+    },
+    {
+     "family": "Wang",
+     "given": "Zening",
+     "orcid": ""
+    },
+    {
+     "family": "Xia",
+     "given": "Jixing",
+     "orcid": ""
+    },
+    {
+     "family": "Duan",
+     "given": "Yuange",
+     "orcid": ""
+    },
+    {
+     "family": "Ma",
+     "given": "Ling",
+     "orcid": ""
+    },
+    {
+     "family": "Tian",
+     "given": "Li",
+     "orcid": ""
+    },
+    {
+     "family": "Cai",
+     "given": "Wanzhi",
+     "orcid": ""
+    },
+    {
+     "family": "Li",
+     "given": "Hu",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.59717/j.xinn-life.2026.100223",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
    "doi": "10.64898/2026.04.14.718449",
    "title": "The pangenome of Aspergillus fumigatus highlights the dynamics of gene gain-loss over evolutionary timescales in a human fungal pathogen",
    "container": "bioRxiv",
@@ -108,6 +187,7 @@
    "url": "https://doi.org/10.64898/2026.04.14.718449",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex"
    ],
    "also_as": []
@@ -144,6 +224,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar",
     "openalex",
     "opencitations"
    ],
@@ -185,7 +266,221 @@
    "url": "https://doi.org/10.1016/j.microb.2025.100282",
    "sources": [
     "data-citation-corpus",
+    "google-scholar",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.21203/rs.3.rs-7905776/v1",
+   "title": "Recent European origin of azole resistance in the critical priority fungal pathogen Aspergillus fumigatus",
+   "container": "Research Square",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Fisher",
+     "given": "Matthew",
+     "orcid": "0000-0002-1862-6402"
+    },
+    {
+     "family": "Rhodes",
+     "given": "Johanna",
+     "orcid": "0000-0002-1338-7860"
+    },
+    {
+     "family": "Chown",
+     "given": "Harry",
+     "orcid": "0000-0002-5331-4711"
+    },
+    {
+     "family": "Leitao",
+     "given": "Rodrigo",
+     "orcid": ""
+    },
+    {
+     "family": "Hemmings",
+     "given": "Sam",
+     "orcid": ""
+    },
+    {
+     "family": "Stanford",
+     "given": "Felicia",
+     "orcid": ""
+    },
+    {
+     "family": "Dyer",
+     "given": "Paul",
+     "orcid": "0000-0003-0237-026X"
+    },
+    {
+     "family": "Abdolrasouli",
+     "given": "Alireza",
+     "orcid": ""
+    },
+    {
+     "family": "Rhijn",
+     "given": "Norman van",
+     "orcid": "0000-0001-6722-2757"
+    },
+    {
+     "family": "Chaudhry",
+     "given": "Zain",
+     "orcid": ""
+    },
+    {
+     "family": "Simmons",
+     "given": "Ben",
+     "orcid": ""
+    },
+    {
+     "family": "Armstrong-James",
+     "given": "Darius",
+     "orcid": ""
+    },
+    {
+     "family": "Verweij",
+     "given": "Paul",
+     "orcid": "0000-0002-8600-9860"
+    },
+    {
+     "family": "Bromley",
+     "given": "Michael",
+     "orcid": "0000-0002-7611-0201"
+    },
+    {
+     "family": "Bottery",
+     "given": "Michael",
+     "orcid": "0000-0001-5790-1756"
+    },
+    {
+     "family": "Brackin",
+     "given": "Amelie",
+     "orcid": ""
+    },
+    {
+     "family": "Fraaije",
+     "given": "Bart",
+     "orcid": "0000-0001-8176-2258"
+    },
+    {
+     "family": "Bader",
+     "given": "Oliver",
+     "orcid": "0000-0002-1534-440X"
+    },
+    {
+     "family": "Fernandez",
+     "given": "Clara",
+     "orcid": ""
+    },
+    {
+     "family": "Shelton",
+     "given": "Jennifer",
+     "orcid": ""
+    },
+    {
+     "family": "Alghamdi",
+     "given": "Asmaa",
+     "orcid": "0000-0002-9117-7164"
+    },
+    {
+     "family": "Wu",
+     "given": "Chi-Jung",
+     "orcid": ""
+    },
+    {
+     "family": "Toyotome",
+     "given": "Takahito",
+     "orcid": ""
+    },
+    {
+     "family": "Duong",
+     "given": "Tra-My",
+     "orcid": ""
+    },
+    {
+     "family": "Lockhart",
+     "given": "Shawn",
+     "orcid": "0000-0002-4383-5994"
+    },
+    {
+     "family": "Bignell",
+     "given": "Elaine",
+     "orcid": "0000-0001-7748-1920"
+    },
+    {
+     "family": "Houbraken",
+     "given": "Jos",
+     "orcid": ""
+    },
+    {
+     "family": "Hagen",
+     "given": "Ferry",
+     "orcid": ""
+    },
+    {
+     "family": "Beardsley",
+     "given": "Justin",
+     "orcid": "0000-0003-1978-1559"
+    },
+    {
+     "family": "Tangwattanachuleeporn",
+     "given": "Marut",
+     "orcid": ""
+    },
+    {
+     "family": "Mushi",
+     "given": "Martha",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-7905776/v1",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-14b2-6f27",
+   "title": "Identification of capsid-like proteins in venomous and parasitic animals",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Poskanzer",
+     "given": "Kira E.",
+     "orcid": "0000-0003-4830-8891"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-venom-capsids",
+   "sources": [
+    "google-scholar"
    ],
    "also_as": []
   },
@@ -221,8 +516,131 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar",
     "openalex",
     "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-8c5c-e47c",
+   "title": "Icebox is a science-sharing strategy designed to encourage risk-taking",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-icebox-lessons",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-a5a6-1068",
+   "title": "ProteinCartography: Comparing proteins with structure-based maps for interactive exploration",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Cheveralls",
+     "given": "Keith",
+     "orcid": "0000-0002-4157-6087"
+    },
+    {
+     "family": "Gehring",
+     "given": "Jase",
+     "orcid": "0000-0002-3894-9495"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Mishne",
+     "given": "Gilad",
+     "orcid": "0009-0009-6858-0228"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-protein-cartography",
+   "sources": [
+    "google-scholar"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-jqq0-y385",
+   "title": "Putative horizontal gene transfer events point to candidate genes involved in cross-species neuromodulation",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-hgt-neuromodulators",
+   "sources": [
+    "google-scholar"
    ],
    "also_as": []
   }
