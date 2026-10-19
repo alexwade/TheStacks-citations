@@ -7,8 +7,8 @@ with DataCite, which records that a publication exists but not who went on to ci
 it. No single index answers that: OpenAlex and OpenCitations read parsed
 reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
 Count Data Citation Corpus text-mines data mentions, and Google Scholar sees
-things none of them do but has no API. Of the 104 distinct citation edges
-currently held, **64 are reported by exactly one source** — so this harvests
+things none of them do but has no API. Of the 111 distinct citation edges
+currently held, **70 are reported by exactly one source** — so this harvests
 all of them, keeps one deduplicated store with provenance per source, and 
 publishes a static JSON feed that a small JavaScript widget renders as 
 *"Show citing publications"* on a The Stacks page.
@@ -87,17 +87,17 @@ deduplication, so an adapter never has to ask what is already known.
 
 | Source | Claims | Unique | Notes |
 | --- | --- | --- | --- |
+| `google-scholar` | 60 | **50** | Manual, via Publish or Perish — see below. The only source of intra-corpus edges |
 | `openalex` | 50 | **16** | Highest yield. `cites:` filter, cursor-paged. Free, no key |
-| `google-scholar` | 48 | **43** | Manual, via Publish or Perish — see below. The only source of intra-corpus edges |
 | `data-citation-corpus` | 33 | 4 | Live on BigQuery, CC0, monthly release — see below |
 | `europepmc` | 21 | 1 | **Full-text** DOI match — finds Data Availability Statements |
 | `opencitations` | 19 | 0 | 180 req/min; citing ids arrive as a bundle |
 | `datacite-events` | 0 | 0 | So far contributes nothing: its targets were all non-DOI (see below) |
 
-171 source claims collapse to **104 raw edges** across 26 cited DOIs, and those
-collapse again to **90 citing works across 24 cited works** once version
+183 source claims collapse to **111 raw edges** across 26 cited DOIs, and those
+collapse again to **97 citing works across 24 cited works** once version
 clustering is applied (see *Versions*). Counts in this README are as of
-2026-10-16; `python3 harvest_report.py` prints the live figures.
+2026-10-19; `python3 harvest_report.py` prints the live figures.
 
 **Europe PMC is kept despite low volume** because it works differently from
 everything else: it matches the DOI as a literal string anywhere in full text,
@@ -114,11 +114,11 @@ should not be counted on.
 **Deduplication** is the `edge` primary key. **Provenance** lives in a separate
 `edge_source` row per source, so one edge can be corroborated by several
 sources without being stored twice — and the widget can show which index
-reported it. Corroboration across the 104 edges:
+reported it. Corroboration across the 111 edges:
 
 | sources agreeing | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
-| edges | 64 | 19 | 16 | 4 | 1 |
+| edges | 70 | 18 | 18 | 2 | 3 |
 
 Most edges are reported by exactly one source, which is the argument for
 keeping all of them wired up: no source so far is close to a superset of the others.
