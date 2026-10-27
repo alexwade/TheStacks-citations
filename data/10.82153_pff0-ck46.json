@@ -1,0 +1,60 @@
+{
+ "doi": "10.82153/pff0-ck46",
+ "count": 1,
+ "generated": "2026-10-27",
+ "versions": [
+  "10.82153/fjj4-gv26",
+  "10.82153/pff0-ck46"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/hrpy-t681",
+   "title": "Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Zielinski",
+     "given": "Kara",
+     "orcid": ""
+    },
+    {
+     "family": "Meisburger",
+     "given": "Steve",
+     "orcid": "0000-0001-6577-8719"
+    },
+    {
+     "family": "Lu",
+     "given": "Katherine",
+     "orcid": ""
+    },
+    {
+     "family": "Bassim",
+     "given": "Violla",
+     "orcid": "0000-0003-0007-5988"
+    },
+    {
+     "family": "Holton",
+     "given": "James",
+     "orcid": "0000-0002-0596-0137"
+    },
+    {
+     "family": "Fraser",
+     "given": "James S.",
+     "orcid": "0000-0002-5080-2859"
+    },
+    {
+     "family": "Ando",
+     "given": "Nozomi",
+     "orcid": ""
+    }
+   ],
+   "url": "https://thestacks.org/publications/diffuse-scattering-east-west",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

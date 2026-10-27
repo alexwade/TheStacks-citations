@@ -47,6 +47,15 @@ from citations import connect
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PY = sys.executable or "python3"
+SEED_FILE = os.path.join(HERE, "seed_dois.txt")
+
+
+def seed_size():
+    """Number of DOIs in the seed list, ignoring comments and blanks."""
+    if not os.path.exists(SEED_FILE):
+        return 0
+    return sum(1 for l in open(SEED_FILE)
+               if l.strip() and not l.lstrip().startswith("#"))
 
 CONTRACT, EXPAND = 0.6, 1.6
 
@@ -220,13 +229,17 @@ def main():
         if args.dry_run:
             lines.append("would run: check_seed.py --apply")
         else:
+            # Count by measuring the seed file, not by scraping stdout.
+            # Scraping got this wrong on 2026-10-27: check_seed.py printed
+            # "appended 5 DOI(s) to seed_dois.txt" while the matcher looked for
+            # lines starting "+ " or "added ", so 5 new publications were
+            # recorded as a run that found nothing -- which expanded the seed
+            # interval instead of contracting it AND skipped the reset that
+            # makes every source go looking for citations to the new works.
+            # The file length is the fact; the message is just prose.
+            before_seed = seed_size()
             ok, out = run(["check_seed.py", "--apply"], timeout=1800)
-            added = [l for l in out.splitlines() if "added" in l.lower()]
-            for l in out.splitlines():
-                if l.strip().startswith("+") or "new" in l.lower():
-                    pass
-            seeded = sum(1 for l in out.splitlines()
-                         if l.strip().startswith("+ ") or l.strip().startswith("added "))
+            seeded = max(0, seed_size() - before_seed)
             # check_seed prints a summary; capture its tail for the report
             tail = [l for l in out.strip().splitlines() if l.strip()][-3:]
             lines.append("seed check: " + ("ok" if ok else "FAILED"))

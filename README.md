@@ -7,8 +7,8 @@ with DataCite, which records that a publication exists but not who went on to ci
 it. No single index answers that: OpenAlex and OpenCitations read parsed
 reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
 Count Data Citation Corpus text-mines data mentions, and Google Scholar sees
-things none of them do but has no API. Of the 113 distinct citation edges
-currently held, **71 are reported by exactly one source** — so this harvests
+things none of them do but has no API. Of the 118 distinct citation edges
+currently held, **76 are reported by exactly one source** — so this harvests
 all of them, keeps one deduplicated store with provenance per source, and 
 publishes a static JSON feed that a small JavaScript widget renders as 
 *"Show citing publications"* on a The Stacks page.
@@ -87,17 +87,17 @@ deduplication, so an adapter never has to ask what is already known.
 
 | Source | Claims | Unique | Notes |
 | --- | --- | --- | --- |
-| `google-scholar` | 65 | **52** | Manual, via Publish or Perish — see below. The only source of intra-corpus edges |
-| `openalex` | 50 | **16** | Highest yield. `cites:` filter, cursor-paged. Free, no key |
+| `google-scholar` | 65 | **52** | Manual, via Publish or Perish — see below. Sees every **Arcadia** intra-corpus edge |
+| `openalex` | 55 | **21** | Highest yield. `cites:` filter, cursor-paged. Free, no key. Sees **Radial** intra-corpus edges |
 | `data-citation-corpus` | 33 | 4 | Live on BigQuery, CC0, monthly release — see below |
 | `europepmc` | 21 | 1 | **Full-text** DOI match — finds Data Availability Statements |
 | `opencitations` | 19 | 0 | 180 req/min; citing ids arrive as a bundle |
 | `datacite-events` | 0 | 0 | So far contributes nothing: its targets were all non-DOI (see below) |
 
-188 source claims collapse to **113 raw edges** across 26 cited DOIs, and those
-collapse again to **99 citing works across 24 cited works** once version
+193 source claims collapse to **118 raw edges** across 28 cited DOIs, and those
+collapse again to **101 citing works across 25 cited works** once version
 clustering is applied (see *Versions*). Counts in this README are as of
-2026-10-19; `python3 harvest_report.py` prints the live figures.
+2026-10-27; `python3 harvest_report.py` prints the live figures.
 
 **Europe PMC is kept despite low volume** because it works differently from
 everything else: it matches the DOI as a literal string anywhere in full text,
@@ -114,11 +114,11 @@ should not be counted on.
 **Deduplication** is the `edge` primary key. **Provenance** lives in a separate
 `edge_source` row per source, so one edge can be corroborated by several
 sources without being stored twice — and the widget can show which index
-reported it. Corroboration across the 113 edges:
+reported it. Corroboration across the 118 edges:
 
 | sources agreeing | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- |
-| edges | 71 | 18 | 18 | 3 | 3 |
+| edges | 76 | 18 | 18 | 3 | 3 |
 
 Most edges are reported by exactly one source, which is the argument for
 keeping all of them wired up: no source so far is close to a superset of the others.
@@ -237,16 +237,29 @@ filtered separately, so an orphan cannot linger.
 
 | View | Nodes | Edges |
 | --- | --- | --- |
-| both | 107 | 90 |
-| external only | 71 | 51 |
-| intra-corpus only | 41 | 39 |
+| both | 114 | 101 |
+| external only | 73 | 54 |
+| intra-corpus only | 49 | 47 |
 
 (Nodes are works, not DOIs — `export_graph.py` applies the same version
 clustering the widget does, so the five eLife DOIs of one paper are one node.)
 
 That contrast is the point of the toggle: the corpus's internal citation
-network and its external reach are almost disjoint structures, and only
-Google Scholar sees the internal one (see the source table above).
+network and its external reach are almost disjoint structures.
+
+**Which source sees the internal one depends on the publisher**, and the split
+is absolute:
+
+| citing side | source that sees it | edges |
+| --- | --- | --- |
+| Arcadia | `google-scholar` only | 45 |
+| Radial | `openalex` only | 5 |
+
+Radial deposits reference lists to DataCite, so its outgoing citations are
+visible to any index that reads them. Arcadia does not, so nothing but full-text
+search finds Arcadia citing Arcadia. An API source reporting an Arcadia
+intra-corpus edge would therefore mean Arcadia had started depositing
+references — worth checking rather than assuming.
 
 Hover highlights a node's edges and dims the rest; nodes can be dragged; the
 layout is a small force simulation written inline — no library, no CDN, so the
@@ -674,7 +687,7 @@ is not in the code. `serve.py` is the same server with `no-store` set.
 | `run_poller.sh` | Cron wrapper (logging, PATH, rotation) |
 | `export.py` | Tier 3a, static JSON (work-level, + version aliases) |
 | `widget/` | Tier 3b, JS + CSS + demo |
-| `seed_dois.txt` | DOIs to track (135) |
+| `seed_dois.txt` | DOIs to track (140) |
 | `FINDINGS.md` | Source comparison: Corpus vs OpenCitations |
 
 ## Not done yet

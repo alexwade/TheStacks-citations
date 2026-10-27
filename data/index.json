@@ -1,7 +1,7 @@
 {
- "generated": "2026-10-19",
- "total_cited_works": 24,
- "total_citations": 99,
+ "generated": "2026-10-27",
+ "total_cited_works": 25,
+ "total_citations": 101,
  "works": {
   "10.57844/arcadia-14b2-6f27": {
    "count": 1,
@@ -188,7 +188,7 @@
    "year": 2025
   },
   "10.82153/jkxj-tw08": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.82153/ettm-xg90",
     "10.82153/jkxj-tw08",
@@ -196,6 +196,15 @@
     "10.82153/nptr-qp17"
    ],
    "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
+   "year": 2026
+  },
+  "10.82153/pff0-ck46": {
+   "count": 1,
+   "versions": [
+    "10.82153/fjj4-gv26",
+    "10.82153/pff0-ck46"
+   ],
+   "title": "Recovering Conformational Heterogeneity from the Protein Data Bank at Scale",
    "year": 2026
   }
  }

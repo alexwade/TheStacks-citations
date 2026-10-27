@@ -1234,17 +1234,42 @@
    ]
   },
   {
+   "id": "10.82153/hrpy-t681",
+   "title": "Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.82153/hrpy-t681",
+    "10.82153/hrpy-t681.1",
+    "10.82153/hrpy-t681.2"
+   ]
+  },
+  {
    "id": "10.82153/jkxj-tw08",
    "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.82153/ettm-xg90",
     "10.82153/jkxj-tw08",
     "10.82153/jkxj-tw08.3",
     "10.82153/nptr-qp17"
+   ]
+  },
+  {
+   "id": "10.82153/pff0-ck46",
+   "title": "Recovering Conformational Heterogeneity from the Protein Data Bank at Scale",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.82153/fjj4-gv26",
+    "10.82153/pff0-ck46"
    ]
   }
  ],
@@ -2110,6 +2135,22 @@
    "source": "10.64898/2026.08.26.747373",
    "target": "10.82153/jkxj-tw08",
    "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/hrpy-t681",
+   "target": "10.82153/jkxj-tw08",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/hrpy-t681",
+   "target": "10.82153/pff0-ck46",
+   "kind": "intra",
    "sources": [
     "openalex"
    ]

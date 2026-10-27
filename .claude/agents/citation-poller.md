@@ -123,6 +123,10 @@ the expected outcome of most runs.
 - Add a DOI to `seed_dois.txt` yourself; that is `seed-refresh`'s job and it
   needs judgment about test records and legacy identifiers.
 - Treat rising numbers as success on their own. An edge whose citing work is
-  another Arcadia publication is intra-corpus, and only Google Scholar reports
-  those — if API sources start producing them, something has changed and is
-  worth investigating.
+  another Stacks publication is intra-corpus, and which source can see it
+  depends on the publisher: **Arcadia** intra-corpus edges come only from
+  Google Scholar, **Radial** ones only from OpenAlex. Radial deposits
+  reference lists to DataCite and Arcadia does not, so an API source reporting
+  an *Arcadia* intra-corpus edge would mean Arcadia had started depositing
+  references — check before assuming it is noise. (OpenAlex first reported
+  Radial intra-corpus edges on 2026-10-27; that was expected, not a change.)
