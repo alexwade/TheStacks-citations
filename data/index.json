@@ -1,10 +1,10 @@
 {
- "generated": "2026-10-27",
- "total_cited_works": 25,
- "total_citations": 101,
+ "generated": "2026-12-08",
+ "total_cited_works": 39,
+ "total_citations": 151,
  "works": {
   "10.57844/arcadia-14b2-6f27": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-14b2-6f27"
    ],
@@ -12,7 +12,7 @@
    "year": 2024
   },
   "10.57844/arcadia-1896-ke33": {
-   "count": 7,
+   "count": 8,
    "versions": [
     "10.57844/arcadia-1896-ke33"
    ],
@@ -20,12 +20,20 @@
    "year": 2023
   },
   "10.57844/arcadia-1ey9-j808": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-1ey9-j808"
    ],
    "title": "A workflow to isolate phage DNA and identify nucleosides by HPLC and mass spectrometry",
    "year": 2022
+  },
+  "10.57844/arcadia-25nt-guw3": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-25nt-guw3"
+   ],
+   "title": "Epistasis and deep learning in quantitative genetics",
+   "year": 2025
   },
   "10.57844/arcadia-33b4-4dc5": {
    "count": 12,
@@ -43,6 +51,14 @@
    "title": "Phenotypic differences between interfertile Chlamydomonas species",
    "year": 2023
   },
+  "10.57844/arcadia-3sg3-zwn1": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-3sg3-zwn1"
+   ],
+   "title": "Strategizing the search for bio-utility: A framework for evolution-integrated in silico bioprospecting",
+   "year": 2026
+  },
   "10.57844/arcadia-570f-5cfb": {
    "count": 3,
    "versions": [
@@ -52,12 +68,20 @@
    "year": 2024
   },
   "10.57844/arcadia-5953-995f": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-5953-995f"
    ],
    "title": "Harnessing genotype-phenotype nonlinearity to accelerate biological prediction",
    "year": 2023
+  },
+  "10.57844/arcadia-6500-9be8": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-6500-9be8"
+   ],
+   "title": "Predicting bioactive peptides from transcriptome assemblies with the peptigate workflow",
+   "year": 2024
   },
   "10.57844/arcadia-68c2-7g2y": {
    "count": 2,
@@ -75,6 +99,14 @@
    "title": "Isolation of a phage with an arabinosylated genome from a cheese microbial community",
    "year": 2023
   },
+  "10.57844/arcadia-77d4-1c5d": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-77d4-1c5d"
+   ],
+   "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
+   "year": 2025
+  },
   "10.57844/arcadia-7vbd-n3ry": {
    "count": 1,
    "versions": [
@@ -84,7 +116,7 @@
    "year": 2025
   },
   "10.57844/arcadia-9b6j-q683": {
-   "count": 6,
+   "count": 5,
    "versions": [
     "10.57844/arcadia-9b6j-q683"
    ],
@@ -92,7 +124,7 @@
    "year": 2023
   },
   "10.57844/arcadia-a5a6-1068": {
-   "count": 24,
+   "count": 25,
    "versions": [
     "10.57844/arcadia-a5a6-1068"
    ],
@@ -107,8 +139,16 @@
    "title": "Exploring the actin family: A case study for ProteinCartography",
    "year": 2024
   },
-  "10.57844/arcadia-cc5j-a519": {
+  "10.57844/arcadia-ac10-23e7": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-ac10-23e7"
+   ],
+   "title": "Discovering shared protein structure signatures connected to polyphosphate accumulation in diverse bacteria",
+   "year": 2023
+  },
+  "10.57844/arcadia-cc5j-a519": {
+   "count": 3,
    "versions": [
     "10.57844/arcadia-cc5j-a519"
    ],
@@ -123,13 +163,29 @@
    "title": "DIY Raman spectroscopy for biological research",
    "year": 2025
   },
-  "10.57844/arcadia-fh8f-xz51": {
+  "10.57844/arcadia-d2cf-ebe5": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-d2cf-ebe5"
+   ],
+   "title": "Creating a 7,000-strain E. coli genotype dataset with antimicrobial resistance phenotypes",
+   "year": 2024
+  },
+  "10.57844/arcadia-fh8f-xz51": {
+   "count": 6,
    "versions": [
     "10.57844/arcadia-fh8f-xz51"
    ],
    "title": "Inducing protoplast formation in Phaeodactylum tricornutum by silica deprivation, enzymatic treatment, or cytoskeletal inhibition",
    "year": 2023
+  },
+  "10.57844/arcadia-gsbx-phd2": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-gsbx-phd2"
+   ],
+   "title": "Agentic PyMOL: Structural analysis in PyMOL through natural language",
+   "year": 2026
   },
   "10.57844/arcadia-jfbp-7p11": {
    "count": 13,
@@ -147,8 +203,16 @@
    "title": "Efficient GFP variant design with a simple neural network ensemble",
    "year": 2025
   },
-  "10.57844/arcadia-v1bg-6b60": {
+  "10.57844/arcadia-ugg5-emyd": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-ugg5-emyd"
+   ],
+   "title": "A framework for modeling human monogenic diseases by deploying organism selection",
+   "year": 2025
+  },
+  "10.57844/arcadia-v1bg-6b60": {
+   "count": 2,
    "versions": [
     "10.57844/arcadia-v1bg-6b60"
    ],
@@ -156,7 +220,7 @@
    "year": 2023
   },
   "10.57844/arcadia-w8xt-pc81": {
-   "count": 4,
+   "count": 9,
    "versions": [
     "10.57844/arcadia-w8xt-pc81"
    ],
@@ -164,7 +228,7 @@
    "year": 2023
   },
   "10.57844/arcadia-xdmk-yq0w": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-xdmk-yq0w"
    ],
@@ -172,7 +236,7 @@
    "year": 2026
   },
   "10.57844/arcadia-z08x-v798": {
-   "count": 2,
+   "count": 4,
    "versions": [
     "10.57844/arcadia-z08x-v798"
    ],
@@ -180,15 +244,51 @@
    "year": 2023
   },
   "10.57844/arcadia-znum-bm22": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-znum-bm22"
    ],
    "title": "Phylogenies and biological foundation models",
    "year": 2025
   },
-  "10.82153/jkxj-tw08": {
+  "10.82153/7a8b-k763": {
+   "count": 5,
+   "versions": [
+    "10.82153/7a8b-k763",
+    "10.82153/7a8b-k763.1"
+   ],
+   "title": "Reaction-QM transition states reoptimized at g-xTB",
+   "year": 2026
+  },
+  "10.82153/ay4c-w828": {
+   "count": 3,
+   "versions": [
+    "10.82153/ay4c-w828",
+    "10.82153/ay4c-w828.1"
+   ],
+   "title": "DFT check of lower routes from reaction channel sampling",
+   "year": 2026
+  },
+  "10.82153/g6qq-gb10": {
+   "count": 1,
+   "versions": [
+    "10.82153/g6qq-gb10",
+    "10.82153/g6qq-gb10.1"
+   ],
+   "title": "Reaction channel sampling on Claisen rearrangement",
+   "year": 2026
+  },
+  "10.82153/jdq9-e061": {
    "count": 2,
+   "versions": [
+    "10.82153/jdq9-e061",
+    "10.82153/jdq9-e061.1"
+   ],
+   "title": "IRC endpoint disagreements in Reaction-QM",
+   "year": 2026
+  },
+  "10.82153/jkxj-tw08": {
+   "count": 3,
    "versions": [
     "10.82153/ettm-xg90",
     "10.82153/jkxj-tw08",
@@ -198,13 +298,31 @@
    "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
    "year": 2026
   },
+  "10.82153/jkzg-3q44": {
+   "count": 6,
+   "versions": [
+    "10.82153/jkzg-3q44",
+    "10.82153/jkzg-3q44.1"
+   ],
+   "title": "Reaction channel sampling from conformer pairs and atom mappings",
+   "year": 2026
+  },
   "10.82153/pff0-ck46": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.82153/fjj4-gv26",
     "10.82153/pff0-ck46"
    ],
    "title": "Recovering Conformational Heterogeneity from the Protein Data Bank at Scale",
+   "year": 2026
+  },
+  "10.82153/wx9e-fb78": {
+   "count": 1,
+   "versions": [
+    "10.82153/wx9e-fb78",
+    "10.82153/wx9e-fb78.1"
+   ],
+   "title": "Reaction channel sampling on Reaction-QM",
    "year": 2026
   }
  }

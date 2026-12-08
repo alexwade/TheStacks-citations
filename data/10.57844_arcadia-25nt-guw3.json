@@ -1,0 +1,44 @@
+{
+ "doi": "10.57844/arcadia-25nt-guw3",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.57844/arcadia-25nt-guw3"
+ ],
+ "citations": [
+  {
+   "doi": "10.1101/2025.11.08.687335",
+   "title": "Estimating haplotype values and mutation effects in the context of a local DNA tree",
+   "container": "bioRxiv",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Mafra Fortuna",
+     "given": "Gabriela",
+     "orcid": "0000-0001-8921-642X"
+    },
+    {
+     "family": "Obšteter",
+     "given": "Jana",
+     "orcid": "0000-0003-1511-3916"
+    },
+    {
+     "family": "Moškrič",
+     "given": "Ajda",
+     "orcid": "0000-0001-7517-293X"
+    },
+    {
+     "family": "Gorjanc",
+     "given": "Gregor",
+     "orcid": "0000-0001-8008-2787"
+    }
+   ],
+   "url": "https://doi.org/10.1101/2025.11.08.687335",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

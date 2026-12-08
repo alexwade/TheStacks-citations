@@ -1,11 +1,45 @@
 {
  "doi": "10.57844/arcadia-1ey9-j808",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 2,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-1ey9-j808"
  ],
  "citations": [
+  {
+   "doi": "10.64898/2026.10.21.760820",
+   "title": "Purification of filamentous phage ssDNA genomes using Chaotropic salt/silica methods",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Perez-Rodriguez",
+     "given": "Saumel",
+     "orcid": "0000-0003-3852-008X"
+    },
+    {
+     "family": "Khosravi",
+     "given": "Arya",
+     "orcid": "0000-0002-4958-3556"
+    },
+    {
+     "family": "Milla",
+     "given": "Carlos",
+     "orcid": "0000-0001-5515-3053"
+    },
+    {
+     "family": "Bollyky",
+     "given": "Paul L",
+     "orcid": "0000-0003-2499-9448"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.10.21.760820",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.64898/2025.12.10.693272",
    "title": "The Incoming Influenza Genome Assembles a Host RBP Network that Orchestrates Viral RNA Synthesis",

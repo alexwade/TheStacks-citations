@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-fh8f-xz51",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 6,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-fh8f-xz51"
  ],
@@ -52,6 +52,201 @@
    "url": "https://doi.org/10.1038/s41467-026-68562-6",
    "sources": [
     "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.10.12.758572",
+   "title": "Brief communication - Phaeodactylum tricornutum is a bona fide calcifying diatom",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Blundell-Hunter",
+     "given": "George",
+     "orcid": "0000-0002-4982-7039"
+    },
+    {
+     "family": "Paoli",
+     "given": "Lucie",
+     "orcid": ""
+    },
+    {
+     "family": "Marsden",
+     "given": "Oscar",
+     "orcid": "0009-0006-6351-2267"
+    },
+    {
+     "family": "Kazamia",
+     "given": "Elena",
+     "orcid": ""
+    },
+    {
+     "family": "Mozzanega",
+     "given": "Philippe",
+     "orcid": ""
+    },
+    {
+     "family": "Diaz-Ramos",
+     "given": "Aranza",
+     "orcid": ""
+    },
+    {
+     "family": "Baiden",
+     "given": "Nanakow",
+     "orcid": ""
+    },
+    {
+     "family": "McGibbon",
+     "given": "Emily",
+     "orcid": ""
+    },
+    {
+     "family": "Kumari",
+     "given": "Ekta",
+     "orcid": ""
+    },
+    {
+     "family": "Samuels",
+     "given": "Ruby",
+     "orcid": ""
+    },
+    {
+     "family": "Collard",
+     "given": "Jonathan",
+     "orcid": ""
+    },
+    {
+     "family": "Waite",
+     "given": "John",
+     "orcid": "0000-0002-2527-2921"
+    },
+    {
+     "family": "Hu",
+     "given": "Ian",
+     "orcid": "0000-0002-2287-031X"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.10.12.758572",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1093/plphys/kiag858",
+   "title": "CRISPR/Cas for diatom gene editing: pitfalls, solutions, and emerging tools",
+   "container": "Plant Physiology",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Sekulić",
+     "given": "Mirna",
+     "orcid": "0000-0001-6704-6263"
+    },
+    {
+     "family": "Cleyman",
+     "given": "Arthur",
+     "orcid": "0000-0001-6483-3798"
+    },
+    {
+     "family": "Vyverman",
+     "given": "Wim",
+     "orcid": "0000-0003-0850-2569"
+    },
+    {
+     "family": "De Veylder",
+     "given": "Lieven",
+     "orcid": "0000-0003-1150-4426"
+    }
+   ],
+   "url": "https://doi.org/10.1093/plphys/kiag858",
+   "sources": [
+    "data-citation-corpus"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.21203/rs.3.rs-7699470/v1",
+   "title": "Single-cell heterogeneity underpins diatom success in dynamic ocean environments",
+   "container": "Research Square",
+   "year": 2025,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Orellana",
+     "given": "Monica",
+     "orcid": "0000-0001-5990-9380"
+    },
+    {
+     "family": "Valenzuela",
+     "given": "Jacob",
+     "orcid": "0000-0002-2320-241X"
+    },
+    {
+     "family": "Lausted",
+     "given": "Christopher",
+     "orcid": ""
+    },
+    {
+     "family": "Deutsch",
+     "given": "Christopher",
+     "orcid": ""
+    },
+    {
+     "family": "Huang",
+     "given": "Sui",
+     "orcid": "0000-0002-3545-4665"
+    },
+    {
+     "family": "Baliga",
+     "given": "Nitin",
+     "orcid": "0000-0001-9157-5974"
+    }
+   ],
+   "url": "https://doi.org/10.21203/rs.3.rs-7699470/v1",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.31219/osf.io/ny2rc",
+   "title": "Engineering of crop plants to facilitate bottom-up innovation: A possible role for broad host-range nitroplasts and neoplasts",
+   "container": "Center for Open Science",
+   "year": 2023,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Elhai",
+     "given": "Jeff",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.31219/osf.io/ny2rc",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.70675/db94760ez13f7z43d5z879bzdf4e67da3471",
+   "title": "Influence of graphene oxide (GO) on TiO2-GO nanostructures applied to water pollution control",
+   "container": "Le Mans",
+   "year": null,
+   "type": "dissertation",
+   "authors": [
+    {
+     "family": "Gomez Cano",
+     "given": "Francisco Javier",
+     "orcid": "0000-0002-7173-7427"
+    }
+   ],
+   "url": "https://doi.org/10.70675/db94760ez13f7z43d5z879bzdf4e67da3471",
+   "sources": [
     "openalex"
    ],
    "also_as": []

@@ -1,0 +1,39 @@
+{
+ "doi": "10.57844/arcadia-ugg5-emyd",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.57844/arcadia-ugg5-emyd"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.08.10.743552",
+   "title": "Using CRISPR/Cas9 to investigate the role of candidate human disease gene orthologs in Ciona",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Hernandez",
+     "given": "Sabrina A.",
+     "orcid": ""
+    },
+    {
+     "family": "Johnson",
+     "given": "Christopher J.",
+     "orcid": ""
+    },
+    {
+     "family": "Stolfi",
+     "given": "Alberto",
+     "orcid": "0000-0001-7179-9700"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.08.10.743552",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

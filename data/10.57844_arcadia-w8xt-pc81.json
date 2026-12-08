@@ -1,11 +1,313 @@
 {
  "doi": "10.57844/arcadia-w8xt-pc81",
- "count": 4,
- "generated": "2026-10-27",
+ "count": 9,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-w8xt-pc81"
  ],
  "citations": [
+  {
+   "doi": "10.1038/s41564-026-02313-7",
+   "title": "Conserved pathway for homarine catabolism in environmental bacteria",
+   "container": "Nature Microbiology",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Ferrer-González",
+     "given": "Frank X.",
+     "orcid": "0000-0003-0570-5168"
+    },
+    {
+     "family": "Heal",
+     "given": "Katherine R.",
+     "orcid": ""
+    },
+    {
+     "family": "Sacks",
+     "given": "Joshua S.",
+     "orcid": "0000-0002-8513-0589"
+    },
+    {
+     "family": "Romero-Maysonet",
+     "given": "Yarinet",
+     "orcid": "0009-0005-4104-635X"
+    },
+    {
+     "family": "Finch",
+     "given": "Anna H.",
+     "orcid": "0009-0007-2160-7177"
+    },
+    {
+     "family": "Carlson",
+     "given": "Laura T.",
+     "orcid": ""
+    },
+    {
+     "family": "Coe",
+     "given": "Lisa S. Y.",
+     "orcid": "0000-0002-2244-9058"
+    },
+    {
+     "family": "Bartolek",
+     "given": "Zinka",
+     "orcid": "0000-0002-8701-8291"
+    },
+    {
+     "family": "Luthy",
+     "given": "Claudia B.",
+     "orcid": ""
+    },
+    {
+     "family": "Gaffney",
+     "given": "Moira P.",
+     "orcid": "0009-0000-6727-3562"
+    },
+    {
+     "family": "Angier",
+     "given": "Sabine K.",
+     "orcid": "0009-0000-4635-0047"
+    },
+    {
+     "family": "Flynn",
+     "given": "Samantha E.",
+     "orcid": "0009-0002-8347-4940"
+    },
+    {
+     "family": "Bachmann Gómez",
+     "given": "Chiara I.",
+     "orcid": "0009-0004-3262-0527"
+    },
+    {
+     "family": "Dunn",
+     "given": "Jensen M. L.",
+     "orcid": "0009-0002-5727-4662"
+    },
+    {
+     "family": "Bay",
+     "given": "Kenzie J.",
+     "orcid": "0009-0001-4166-6664"
+    },
+    {
+     "family": "Yamamoto",
+     "given": "Lia A.",
+     "orcid": "0009-0008-0914-1535"
+    },
+    {
+     "family": "Tien",
+     "given": "Matthew Z.",
+     "orcid": ""
+    },
+    {
+     "family": "Armbrust",
+     "given": "E. Virginia",
+     "orcid": "0000-0001-7865-5101"
+    },
+    {
+     "family": "Durham",
+     "given": "Bryndan P.",
+     "orcid": "0000-0002-2253-157X"
+    },
+    {
+     "family": "Sosa",
+     "given": "Oscar A.",
+     "orcid": "0000-0003-4235-9962"
+    },
+    {
+     "family": "Ingalls",
+     "given": "Anitra E.",
+     "orcid": "0000-0003-1953-7329"
+    }
+   ],
+   "url": "https://doi.org/10.1038/s41564-026-02313-7",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.09.01.748675",
+   "title": "Genomic Epidemiology of Canine Distemper Virus (CDV) in Neotropical Primates in Brazil Reveals Multiple Spillover Events and Convergent Evolution at Hemagglutinin Residue 519",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Bertanhe",
+     "given": "Mayara",
+     "orcid": "0000-0002-2240-2874"
+    },
+    {
+     "family": "Cabral",
+     "given": "Milena G.",
+     "orcid": "0000-0002-2166-3968"
+    },
+    {
+     "family": "Valença",
+     "given": "Ian N.",
+     "orcid": "0000-0001-6614-2755"
+    },
+    {
+     "family": "Nacif",
+     "given": "Camila L.",
+     "orcid": "0000-0001-7016-7242"
+    },
+    {
+     "family": "Claro",
+     "given": "Ingra M.",
+     "orcid": "0000-0001-8637-2910"
+    },
+    {
+     "family": "Diniz",
+     "given": "Lucas A.",
+     "orcid": "0009-0005-5922-7087"
+    },
+    {
+     "family": "Valeriano",
+     "given": "Maiara M. M.",
+     "orcid": "0000-0002-9157-5779"
+    },
+    {
+     "family": "Gomes",
+     "given": "Lívia A.",
+     "orcid": "0000-0001-7908-1162"
+    },
+    {
+     "family": "Costa",
+     "given": "Diogo H. M.",
+     "orcid": "0009-0000-0580-7696"
+    },
+    {
+     "family": "Oliveira",
+     "given": "Ramon S.",
+     "orcid": "0009-0004-2481-1366"
+    },
+    {
+     "family": "Gonçalves-dos-Santos",
+     "given": "Maria E.",
+     "orcid": "0009-0006-0727-038X"
+    },
+    {
+     "family": "Rocha",
+     "given": "Esmenia C.",
+     "orcid": "0000-0002-9692-0500"
+    },
+    {
+     "family": "Silva",
+     "given": "Bianca C.",
+     "orcid": "0000-0002-0660-5284"
+    },
+    {
+     "family": "de Oliveira",
+     "given": "Franciane M.",
+     "orcid": "0000-0002-6952-7949"
+    },
+    {
+     "family": "Franco",
+     "given": "Lucas A. M.",
+     "orcid": "0000-0002-6034-920X"
+    },
+    {
+     "family": "de Abreu",
+     "given": "Filipe V. S.",
+     "orcid": "0000-0001-9768-4688"
+    },
+    {
+     "family": "Vieira",
+     "given": "Thallyta M.",
+     "orcid": "0000-0002-1483-6234"
+    },
+    {
+     "family": "Sabino",
+     "given": "Ester C.",
+     "orcid": "0000-0003-2623-5126"
+    },
+    {
+     "family": "Faria",
+     "given": "Nuno R.",
+     "orcid": "0000-0001-8839-2798"
+    },
+    {
+     "family": "Moreira",
+     "given": "Filipe R. R.",
+     "orcid": "0000-0002-7162-5070"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.09.01.748675",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.04.14.718449",
+   "title": "The pangenome of Aspergillus fumigatus highlights the dynamics of gene gain-loss over evolutionary timescales in a human fungal pathogen",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Chown",
+     "given": "Harry",
+     "orcid": "0000-0002-5331-4711"
+    },
+    {
+     "family": "Rhodes",
+     "given": "Johanna",
+     "orcid": "0000-0002-1338-7860"
+    },
+    {
+     "family": "Fisher",
+     "given": "Matthew C.",
+     "orcid": "0000-0002-1862-6402"
+    },
+    {
+     "family": "Bromley",
+     "given": "Michael J.",
+     "orcid": "0000-0002-7611-0201"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.04.14.718449",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1002/9781394242474.ch13",
+   "title": "Computational Attitudes to Drug Discovery in Autism Spectrum Disorder",
+   "container": "Computational Neuropharmacology",
+   "year": 2025,
+   "type": "other",
+   "authors": [
+    {
+     "family": "Nautiyal",
+     "given": "Himani",
+     "orcid": ""
+    },
+    {
+     "family": "Dwivedi",
+     "given": "Shubham",
+     "orcid": ""
+    },
+    {
+     "family": "Chanda",
+     "given": "Silpi",
+     "orcid": ""
+    },
+    {
+     "family": "Tiwari",
+     "given": "Raj Kumar",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1002/9781394242474.ch13",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.1038/s41592-025-02625-2",
    "title": "Efficient and robust search of microbial genomes via phylogenetic compression",
@@ -69,6 +371,45 @@
    "also_as": [
     "10.1101/2023.04.15.536996"
    ]
+  },
+  {
+   "doi": "10.1093/bioinformatics/btaf610",
+   "title": "HI-FEVER: a Nextflow pipeline for the high-throughput discovery and annotation of endogenous viral elements",
+   "container": "Bioinformatics",
+   "year": 2025,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Muñoz-Baena",
+     "given": "Laura",
+     "orcid": "0000-0002-6120-7211"
+    },
+    {
+     "family": "Harding",
+     "given": "Emma F",
+     "orcid": ""
+    },
+    {
+     "family": "Nino Barreat",
+     "given": "Jose Gabriel",
+     "orcid": ""
+    },
+    {
+     "family": "Kinsella",
+     "given": "Cormac M",
+     "orcid": ""
+    },
+    {
+     "family": "Katzourakis",
+     "given": "Aris",
+     "orcid": "0000-0003-3328-6204"
+    }
+   ],
+   "url": "https://doi.org/10.1093/bioinformatics/btaf610",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
   },
   {
    "doi": "10.21203/rs.3.rs-7149250/v1",

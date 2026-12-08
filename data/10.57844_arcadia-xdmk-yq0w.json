@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-xdmk-yq0w",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 2,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-xdmk-yq0w"
  ],
@@ -53,6 +53,30 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.26434/chemrxiv.15011898/v1",
+   "title": "Replication Units in Time-Resolved Raman Spectroscopy of Cells and Organoids",
+   "container": "American Chemical Society (ACS)",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Amiri",
+     "given": "Seyedeh Rahemeh",
+     "orcid": "0009-0002-3923-5379"
+    },
+    {
+     "family": "Khoshnami",
+     "given": "Ali",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.26434/chemrxiv.15011898/v1",
+   "sources": [
     "openalex"
    ],
    "also_as": []

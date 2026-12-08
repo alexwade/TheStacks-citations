@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-znum-bm22",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 2,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-znum-bm22"
  ],
@@ -71,6 +71,31 @@
     "10.7554/elife.109644.2",
     "10.7554/elife.109644.3"
    ]
+  },
+  {
+   "doi": "10.1093/genetics/iyag325",
+   "title": "The tape of life has run once, and what that means for biological foundation models",
+   "container": "GENETICS",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Matsen",
+     "given": "Frederick A",
+     "orcid": "0000-0003-0607-6025"
+    },
+    {
+     "family": "Song",
+     "given": "Yun S",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1093/genetics/iyag325",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
   }
  ]
 }

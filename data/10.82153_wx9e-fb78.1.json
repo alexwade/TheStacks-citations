@@ -1,0 +1,30 @@
+{
+ "doi": "10.82153/wx9e-fb78",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.82153/wx9e-fb78",
+  "10.82153/wx9e-fb78.1"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/0kqz-tx86",
+   "title": "Direct and multistep lower routes on Reaction-QM",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-lower-route-kinds",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-a5a6-1068",
- "count": 24,
- "generated": "2026-10-27",
+ "count": 25,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-a5a6-1068"
  ],
@@ -26,7 +26,8 @@
    ],
    "url": "https://doi.org/10.1021/acs.biochem.6c00170",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ],
    "also_as": []
   },
@@ -100,7 +101,8 @@
    ],
    "url": "https://doi.org/10.1111/pbi.70526",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ],
    "also_as": []
   },
@@ -140,7 +142,32 @@
    "url": "https://doi.org/10.21203/rs.3.rs-9286338/v1",
    "sources": [
     "data-citation-corpus",
-    "google-scholar"
+    "google-scholar",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/efgy-m204",
+   "title": "Sampled evolutionary distances shape our understanding of protein structural variation",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
+   "sources": [
+    "openalex"
    ],
    "also_as": []
   },

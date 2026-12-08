@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-570f-5cfb",
  "count": 3,
- "generated": "2026-10-27",
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-570f-5cfb"
  ],
@@ -33,6 +33,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex",
     "opencitations"
    ],
    "also_as": [

@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-9b6j-q683",
- "count": 6,
- "generated": "2026-10-27",
+ "count": 5,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-9b6j-q683"
  ],
@@ -103,63 +103,9 @@
     "openalex",
     "opencitations"
    ],
-   "also_as": []
-  },
-  {
-   "doi": "10.1101/2025.02.17.638687",
-   "title": "Transcriptome analysis of the winter tick ( Dermacentor albipictus ) reveals sex-specific expression patterns",
-   "container": "bioRxiv",
-   "year": 2025,
-   "type": "posted-content",
-   "authors": [
-    {
-     "family": "Edwards",
-     "given": "Rhodri T.M.",
-     "orcid": ""
-    },
-    {
-     "family": "Antoshechkin",
-     "given": "Igor",
-     "orcid": ""
-    },
-    {
-     "family": "Hill",
-     "given": "Eddie",
-     "orcid": ""
-    },
-    {
-     "family": "Perry",
-     "given": "Michael W.",
-     "orcid": "0000-0002-5977-8031"
-    },
-    {
-     "family": "Olafson",
-     "given": "Pia U.",
-     "orcid": ""
-    },
-    {
-     "family": "Saelao",
-     "given": "Perot",
-     "orcid": ""
-    },
-    {
-     "family": "Lohmeyer",
-     "given": "Kimberly H.",
-     "orcid": ""
-    },
-    {
-     "family": "Akbari",
-     "given": "Omar S.",
-     "orcid": "0000-0002-6853-9884"
-    }
-   ],
-   "url": "https://doi.org/10.1101/2025.02.17.638687",
-   "sources": [
-    "data-citation-corpus",
-    "openalex",
-    "opencitations"
-   ],
-   "also_as": []
+   "also_as": [
+    "10.1101/2025.02.17.638687"
+   ]
   },
   {
    "doi": "10.3389/fcimb.2024.1427562",

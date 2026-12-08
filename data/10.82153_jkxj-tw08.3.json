@@ -1,7 +1,7 @@
 {
  "doi": "10.82153/jkxj-tw08",
- "count": 2,
- "generated": "2026-10-27",
+ "count": 3,
+ "generated": "2026-12-08",
  "versions": [
   "10.82153/ettm-xg90",
   "10.82153/jkxj-tw08",
@@ -9,6 +9,30 @@
   "10.82153/nptr-qp17"
  ],
  "citations": [
+  {
+   "doi": "10.1016/j.sbi.2026.103446",
+   "title": "Opportunities for nuclear magnetic resonance dynamics experiments in machine learning",
+   "container": "Current Opinion in Structural Biology",
+   "year": 2027,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "El Nesr",
+     "given": "Gina",
+     "orcid": "0000-0003-4857-9464"
+    },
+    {
+     "family": "Wayment-Steele",
+     "given": "Hannah K.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.sbi.2026.103446",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.82153/hrpy-t681",
    "title": "Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1",

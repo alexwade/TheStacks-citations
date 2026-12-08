@@ -1,0 +1,64 @@
+{
+ "doi": "10.57844/arcadia-d2cf-ebe5",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.57844/arcadia-d2cf-ebe5"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.04.04.715981",
+   "title": "FunctionaL Assigning Sequence Homing (FLASH) maps phenotype to sequence with deep and machine learning",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Cotter",
+     "given": "Daniel J.",
+     "orcid": "0000-0003-3362-6053"
+    },
+    {
+     "family": "Harrison",
+     "given": "Marie-Claire",
+     "orcid": "0000-0002-3013-9906"
+    },
+    {
+     "family": "Rustagi",
+     "given": "Arjun",
+     "orcid": "0000-0002-6921-1012"
+    },
+    {
+     "family": "Wang",
+     "given": "Peter L.",
+     "orcid": ""
+    },
+    {
+     "family": "Kokot",
+     "given": "Marek",
+     "orcid": "0000-0002-6420-1587"
+    },
+    {
+     "family": "Carey",
+     "given": "Allison F.",
+     "orcid": "0000-0003-0937-4976"
+    },
+    {
+     "family": "Deorowicz",
+     "given": "Sebastian",
+     "orcid": "0000-0002-9496-733X"
+    },
+    {
+     "family": "Salzman",
+     "given": "Julia",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.04.04.715981",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

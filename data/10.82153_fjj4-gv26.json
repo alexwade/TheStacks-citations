@@ -1,7 +1,7 @@
 {
  "doi": "10.82153/pff0-ck46",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 2,
+ "generated": "2026-12-08",
  "versions": [
   "10.82153/fjj4-gv26",
   "10.82153/pff0-ck46"
@@ -52,6 +52,41 @@
    ],
    "url": "https://thestacks.org/publications/diffuse-scattering-east-west",
    "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.09.17.752399",
+   "title": "Optimizing the connectivity of protein conformations to untangle ensemble refinement",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Passmore",
+     "given": "Spencer K.",
+     "orcid": "0009-0008-2783-5311"
+    },
+    {
+     "family": "Holton",
+     "given": "James M.",
+     "orcid": "0000-0002-0596-0137"
+    },
+    {
+     "family": "Zatsepin",
+     "given": "Nadia A.",
+     "orcid": "0000-0003-1757-0205"
+    },
+    {
+     "family": "Martin",
+     "given": "Andrew V.",
+     "orcid": "0000-0003-3704-1829"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.09.17.752399",
+   "sources": [
+    "data-citation-corpus",
     "openalex"
    ],
    "also_as": []

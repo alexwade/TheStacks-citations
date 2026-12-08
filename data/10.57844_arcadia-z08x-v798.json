@@ -1,11 +1,35 @@
 {
  "doi": "10.57844/arcadia-z08x-v798",
- "count": 2,
- "generated": "2026-10-27",
+ "count": 4,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-z08x-v798"
  ],
  "citations": [
+  {
+   "doi": "10.82153/efgy-m204",
+   "title": "Sampled evolutionary distances shape our understanding of protein structural variation",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.1128/mbio.01770-25",
    "title": "Rethinking large-scale phylogenomics with EukPhylo v.1.0, a flexible toolkit to enable phylogeny-informed data curation and analyses of diverse eukaryotic lineages",
@@ -81,6 +105,25 @@
    "url": "https://doi.org/10.1002/aps3.11627",
    "sources": [
     "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.20868/upm.thesis.81232",
+   "title": "Novel Bioinformatics Tools for Analysis and Visualization of Phylogenomic Data at Scale",
+   "container": "Universidad Politécnica de Madrid",
+   "year": null,
+   "type": "dissertation",
+   "authors": [
+    {
+     "family": "Deng",
+     "given": "Ziqi",
+     "orcid": "0000-0001-5347-3846"
+    }
+   ],
+   "url": "https://doi.org/10.20868/upm.thesis.81232",
+   "sources": [
     "openalex"
    ],
    "also_as": []

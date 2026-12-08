@@ -1,6 +1,17 @@
 {
  "nodes": [
   {
+   "id": "10.1002/9781394242474.ch13",
+   "title": "Computational Attitudes to Drug Discovery in Autism Spectrum Disorder",
+   "year": 2025,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1002/9781394242474.ch13"
+   ]
+  },
+  {
    "id": "10.1002/aps3.11627",
    "title": "Different orthology inference algorithms generate similar predicted orthogroups among Brassicaceae species",
    "year": 2024,
@@ -19,7 +30,8 @@
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.1007/978-3-031-90252-9_19"
+    "10.1007/978-3-031-90252-9_19",
+    "10.1101/2024.10.25.620267"
    ]
   },
   {
@@ -56,6 +68,17 @@
    ]
   },
   {
+   "id": "10.1016/j.compbiomed.2024.109324",
+   "title": "Machine learning model identifies genetic predictors of cisplatin-induced ototoxicity in CERS6 and TLR4",
+   "year": 2024,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1016/j.compbiomed.2024.109324"
+   ]
+  },
+  {
    "id": "10.1016/j.crstbi.2024.100139",
    "title": "Structural and functional profile of phytases across the domains of life",
    "year": 2024,
@@ -75,6 +98,17 @@
    "cites": 1,
    "versions": [
     "10.1016/j.ijbiomac.2025.140113"
+   ]
+  },
+  {
+   "id": "10.1016/j.jff.2026.107613",
+   "title": "Cabbage-derived bioactive peptides with multi-target potential against preeclampsia: computational discovery and human placental hub gene expression analysis",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1016/j.jff.2026.107613"
    ]
   },
   {
@@ -98,6 +132,17 @@
    "versions": [
     "10.1016/j.sbi.2026.103250",
     "10.48550/arxiv.2511.21476"
+   ]
+  },
+  {
+   "id": "10.1016/j.sbi.2026.103446",
+   "title": "Opportunities for nuclear magnetic resonance dynamics experiments in machine learning",
+   "year": 2027,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1016/j.sbi.2026.103446"
    ]
   },
   {
@@ -179,6 +224,17 @@
    ]
   },
   {
+   "id": "10.1038/s41564-026-02313-7",
+   "title": "Conserved pathway for homarine catabolism in environmental bacteria",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1038/s41564-026-02313-7"
+   ]
+  },
+  {
    "id": "10.1038/s41592-025-02625-2",
    "title": "Efficient and robust search of microbial genomes via phylogenetic compression",
    "year": 2025,
@@ -191,6 +247,17 @@
    ]
   },
   {
+   "id": "10.1093/bioinformatics/btaf610",
+   "title": "HI-FEVER: a Nextflow pipeline for the high-throughput discovery and annotation of endogenous viral elements",
+   "year": 2025,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1093/bioinformatics/btaf610"
+   ]
+  },
+  {
    "id": "10.1093/g3journal/jkaf116",
    "title": "First transcriptome analysis of the winter tick (Dermacentor albipictus) reveals sex-specific expression patterns and potential targets for genetic control",
    "year": 2025,
@@ -198,7 +265,19 @@
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.1093/g3journal/jkaf116"
+    "10.1093/g3journal/jkaf116",
+    "10.1101/2025.02.17.638687"
+   ]
+  },
+  {
+   "id": "10.1093/genetics/iyag325",
+   "title": "The tape of life has run once, and what that means for biological foundation models",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1093/genetics/iyag325"
    ]
   },
   {
@@ -209,7 +288,8 @@
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.1093/molbev/msaf107"
+    "10.1093/molbev/msaf107",
+    "10.1101/2024.12.17.628919"
    ]
   },
   {
@@ -258,25 +338,14 @@
    ]
   },
   {
-   "id": "10.1101/2024.12.17.628919",
-   "title": "Strong evidence for multiple horizontal transfers of immune genes between teleost fishes",
-   "year": 2024,
+   "id": "10.1093/plphys/kiag858",
+   "title": "CRISPR/Cas for diatom gene editing: pitfalls, solutions, and emerging tools",
+   "year": 2026,
    "corpus": false,
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.1101/2024.12.17.628919"
-   ]
-  },
-  {
-   "id": "10.1101/2025.02.17.638687",
-   "title": "Transcriptome analysis of the winter tick ( Dermacentor albipictus ) reveals sex-specific expression patterns",
-   "year": 2025,
-   "corpus": false,
-   "cited_by": 0,
-   "cites": 1,
-   "versions": [
-    "10.1101/2025.02.17.638687"
+    "10.1093/plphys/kiag858"
    ]
   },
   {
@@ -310,6 +379,39 @@
    "cites": 1,
    "versions": [
     "10.1101/2025.10.30.685515"
+   ]
+  },
+  {
+   "id": "10.1101/2025.11.08.687335",
+   "title": "Estimating haplotype values and mutation effects in the context of a local DNA tree",
+   "year": 2025,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1101/2025.11.08.687335"
+   ]
+  },
+  {
+   "id": "10.1109/access.2026.3734675",
+   "title": "Cloud-Agnostic Graph-Based Data Management System (CAGDMS)",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1109/access.2026.3734675"
+   ]
+  },
+  {
+   "id": "10.1109/bigdata66926.2025.11401604",
+   "title": "Domain-Specific Data Compression for Nextflow with COMET-FLOW",
+   "year": 2025,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1109/bigdata66926.2025.11401604"
    ]
   },
   {
@@ -414,6 +516,17 @@
    ]
   },
   {
+   "id": "10.20868/upm.thesis.81232",
+   "title": "Novel Bioinformatics Tools for Analysis and Visualization of Phylogenomic Data at Scale",
+   "year": null,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.20868/upm.thesis.81232"
+   ]
+  },
+  {
    "id": "10.21203/rs.3.rs-7149250/v1",
    "title": "In silico analysis indicate putative action modes of At2g47590 (GERALT) and At4g25290 (TATOOINE) proteins, two outcast of Arabidospsis thaliana cryptochrome/photolyase family",
    "year": 2025,
@@ -422,6 +535,17 @@
    "cites": 1,
    "versions": [
     "10.21203/rs.3.rs-7149250/v1"
+   ]
+  },
+  {
+   "id": "10.21203/rs.3.rs-7699470/v1",
+   "title": "Single-cell heterogeneity underpins diatom success in dynamic ocean environments",
+   "year": 2025,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.21203/rs.3.rs-7699470/v1"
    ]
   },
   {
@@ -444,6 +568,50 @@
    "cites": 1,
    "versions": [
     "10.21203/rs.3.rs-9286338/v1"
+   ]
+  },
+  {
+   "id": "10.21930/agrosavia.analisis.7409192",
+   "title": "Ralstonia solanacearum: nuevos nombres, nuevos hospederos, nuevos desaf\u00edos",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.21930/agrosavia.analisis.7409192"
+   ]
+  },
+  {
+   "id": "10.24018/ejvetmed.2026.6.1.3151",
+   "title": "Fecal Microbiome Changes Following Coccidia Infection in Black Footed Ferrets",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.24018/ejvetmed.2026.6.1.3151"
+   ]
+  },
+  {
+   "id": "10.26434/chemrxiv.15011898/v1",
+   "title": "Replication Units in Time-Resolved Raman Spectroscopy of Cells and Organoids",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.26434/chemrxiv.15011898/v1"
+   ]
+  },
+  {
+   "id": "10.31219/osf.io/ny2rc",
+   "title": "Engineering of crop plants to facilitate bottom-up innovation: A possible role for broad host-range nitroplasts and neoplasts",
+   "year": 2023,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.31219/osf.io/ny2rc"
    ]
   },
   {
@@ -552,7 +720,7 @@
    "title": "Identification of capsid-like proteins in venomous and parasitic animals",
    "year": 2024,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 2,
    "versions": [
     "10.57844/arcadia-14b2-6f27"
@@ -563,7 +731,7 @@
    "title": "A new R package, sourmashconsumr, for analyzing and visualizing the outputs of sourmash",
    "year": 2023,
    "corpus": true,
-   "cited_by": 7,
+   "cited_by": 8,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-1896-ke33"
@@ -585,10 +753,21 @@
    "title": "A workflow to isolate phage DNA and identify nucleosides by HPLC and mass spectrometry",
    "year": 2022,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-1ey9-j808"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-25nt-guw3",
+   "title": "Epistasis and deep learning in quantitative genetics",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-25nt-guw3"
    ]
   },
   {
@@ -629,7 +808,7 @@
    "title": "Strategizing the search for bio-utility: A framework for evolution-integrated in silico bioprospecting",
    "year": 2026,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-3sg3-zwn1"
@@ -673,7 +852,7 @@
    "title": "Harnessing genotype-phenotype nonlinearity to accelerate biological prediction",
    "year": 2023,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-5953-995f"
@@ -688,6 +867,17 @@
    "cites": 1,
    "versions": [
     "10.57844/arcadia-61hk-a7gd"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-6500-9be8",
+   "title": "Predicting bioactive peptides from transcriptome assemblies with the peptigate workflow",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-6500-9be8"
    ]
   },
   {
@@ -739,7 +929,7 @@
    "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
    "year": 2025,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-77d4-1c5d"
@@ -794,7 +984,7 @@
    "title": "De novo assembly of a long-read Amblyomma americanum tick genome",
    "year": 2023,
    "corpus": true,
-   "cited_by": 6,
+   "cited_by": 5,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-9b6j-q683"
@@ -816,7 +1006,7 @@
    "title": "ProteinCartography: Comparing proteins with structure-based maps for interactive exploration",
    "year": 2023,
    "corpus": true,
-   "cited_by": 24,
+   "cited_by": 25,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-a5a6-1068"
@@ -849,7 +1039,7 @@
    "title": "Discovering shared protein structure signatures connected to polyphosphate accumulation in diverse bacteria",
    "year": 2023,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-ac10-23e7"
@@ -893,7 +1083,7 @@
    "title": "Creating reproducible workflows for complex computational pipelines",
    "year": 2023,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 3,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-cc5j-a519"
@@ -908,6 +1098,17 @@
    "cites": 0,
    "versions": [
     "10.57844/arcadia-cd7e-443b"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-d2cf-ebe5",
+   "title": "Creating a 7,000-strain E. coli genotype dataset with antimicrobial resistance phenotypes",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-d2cf-ebe5"
    ]
   },
   {
@@ -948,10 +1149,21 @@
    "title": "Inducing protoplast formation in Phaeodactylum tricornutum by silica deprivation, enzymatic treatment, or cytoskeletal inhibition",
    "year": 2023,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 6,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-fh8f-xz51"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-gsbx-phd2",
+   "title": "Agentic PyMOL: Structural analysis in PyMOL through natural language",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-gsbx-phd2"
    ]
   },
   {
@@ -1069,7 +1281,7 @@
    "title": "A framework for modeling human monogenic diseases by deploying organism selection",
    "year": 2025,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-ugg5-emyd"
@@ -1080,7 +1292,7 @@
    "title": "Gotta catch \u2018em all: Agar microchambers for high-throughput single-cell live imaging",
    "year": 2023,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-v1bg-6b60"
@@ -1102,7 +1314,7 @@
    "title": "Clustering the NCBI nr database to reduce database size and enable faster BLAST searches",
    "year": 2023,
    "corpus": true,
-   "cited_by": 4,
+   "cited_by": 9,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-w8xt-pc81"
@@ -1113,7 +1325,7 @@
    "title": "Leave-one-batch-out cross-validation reveals strong batch effects in Raman spectroscopy of yeast cultures",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-xdmk-yq0w"
@@ -1135,7 +1347,7 @@
    "title": "NovelTree: Highly parallelized phylogenomic inference",
    "year": 2023,
    "corpus": true,
-   "cited_by": 2,
+   "cited_by": 4,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-z08x-v798"
@@ -1146,7 +1358,7 @@
    "title": "Phylogenies and biological foundation models",
    "year": 2025,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-znum-bm22"
@@ -1197,14 +1409,36 @@
    ]
   },
   {
-   "id": "10.64898/2026.04.14.718449",
-   "title": "The pangenome of Aspergillus fumigatus highlights the dynamics of gene gain-loss over evolutionary timescales in a human fungal pathogen",
+   "id": "10.64898/2026.04.04.715981",
+   "title": "FunctionaL Assigning Sequence Homing (FLASH) maps phenotype to sequence with deep and machine learning",
    "year": 2026,
    "corpus": false,
    "cited_by": 0,
    "cites": 1,
    "versions": [
+    "10.64898/2026.04.04.715981"
+   ]
+  },
+  {
+   "id": "10.64898/2026.04.14.718449",
+   "title": "The pangenome of Aspergillus fumigatus highlights the dynamics of gene gain-loss over evolutionary timescales in a human fungal pathogen",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
     "10.64898/2026.04.14.718449"
+   ]
+  },
+  {
+   "id": "10.64898/2026.08.10.743552",
+   "title": "Using CRISPR/Cas9 to investigate the role of candidate human disease gene orthologs in Ciona",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.08.10.743552"
    ]
   },
   {
@@ -1216,6 +1450,94 @@
    "cites": 1,
    "versions": [
     "10.64898/2026.08.26.747373"
+   ]
+  },
+  {
+   "id": "10.64898/2026.09.01.748675",
+   "title": "Genomic Epidemiology of Canine Distemper Virus (CDV) in Neotropical Primates in Brazil Reveals Multiple Spillover Events and Convergent Evolution at Hemagglutinin Residue 519",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.09.01.748675"
+   ]
+  },
+  {
+   "id": "10.64898/2026.09.08.750039",
+   "title": "Protein Design Viz (PDV): lightweight protein structure visualization studio with validated quantitative analytics and antibody-specific toolkit",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.09.08.750039"
+   ]
+  },
+  {
+   "id": "10.64898/2026.09.17.752399",
+   "title": "Optimizing the connectivity of protein conformations to untangle ensemble refinement",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.09.17.752399"
+   ]
+  },
+  {
+   "id": "10.64898/2026.10.12.758572",
+   "title": "Brief communication - Phaeodactylum tricornutum is a bona fide calcifying diatom",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.10.12.758572"
+   ]
+  },
+  {
+   "id": "10.64898/2026.10.21.760820",
+   "title": "Purification of filamentous phage ssDNA genomes using Chaotropic salt/silica methods",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.10.21.760820"
+   ]
+  },
+  {
+   "id": "10.64898/2026.11.05.764570",
+   "title": "SNAzzy: an image processing pipeline for investigating global Synchronous Network Activity",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.11.05.764570"
+   ]
+  },
+  {
+   "id": "10.64898/2026.11.24.768932",
+   "title": "Molpylot: a shared workspace for human-AI collaboration in molecular simulation",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.64898/2026.11.24.768932"
+   ]
+  },
+  {
+   "id": "10.70675/db94760ez13f7z43d5z879bzdf4e67da3471",
+   "title": "Influence of graphene oxide (GO) on TiO2-GO nanostructures applied to water pollution control",
+   "year": null,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.70675/db94760ez13f7z43d5z879bzdf4e67da3471"
    ]
   },
   {
@@ -1234,6 +1556,66 @@
    ]
   },
   {
+   "id": "10.82153/0kqz-tx86",
+   "title": "Direct and multistep lower routes on Reaction-QM",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 4,
+   "versions": [
+    "10.82153/0kqz-tx86",
+    "10.82153/0kqz-tx86.1"
+   ]
+  },
+  {
+   "id": "10.82153/7a8b-k763",
+   "title": "Reaction-QM transition states reoptimized at g-xTB",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 5,
+   "cites": 2,
+   "versions": [
+    "10.82153/7a8b-k763",
+    "10.82153/7a8b-k763.1"
+   ]
+  },
+  {
+   "id": "10.82153/ay4c-w828",
+   "title": "DFT check of lower routes from reaction channel sampling",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 3,
+   "cites": 2,
+   "versions": [
+    "10.82153/ay4c-w828",
+    "10.82153/ay4c-w828.1"
+   ]
+  },
+  {
+   "id": "10.82153/efgy-m204",
+   "title": "Sampled evolutionary distances shape our understanding of protein structural variation",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 6,
+   "versions": [
+    "10.82153/efgy-m204",
+    "10.82153/efgy-m204.1"
+   ]
+  },
+  {
+   "id": "10.82153/g6qq-gb10",
+   "title": "Reaction channel sampling on Claisen rearrangement",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 1,
+   "versions": [
+    "10.82153/g6qq-gb10",
+    "10.82153/g6qq-gb10.1"
+   ]
+  },
+  {
    "id": "10.82153/hrpy-t681",
    "title": "Iterating diffuse scattering protocols in parallel leads to reproducible, high-quality data from Mac1",
    "year": 2026,
@@ -1247,11 +1629,23 @@
    ]
   },
   {
+   "id": "10.82153/jdq9-e061",
+   "title": "IRC endpoint disagreements in Reaction-QM",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 2,
+   "versions": [
+    "10.82153/jdq9-e061",
+    "10.82153/jdq9-e061.1"
+   ]
+  },
+  {
    "id": "10.82153/jkxj-tw08",
    "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
    "year": 2026,
    "corpus": true,
-   "cited_by": 2,
+   "cited_by": 3,
    "cites": 0,
    "versions": [
     "10.82153/ettm-xg90",
@@ -1261,15 +1655,39 @@
    ]
   },
   {
+   "id": "10.82153/jkzg-3q44",
+   "title": "Reaction channel sampling from conformer pairs and atom mappings",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 6,
+   "cites": 4,
+   "versions": [
+    "10.82153/jkzg-3q44",
+    "10.82153/jkzg-3q44.1"
+   ]
+  },
+  {
    "id": "10.82153/pff0-ck46",
    "title": "Recovering Conformational Heterogeneity from the Protein Data Bank at Scale",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.82153/fjj4-gv26",
     "10.82153/pff0-ck46"
+   ]
+  },
+  {
+   "id": "10.82153/wx9e-fb78",
+   "title": "Reaction channel sampling on Reaction-QM",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 3,
+   "versions": [
+    "10.82153/wx9e-fb78",
+    "10.82153/wx9e-fb78.1"
    ]
   }
  ],
@@ -1278,6 +1696,14 @@
    "source": "10.1007/s11274-026-05118-2",
    "target": "10.57844/arcadia-14b2-6f27",
    "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/efgy-m204",
+   "target": "10.57844/arcadia-14b2-6f27",
+   "kind": "intra",
    "sources": [
     "openalex"
    ]
@@ -1324,6 +1750,14 @@
    ]
   },
   {
+   "source": "10.24018/ejvetmed.2026.6.1.3151",
+   "target": "10.57844/arcadia-1896-ke33",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.3897/mbmg.9.144935",
    "target": "10.57844/arcadia-1896-ke33",
    "kind": "extra",
@@ -1358,11 +1792,29 @@
    ]
   },
   {
+   "source": "10.64898/2026.10.21.760820",
+   "target": "10.57844/arcadia-1ey9-j808",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1101/2025.11.08.687335",
+   "target": "10.57844/arcadia-25nt-guw3",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1007/978-3-031-90252-9_19",
    "target": "10.57844/arcadia-33b4-4dc5",
    "kind": "extra",
    "sources": [
-    "google-scholar"
+    "data-citation-corpus",
+    "google-scholar",
+    "openalex"
    ]
   },
   {
@@ -1510,12 +1962,21 @@
    ]
   },
   {
+   "source": "10.82153/efgy-m204",
+   "target": "10.57844/arcadia-3sg3-zwn1",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1016/j.sbi.2026.103250",
    "target": "10.57844/arcadia-570f-5cfb",
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex",
     "opencitations"
    ]
   },
@@ -1540,12 +2001,28 @@
    ]
   },
   {
+   "source": "10.1016/j.compbiomed.2024.109324",
+   "target": "10.57844/arcadia-5953-995f",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1093/molbev/msag183",
    "target": "10.57844/arcadia-5953-995f",
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1016/j.jff.2026.107613",
+   "target": "10.57844/arcadia-6500-9be8",
+   "kind": "extra",
+   "sources": [
     "openalex"
    ]
   },
@@ -1570,7 +2047,8 @@
    "target": "10.57844/arcadia-743p-ty94",
    "kind": "extra",
    "sources": [
-    "data-citation-corpus"
+    "data-citation-corpus",
+    "openalex"
    ]
   },
   {
@@ -1580,6 +2058,14 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/efgy-m204",
+   "target": "10.57844/arcadia-77d4-1c5d",
+   "kind": "intra",
+   "sources": [
     "openalex"
    ]
   },
@@ -1616,16 +2102,6 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
-    "openalex",
-    "opencitations"
-   ]
-  },
-  {
-   "source": "10.1101/2025.02.17.638687",
-   "target": "10.57844/arcadia-9b6j-q683",
-   "kind": "extra",
-   "sources": [
-    "data-citation-corpus",
     "openalex",
     "opencitations"
    ]
@@ -1672,7 +2148,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "extra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ]
   },
   {
@@ -1710,7 +2187,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "extra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ]
   },
   {
@@ -1719,7 +2197,8 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ]
   },
   {
@@ -1852,6 +2331,14 @@
    ]
   },
   {
+   "source": "10.82153/efgy-m204",
+   "target": "10.57844/arcadia-a5a6-1068",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1242/jcs.261660",
    "target": "10.57844/arcadia-a7cb-9f5c",
    "kind": "extra",
@@ -1859,6 +2346,30 @@
     "europepmc",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.82153/efgy-m204",
+   "target": "10.57844/arcadia-ac10-23e7",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1109/access.2026.3734675",
+   "target": "10.57844/arcadia-cc5j-a519",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1109/bigdata66926.2025.11401604",
+   "target": "10.57844/arcadia-cc5j-a519",
+   "kind": "extra",
+   "sources": [
+    "openalex"
    ]
   },
   {
@@ -1911,11 +2422,76 @@
    ]
   },
   {
+   "source": "10.64898/2026.04.04.715981",
+   "target": "10.57844/arcadia-d2cf-ebe5",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1038/s41467-026-68562-6",
    "target": "10.57844/arcadia-fh8f-xz51",
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1093/plphys/kiag858",
+   "target": "10.57844/arcadia-fh8f-xz51",
+   "kind": "extra",
+   "sources": [
+    "data-citation-corpus"
+   ]
+  },
+  {
+   "source": "10.21203/rs.3.rs-7699470/v1",
+   "target": "10.57844/arcadia-fh8f-xz51",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.31219/osf.io/ny2rc",
+   "target": "10.57844/arcadia-fh8f-xz51",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.64898/2026.10.12.758572",
+   "target": "10.57844/arcadia-fh8f-xz51",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.70675/db94760ez13f7z43d5z879bzdf4e67da3471",
+   "target": "10.57844/arcadia-fh8f-xz51",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.64898/2026.09.08.750039",
+   "target": "10.57844/arcadia-gsbx-phd2",
+   "kind": "extra",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.64898/2026.11.24.768932",
+   "target": "10.57844/arcadia-gsbx-phd2",
+   "kind": "extra",
+   "sources": [
     "openalex"
    ]
   },
@@ -1950,23 +2526,12 @@
    ]
   },
   {
-   "source": "10.1101/2024.12.17.628919",
-   "target": "10.57844/arcadia-jfbp-7p11",
-   "kind": "extra",
-   "sources": [
-    "data-citation-corpus",
-    "europepmc",
-    "google-scholar",
-    "openalex",
-    "opencitations"
-   ]
-  },
-  {
    "source": "10.1111/2041-210x.70419",
    "target": "10.57844/arcadia-jfbp-7p11",
    "kind": "extra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ]
   },
   {
@@ -1975,6 +2540,15 @@
    "kind": "extra",
    "sources": [
     "google-scholar"
+   ]
+  },
+  {
+   "source": "10.21930/agrosavia.analisis.7409192",
+   "target": "10.57844/arcadia-jfbp-7p11",
+   "kind": "extra",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
    ]
   },
   {
@@ -2024,7 +2598,8 @@
    "target": "10.57844/arcadia-jfbp-7p11",
    "kind": "extra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ]
   },
   {
@@ -2047,8 +2622,32 @@
    ]
   },
   {
+   "source": "10.64898/2026.08.10.743552",
+   "target": "10.57844/arcadia-ugg5-emyd",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1038/s41467-025-60470-5",
    "target": "10.57844/arcadia-v1bg-6b60",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.64898/2026.11.05.764570",
+   "target": "10.57844/arcadia-v1bg-6b60",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1002/9781394242474.ch13",
+   "target": "10.57844/arcadia-w8xt-pc81",
    "kind": "extra",
    "sources": [
     "openalex"
@@ -2065,6 +2664,14 @@
    ]
   },
   {
+   "source": "10.1038/s41564-026-02313-7",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
    "source": "10.1038/s41592-025-02625-2",
    "target": "10.57844/arcadia-w8xt-pc81",
    "kind": "extra",
@@ -2073,6 +2680,14 @@
     "europepmc",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.1093/bioinformatics/btaf610",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "extra",
+   "sources": [
+    "openalex"
    ]
   },
   {
@@ -2089,6 +2704,31 @@
    "kind": "extra",
    "sources": [
     "europepmc"
+   ]
+  },
+  {
+   "source": "10.64898/2026.04.14.718449",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.64898/2026.09.01.748675",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "extra",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.26434/chemrxiv.15011898/v1",
+   "target": "10.57844/arcadia-xdmk-yq0w",
+   "kind": "extra",
+   "sources": [
+    "openalex"
    ]
   },
   {
@@ -2122,12 +2762,133 @@
    ]
   },
   {
+   "source": "10.20868/upm.thesis.81232",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "extra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/efgy-m204",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1093/genetics/iyag325",
+   "target": "10.57844/arcadia-znum-bm22",
+   "kind": "extra",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ]
+  },
+  {
    "source": "10.7554/elife.109644",
    "target": "10.57844/arcadia-znum-bm22",
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/0kqz-tx86",
+   "target": "10.82153/7a8b-k763",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/ay4c-w828",
+   "target": "10.82153/7a8b-k763",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/jdq9-e061",
+   "target": "10.82153/7a8b-k763",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/jkzg-3q44",
+   "target": "10.82153/7a8b-k763",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/wx9e-fb78",
+   "target": "10.82153/7a8b-k763",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/0kqz-tx86",
+   "target": "10.82153/ay4c-w828",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/jkzg-3q44",
+   "target": "10.82153/ay4c-w828",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/wx9e-fb78",
+   "target": "10.82153/ay4c-w828",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/jkzg-3q44",
+   "target": "10.82153/g6qq-gb10",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/7a8b-k763",
+   "target": "10.82153/jdq9-e061",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/jkzg-3q44",
+   "target": "10.82153/jdq9-e061",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.1016/j.sbi.2026.103446",
+   "target": "10.82153/jkxj-tw08",
+   "kind": "extra",
+   "sources": [
     "openalex"
    ]
   },
@@ -2148,8 +2909,73 @@
    ]
   },
   {
+   "source": "10.82153/0kqz-tx86",
+   "target": "10.82153/jkzg-3q44",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/7a8b-k763",
+   "target": "10.82153/jkzg-3q44",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/ay4c-w828",
+   "target": "10.82153/jkzg-3q44",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/g6qq-gb10",
+   "target": "10.82153/jkzg-3q44",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/jdq9-e061",
+   "target": "10.82153/jkzg-3q44",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/wx9e-fb78",
+   "target": "10.82153/jkzg-3q44",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.64898/2026.09.17.752399",
+   "target": "10.82153/pff0-ck46",
+   "kind": "extra",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ]
+  },
+  {
    "source": "10.82153/hrpy-t681",
    "target": "10.82153/pff0-ck46",
+   "kind": "intra",
+   "sources": [
+    "openalex"
+   ]
+  },
+  {
+   "source": "10.82153/0kqz-tx86",
+   "target": "10.82153/wx9e-fb78",
    "kind": "intra",
    "sources": [
     "openalex"

@@ -1,0 +1,30 @@
+{
+ "doi": "10.82153/g6qq-gb10",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.82153/g6qq-gb10",
+  "10.82153/g6qq-gb10.1"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/jkzg-3q44",
+   "title": "Reaction channel sampling from conformer pairs and atom mappings",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-reaction-channel-sampling",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

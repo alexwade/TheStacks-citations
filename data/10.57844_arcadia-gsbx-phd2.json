@@ -1,0 +1,74 @@
+{
+ "doi": "10.57844/arcadia-gsbx-phd2",
+ "count": 2,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.57844/arcadia-gsbx-phd2"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.11.24.768932",
+   "title": "Molpylot: a shared workspace for human-AI collaboration in molecular simulation",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Motta",
+     "given": "Stefano",
+     "orcid": "0000-0002-0812-6834"
+    },
+    {
+     "family": "Ranaudo",
+     "given": "Anna",
+     "orcid": ""
+    },
+    {
+     "family": "Callea",
+     "given": "Lara",
+     "orcid": ""
+    },
+    {
+     "family": "Santini",
+     "given": "Gianluca",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.11.24.768932",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.64898/2026.09.08.750039",
+   "title": "Protein Design Viz (PDV): lightweight protein structure visualization studio with validated quantitative analytics and antibody-specific toolkit",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Krawczyk",
+     "given": "Konrad",
+     "orcid": ""
+    },
+    {
+     "family": "Dudzic",
+     "given": "Pawel",
+     "orcid": ""
+    },
+    {
+     "family": "Kumar",
+     "given": "Sandeep",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.09.08.750039",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "doi": "10.82153/7a8b-k763",
+ "count": 5,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.82153/7a8b-k763",
+  "10.82153/7a8b-k763.1"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/ay4c-w828",
+   "title": "DFT check of lower routes from reaction channel sampling",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-dft-transfer",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/0kqz-tx86",
+   "title": "Direct and multistep lower routes on Reaction-QM",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-lower-route-kinds",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/jdq9-e061",
+   "title": "IRC endpoint disagreements in Reaction-QM",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/observation-reaction-qm-endpoint-disagreements",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/jkzg-3q44",
+   "title": "Reaction channel sampling from conformer pairs and atom mappings",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-reaction-channel-sampling",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/wx9e-fb78",
+   "title": "Reaction channel sampling on Reaction-QM",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-reaction-qm-lower-routes",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

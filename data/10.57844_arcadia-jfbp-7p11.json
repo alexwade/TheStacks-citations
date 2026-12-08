@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-jfbp-7p11",
  "count": 13,
- "generated": "2026-10-27",
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-jfbp-7p11"
  ],
@@ -59,7 +59,8 @@
    ],
    "url": "https://doi.org/10.1111/2041-210x.70419",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
    ],
    "also_as": []
   },
@@ -152,7 +153,193 @@
    ],
    "url": "https://doi.org/10.59717/j.xinn-life.2026.100223",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.21930/agrosavia.analisis.7409192",
+   "title": "Ralstonia solanacearum: nuevos nombres, nuevos hospederos, nuevos desafíos",
+   "container": "Corporación Colombiana de Investigación Agropecuaria - AGROSAVIA",
+   "year": 2026,
+   "type": "edited-book",
+   "authors": [
+    {
+     "family": "Bernal Giraldo",
+     "given": "Adriana",
+     "orcid": "0000-0002-3557-697X"
+    },
+    {
+     "family": "González Almario",
+     "given": "Adriana",
+     "orcid": "0000-0003-2261-8912"
+    },
+    {
+     "family": "Hurtado-Salazar",
+     "given": "Alejandro",
+     "orcid": "0000-0002-1251-125X"
+    },
+    {
+     "family": "Arnaiz",
+     "given": "Ana",
+     "orcid": "0000-0002-3842-498X"
+    },
+    {
+     "family": "Villarreal",
+     "given": "Andrea",
+     "orcid": "0000-0001-9580-6936"
+    },
+    {
+     "family": "Zuluaga Cruz",
+     "given": "Andrea Paola",
+     "orcid": "0000-0002-3003-4856"
+    },
+    {
+     "family": "Ramírez-Betancur",
+     "given": "Aura M.",
+     "orcid": "0000-0002-0232-571X"
+    },
+    {
+     "family": "Vargas",
+     "given": "Christian",
+     "orcid": "0000-0001-5079-9955"
+    },
+    {
+     "family": "Schvartzman",
+     "given": "Claudia",
+     "orcid": "0000-0003-0854-4953"
+    },
+    {
+     "family": "Burbano-David",
+     "given": "Diana",
+     "orcid": "0000-0003-0109-3088"
+    },
+    {
+     "family": "Vilaró",
+     "given": "Francisco",
+     "orcid": "0000-0001-7789-7598"
+    },
+    {
+     "family": "Galván",
+     "given": "Guillermo A.",
+     "orcid": "0000-0002-0417-7861"
+    },
+    {
+     "family": "Aguirre",
+     "given": "Jaime",
+     "orcid": "0000-0002-9780-3963"
+    },
+    {
+     "family": "Soto-Heredia",
+     "given": "Jose M.",
+     "orcid": "0000-0003-3977-9376"
+    },
+    {
+     "family": "Rufián",
+     "given": "José S.",
+     "orcid": "0000-0002-3871-3706"
+    },
+    {
+     "family": "Ocaña-Gálvez",
+     "given": "Juan M.",
+     "orcid": "0009-0002-7594-4930"
+    },
+    {
+     "family": "Carmona",
+     "given": "Lorena",
+     "orcid": "0000-0001-7348-3566"
+    },
+    {
+     "family": "Mojica",
+     "given": "Lorena",
+     "orcid": "0000-0002-2493-6036"
+    },
+    {
+     "family": "Gómez",
+     "given": "Magda R.",
+     "orcid": "0000-0002-7487-0805"
+    },
+    {
+     "family": "Dalla Rizza",
+     "given": "Marco",
+     "orcid": "0000-0003-4065-0940"
+    },
+    {
+     "family": "Siri",
+     "given": "María Inés",
+     "orcid": "0000-0001-9997-075X"
+    },
+    {
+     "family": "Rossato",
+     "given": "Mauricio",
+     "orcid": "0000-0002-0064-8849"
+    },
+    {
+     "family": "Soto-Suárez",
+     "given": "Mauricio",
+     "orcid": "0000-0002-2392-2839"
+    },
+    {
+     "family": "Trigo López",
+     "given": "Miriam",
+     "orcid": "0000-0001-5948-1230"
+    },
+    {
+     "family": "Luque",
+     "given": "Nadia Y.",
+     "orcid": "0000-0002-4108-3231"
+    },
+    {
+     "family": "Ceballos-Aguirre",
+     "given": "Nelson",
+     "orcid": "0000-0002-8463-3379"
+    },
+    {
+     "family": "Núñez",
+     "given": "Nicolás",
+     "orcid": "0009-0001-6362-4625"
+    },
+    {
+     "family": "Gaiero",
+     "given": "Paola",
+     "orcid": "0000-0001-5430-2141"
+    },
+    {
+     "family": "Hernández-Ruiz",
+     "given": "Raquel",
+     "orcid": "0000-0001-5018-0845"
+    },
+    {
+     "family": "Quiroga",
+     "given": "Ruth Y.",
+     "orcid": "0000-0003-2315-3205"
+    },
+    {
+     "family": "Murchio",
+     "given": "Sara",
+     "orcid": "0000-0001-7858-2125"
+    },
+    {
+     "family": "Vallejos",
+     "given": "Saul",
+     "orcid": "0000-0001-5522-6574"
+    },
+    {
+     "family": "Genin",
+     "given": "Stephane",
+     "orcid": "0000-0003-2498-2400"
+    },
+    {
+     "family": "Ferreira",
+     "given": "Virginia",
+     "orcid": "0000-0001-9122-762X"
+    }
+   ],
+   "url": "https://doi.org/10.21930/agrosavia.analisis.7409192",
+   "sources": [
+    "data-citation-corpus",
+    "openalex"
    ],
    "also_as": []
   },
@@ -228,7 +415,9 @@
     "openalex",
     "opencitations"
    ],
-   "also_as": []
+   "also_as": [
+    "10.1101/2024.12.17.628919"
+   ]
   },
   {
    "doi": "10.1016/j.microb.2025.100282",
@@ -481,44 +670,6 @@
    "url": "https://thestacks.org/publications/result-venom-capsids",
    "sources": [
     "google-scholar"
-   ],
-   "also_as": []
-  },
-  {
-   "doi": "10.1101/2024.12.17.628919",
-   "title": "Strong evidence for multiple horizontal transfers of immune genes between teleost fishes",
-   "container": "bioRxiv",
-   "year": 2024,
-   "type": "posted-content",
-   "authors": [
-    {
-     "family": "Policarpo",
-     "given": "Maxime",
-     "orcid": "0000-0001-8057-7800"
-    },
-    {
-     "family": "Salzburger",
-     "given": "Walter",
-     "orcid": "0000-0002-9988-1674"
-    },
-    {
-     "family": "Maumus",
-     "given": "Florian",
-     "orcid": "0000-0001-7325-0527"
-    },
-    {
-     "family": "Gilbert",
-     "given": "Clément",
-     "orcid": "0000-0002-2131-7467"
-    }
-   ],
-   "url": "https://doi.org/10.1101/2024.12.17.628919",
-   "sources": [
-    "data-citation-corpus",
-    "europepmc",
-    "google-scholar",
-    "openalex",
-    "opencitations"
    ],
    "also_as": []
   },

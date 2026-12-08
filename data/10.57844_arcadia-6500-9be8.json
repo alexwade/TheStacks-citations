@@ -1,0 +1,54 @@
+{
+ "doi": "10.57844/arcadia-6500-9be8",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.57844/arcadia-6500-9be8"
+ ],
+ "citations": [
+  {
+   "doi": "10.1016/j.jff.2026.107613",
+   "title": "Cabbage-derived bioactive peptides with multi-target potential against preeclampsia: computational discovery and human placental hub gene expression analysis",
+   "container": "Journal of Functional Foods",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Gao",
+     "given": "Lina",
+     "orcid": ""
+    },
+    {
+     "family": "Wang",
+     "given": "Xiujuan",
+     "orcid": ""
+    },
+    {
+     "family": "Dong",
+     "given": "Yan",
+     "orcid": ""
+    },
+    {
+     "family": "Lv",
+     "given": "Ling",
+     "orcid": ""
+    },
+    {
+     "family": "Liu",
+     "given": "Xiaohui",
+     "orcid": ""
+    },
+    {
+     "family": "Liu",
+     "given": "Jian",
+     "orcid": "0009-0004-5731-3566"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.jff.2026.107613",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

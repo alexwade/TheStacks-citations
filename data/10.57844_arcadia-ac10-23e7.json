@@ -1,0 +1,34 @@
+{
+ "doi": "10.57844/arcadia-ac10-23e7",
+ "count": 1,
+ "generated": "2026-12-08",
+ "versions": [
+  "10.57844/arcadia-ac10-23e7"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/efgy-m204",
+   "title": "Sampled evolutionary distances shape our understanding of protein structural variation",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

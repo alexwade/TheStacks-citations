@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-5953-995f",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 2,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-5953-995f"
  ],
@@ -43,6 +43,80 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1016/j.compbiomed.2024.109324",
+   "title": "Machine learning model identifies genetic predictors of cisplatin-induced ototoxicity in CERS6 and TLR4",
+   "container": "Computers in Biology and Medicine",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Arab",
+     "given": "Ali",
+     "orcid": ""
+    },
+    {
+     "family": "Kashani",
+     "given": "Bahareh",
+     "orcid": "0000-0003-4704-5276"
+    },
+    {
+     "family": "Cordova-Delgado",
+     "given": "Miguel",
+     "orcid": "0000-0002-3132-226X"
+    },
+    {
+     "family": "Scott",
+     "given": "Erika N.",
+     "orcid": "0000-0003-4660-7206"
+    },
+    {
+     "family": "Alemi",
+     "given": "Kaveh",
+     "orcid": ""
+    },
+    {
+     "family": "Trueman",
+     "given": "Jessica",
+     "orcid": ""
+    },
+    {
+     "family": "Groeneweg",
+     "given": "Gabriella",
+     "orcid": ""
+    },
+    {
+     "family": "Chang",
+     "given": "Wan-Chun",
+     "orcid": "0000-0001-7069-7083"
+    },
+    {
+     "family": "Loucks",
+     "given": "Catrina M.",
+     "orcid": "0000-0003-1167-3721"
+    },
+    {
+     "family": "Ross",
+     "given": "Colin J.D.",
+     "orcid": "0000-0003-1476-7037"
+    },
+    {
+     "family": "Carleton",
+     "given": "Bruce C.",
+     "orcid": ""
+    },
+    {
+     "family": "Ester",
+     "given": "Martin",
+     "orcid": "0000-0001-7732-2815"
+    }
+   ],
+   "url": "https://doi.org/10.1016/j.compbiomed.2024.109324",
+   "sources": [
     "openalex"
    ],
    "also_as": []

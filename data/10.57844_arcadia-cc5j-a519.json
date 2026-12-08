@@ -1,11 +1,104 @@
 {
  "doi": "10.57844/arcadia-cc5j-a519",
- "count": 1,
- "generated": "2026-10-27",
+ "count": 3,
+ "generated": "2026-12-08",
  "versions": [
   "10.57844/arcadia-cc5j-a519"
  ],
  "citations": [
+  {
+   "doi": "10.1109/access.2026.3734675",
+   "title": "Cloud-Agnostic Graph-Based Data Management System (CAGDMS)",
+   "container": "IEEE Access",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Srinivasa Phani",
+     "given": "Chitti",
+     "orcid": "0009-0005-8618-2689"
+    },
+    {
+     "family": "Olmez",
+     "given": "Sedar",
+     "orcid": "0000-0002-8802-4028"
+    },
+    {
+     "family": "Premarathna",
+     "given": "Chanaka Prasad",
+     "orcid": ""
+    },
+    {
+     "family": "Yokota",
+     "given": "Koichi",
+     "orcid": ""
+    },
+    {
+     "family": "Taylor Edgar",
+     "given": "Lowell",
+     "orcid": "0009-0003-5403-3182"
+    }
+   ],
+   "url": "https://doi.org/10.1109/access.2026.3734675",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1109/bigdata66926.2025.11401604",
+   "title": "Domain-Specific Data Compression for Nextflow with COMET-FLOW",
+   "container": "2025 IEEE International Conference on Big Data (BigData)",
+   "year": 2025,
+   "type": "proceedings-article",
+   "authors": [
+    {
+     "family": "De Mecquenem",
+     "given": "Ninon",
+     "orcid": ""
+    },
+    {
+     "family": "Bosse",
+     "given": "Simon",
+     "orcid": ""
+    },
+    {
+     "family": "Bountris",
+     "given": "Vasilis",
+     "orcid": ""
+    },
+    {
+     "family": "Lehmann",
+     "given": "Fabian",
+     "orcid": ""
+    },
+    {
+     "family": "Mohammadi",
+     "given": "Somayeh",
+     "orcid": ""
+    },
+    {
+     "family": "Karega",
+     "given": "Pauline",
+     "orcid": ""
+    },
+    {
+     "family": "Reinert",
+     "given": "Knut",
+     "orcid": ""
+    },
+    {
+     "family": "Leser",
+     "given": "Ulf",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1109/bigdata66926.2025.11401604",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.1109/cibcb58642.2024.10702116",
    "title": "EURYALE: A versatile Nextflow pipeline for taxonomic classification and functional annotation of metagenomics data",
