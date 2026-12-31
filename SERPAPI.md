@@ -97,6 +97,14 @@ in the new script (below), since fixed. The two unresolved rows are Scholar pars
 6. **DataCite title lookups are slow**, at about 25 seconds each. They cost no searches, but a run
    that needs many of them takes minutes; caching the results would help.
 
+**Full sweep (30 December, after the trial).** Citing works for the other 87 works with Scholar
+citations took 88 searches. Scholar returned 280 citing works; 258 (92%) resolved to DOIs, and
+152 edges were new to the store, found by no other source. 145 of the 152 are Stacks publications
+citing other Stacks publications, which the reference-list sources (OpenAlex, OpenCitations)
+barely see; the other 8 are external papers. Every Stacks-to-Stacks match was an exact title
+match. The store went from 222 to 374 raw edges, and from 180 to 317 citing works (across 49 to
+91 cited works) after version clustering.
+
 ## Plan
 
 **Phase 1: trial (done, 30 December 2026).**
