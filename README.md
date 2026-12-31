@@ -8,7 +8,7 @@ are citing (or mentioning) papers in The Stacks. OpenAlex and OpenCitations read
 reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
 Count Data Citation Corpus mines for dataset mentions, and Google Scholar tracks specific HTML 
 <META> tags do (but also has no API). Of the current distinct citation edges
-currently held, **many reported by exactly one source** — so this service harvests
+currently held, **many are reported by only one of these sources** — so this service harvests
 all of them, keeps a single deduplicated store with provenance per source, and 
 publishes a static JSON feed that a small JavaScript widget that could be used to render a 
 *"Show citing publications"* on a The Stacks page.
