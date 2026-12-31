@@ -192,6 +192,28 @@
 </style>
 </head>
 <body>
+<!-- radial-nav -->
+<style>
+  /* Cross-app nav, shared by RefCheck (:5173), the citation widget and the
+     citation graph (:8777). Copied verbatim into each page — keep in sync. */
+  .radial-nav{flex:none;background:#212630;color:#c9c4bb;font:500 12px/1 "DM Sans",ui-sans-serif,system-ui,sans-serif;
+    position:relative;z-index:100}
+  .radial-nav-inner{display:flex;align-items:center;gap:4px;flex-wrap:wrap;padding:6px 16px;max-width:78rem;margin:0 auto}
+  .radial-nav-label{font-family:"DM Mono",ui-monospace,Menlo,monospace;font-size:10.5px;letter-spacing:.12em;
+    text-transform:uppercase;color:#8a8792;margin-right:8px}
+  .radial-nav a{color:#c9c4bb;text-decoration:none;padding:5px 10px;border-radius:999px}
+  .radial-nav a:hover{background:#2f3540;color:#fff}
+  .radial-nav a[aria-current="page"]{background:#c6e274;color:#1a1c14}
+</style>
+<nav class="radial-nav" aria-label="Astera / Radial tools">
+  <div class="radial-nav-inner">
+    <span class="radial-nav-label">Astera / Radial</span>
+    <a href="http://localhost:5173/">RefCheck</a>
+    <a href="http://localhost:8777/widget/demo.html" aria-current="page">Citation widget</a>
+    <a href="http://localhost:8777/graph.html">Citation graph</a>
+  </div>
+</nav>
+<!-- /radial-nav -->
 
 <div class="demo-bar">
   <div class="demo-bar-inner">
