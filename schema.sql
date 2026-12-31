@@ -135,3 +135,22 @@ CREATE TABLE IF NOT EXISTS source_schedule (
   total_new         INTEGER DEFAULT 0, -- lifetime new edges attributed here
   updated           TEXT
 );
+
+-- Per-source, per-DOI harvest state, for incremental polling.
+--
+-- Most sources were asked the full question for every DOI on every run. Where
+-- a source can answer "what is new since <date>" (Europe PMC's index date) or
+-- exposes a cheap change signal (OpenAlex's cited_by_count), the harvester asks
+-- only that, and falls back to a full query for a DOI that is new or whose last
+-- full query is older than FULL_EVERY_DAYS. Full queries are what catch records
+-- that change without a new index date (corrected references, merged works), so
+-- they are spread across runs by DOI rather than done all at once.
+CREATE TABLE IF NOT EXISTS harvest_state (
+  source        TEXT NOT NULL,
+  doi           TEXT NOT NULL,        -- our cited DOI
+  last_checked  TEXT,                 -- ISO date of the last successful query
+  last_full     TEXT,                 -- ISO date of the last full (non-incremental) query
+  ext_id        TEXT,                 -- the source's own id for the work (OpenAlex W…)
+  ext_count     INTEGER,              -- the source's citation count at last full query
+  PRIMARY KEY (source, doi)
+);
