@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ENV_FILE = os.path.join(HERE, ".env")
 
 # Keys that must never be echoed, logged, or put in an error message.
-SECRET_KEYS = {"SLACK_WEBHOOK_URL"}
+SECRET_KEYS = {"SLACK_WEBHOOK_URL", "SERPAPI_KEY", "OPENALEX_API_KEY"}
 
 _cache = None
 
@@ -40,7 +40,7 @@ def load(path=None, refresh=False):
             out[k.strip()] = v.strip().strip('"').strip("'")
     # process environment wins, so nothing needs editing to override
     for k in list(out) + ["SLACK_WEBHOOK_URL", "SLACK_ENABLED",
-                          "BQ_BILLING_PROJECT", "BQ_TABLE"]:
+                          "BQ_BILLING_PROJECT", "BQ_TABLE", "SERPAPI_KEY", "OPENALEX_API_KEY"]:
         if os.environ.get(k):
             out[k] = os.environ[k]
     if path is None:

@@ -6,3 +6,5 @@ harvest.log
 poller.log
 poller.log.1
 .DS_Store
+TODO.md
+serpapi-cache/
