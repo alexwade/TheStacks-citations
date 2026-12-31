@@ -126,19 +126,21 @@ match. The store went from 222 to 374 raw edges, and from 180 to 317 citing work
    PoP export), and the share of rows that resolve to a DOI is no worse. **Result: passed** (see
    Trial results).
 
-**Phase 2: wire into the poller.**
+**Phase 2: wire into the poller (done, 31 December 2026).**
 
-4. Add `google-scholar-serpapi` to the poller's source table with the same adaptive interval as
-   OpenAlex (7 days to start, 3 at the shortest, 28 at the longest).
-5. Store each work's `cites_id` and last count in a small table (`scholar_work`). On each run,
-   refresh the counts, then fetch citing works only for works whose count has changed or that are
-   new to the seed list.
-6. Cap each run with `--max-searches`, so that a bug cannot use up the month's allowance.
+4. `google-scholar-serpapi` is in the poller's source table with an interval of 6 days (6 at the
+   shortest, 28 at the longest). It is 6 rather than 7 so that the weekly GitHub Action, whose
+   start time varies by a few minutes, does not skip alternate weeks.
+5. Each run refreshes the counts (about 8 searches), then fetches citing works only for works
+   whose count went up since the count stored in `source_count`. The `cites_id` comes back with
+   each count, so no separate table is needed. A work's new count is stored only after its citing
+   works are fetched, so a run that stops early leaves the rest for the next run.
+6. Each run is capped by `SERPAPI_MAX_SEARCHES` (default 60), so that a bug cannot use up the
+   month's allowance. A quiet week costs about 8 searches, or about 35 a month.
 
-**Phase 3: run in CI.**
+**Phase 3: run in CI (done, 31 December 2026).**
 
-7. Add `SERPAPI_KEY` as a GitHub Actions secret, and drop the "Scholar imports stay manual"
-   exclusion from the GitHub Action plan in `TODO.md`.
+7. `SERPAPI_KEY` is a GitHub Actions secret and the weekly Action passes it to the poller.
 8. Keep `import_scholar_edges.py` for PoP CSVs, for spot checks and as the fallback.
 
 ## Cost estimate

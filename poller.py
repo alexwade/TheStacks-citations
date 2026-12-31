@@ -66,6 +66,10 @@ DEFAULTS = {
     "openalex":             (7,  3,  28),
     "opencitations":        (7,  3,  28),
     "europepmc":            (7,  3,  28),
+    # Paid per search (free plan: 250 a month). One run is ~8 searches plus
+    # 1 per 20 new citing works, so weekly at most. 6 rather than 7 so the
+    # weekly Action, whose start time wobbles, does not skip alternate weeks.
+    "google-scholar-serpapi": (6, 6, 28),
     # Has never contributed a stored claim: every relation it reports points at
     # a non-DOI target. Starts slow and will expand to its max, which is the
     # correct outcome rather than a bug — it stays wired up because it costs

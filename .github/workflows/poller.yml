@@ -10,6 +10,7 @@
 # Not run here (see TODO.md):
 #   data-citation-corpus  needs BigQuery auth (open decision); run it locally
 #   datacite-events       paused; has never contributed an edge
+# google-scholar-serpapi is paid per search: SERPAPI_MAX_SEARCHES caps each run.
 # Skipped sources keep their schedule, so a local run still picks them up.
 
 name: Citation poller
@@ -46,6 +47,8 @@ jobs:
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          SERPAPI_MAX_SEARCHES: "60"    # per run; free plan is 250 a month
           POLLER_SKIP: data-citation-corpus,datacite-events
           POKE: ${{ inputs.poke }}
         run: |

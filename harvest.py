@@ -311,8 +311,18 @@ def src_data_citation_corpus(con):
     except RuntimeError as e:
         raise NotImplementedError(str(e))
 
+def src_scholar_serpapi(con):
+    """Google Scholar via SerpApi: counts every run, citing works only where a
+    count went up. Needs SERPAPI_KEY; SERPAPI_MAX_SEARCHES caps a run (60)."""
+    import serpapi_scholar
+    try:
+        return serpapi_scholar.poll(con)
+    except (RuntimeError, serpapi_scholar.Budget) as e:
+        raise NotImplementedError(str(e))
+
 SOURCES = {
     "openalex":             src_openalex,
+    "google-scholar-serpapi": src_scholar_serpapi,
     "europepmc":            src_europepmc,
     "opencitations":        src_opencitations,
     "datacite-events":      src_datacite_events,

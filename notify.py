@@ -24,7 +24,7 @@ from datetime import datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 API_SOURCES = ["openalex", "opencitations", "europepmc", "datacite-events",
-               "data-citation-corpus"]
+               "data-citation-corpus", "google-scholar-serpapi"]
 
 
 def load_env(path=None):

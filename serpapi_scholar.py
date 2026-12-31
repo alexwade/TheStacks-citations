@@ -329,6 +329,54 @@ def cmd_citing(cl, con, args, write, compare=False):
         print(f"\nwritten: {tot_seen} edges, {tot_new} new (source {SOURCE})")
 
 
+# ---------------------------------------------------------------- poller entry point
+
+def write_count(con, doi, w):
+    today = date.today().isoformat()
+    con.execute(
+        "INSERT INTO source_count (cited_doi, source, count, as_of, method, matched_by, recorded) "
+        "VALUES (?,?,?,?,?,?,?) ON CONFLICT(cited_doi, source) DO UPDATE SET "
+        "count=excluded.count, as_of=excluded.as_of, method=excluded.method, "
+        "matched_by=excluded.matched_by, recorded=excluded.recorded",
+        (doi, SOURCE, w["count"], today, "serpapi", w["matched_by"], today))
+    con.commit()
+
+
+def poll(con, max_searches=None):
+    """Incremental harvest for poller.py / harvest.py: returns edge triples.
+
+    1. Refresh every work's Scholar count (about 8 searches for ~150 works).
+    2. Fetch citing works ONLY for works whose count went up since the count
+       stored in source_count (or that are new to it).
+    A work's new count is stored only after its citing works were fetched, so
+    a run that stops at the search cap leaves the rest to be retried next time.
+    Never reads the response cache: a poll must see Scholar as it is today.
+    """
+    cap = max_searches or int(os.environ.get("SERPAPI_MAX_SEARCHES", "60"))
+    cl = Client(cap, refresh=True)
+    prev = {r[0]: r[1] for r in con.execute(
+        "SELECT cited_doi, count FROM source_count WHERE source=?", (SOURCE,))}
+    cmd_counts(cl, con, write=False)
+    today = date.today().isoformat()
+    works = load_works()
+    fresh = {d: w for d, w in works.items() if w["as_of"] == today and w.get("cites_id")}
+    grew = [d for d, w in fresh.items() if w["count"] > prev.get(d, 0)]
+    print(f"{len(grew)} work(s) with new Scholar citations: {', '.join(grew) or '-'}")
+    pairs = []
+    try:
+        for doi in grew:
+            _, rows = citing(cl, doi, works)
+            pairs += [(doi, r["doi"], r["how"]) for r in rows if r["doi"] and r["doi"] != doi]
+            write_count(con, doi, fresh[doi])
+    except Budget as e:
+        print(f"stopped early: {e}; the rest wait for the next run")
+    for doi, w in fresh.items():          # unchanged or lower: just refresh the count
+        if doi not in grew:
+            write_count(con, doi, w)
+    print(f"searches used: {cl.used} (cap {cl.max})")
+    return pairs
+
+
 # ---------------------------------------------------------------- comparison
 
 def pop_file(doi):
