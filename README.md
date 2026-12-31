@@ -10,7 +10,7 @@ Count Data Citation Corpus mines for dataset mentions, and Google Scholar tracks
 <META> tags do (but also has no API). Of the current distinct citation edges
 currently held, **many are reported by only one of these sources** — so this service harvests
 all of them, keeps a single deduplicated store with provenance per source, and 
-publishes a static JSON feed that a small JavaScript widget that could be used to render a 
+publishes a static JSON feed that a small JavaScript widget that could use to render a 
 *"Show citing publications"* on a The Stacks page.
 
 Two things to note:  **Counting DOIs is not counting works** — one paper can be cited by a 
