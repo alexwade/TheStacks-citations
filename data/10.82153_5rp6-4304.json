@@ -1,0 +1,49 @@
+{
+ "doi": "10.82153/5rp6-4304",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.82153/5rp6-4304"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.02.21.706873",
+   "title": "The Untangle Challenge for accurate ensemble models",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Hopkins",
+     "given": "Mehagan S.",
+     "orcid": "0009-0008-2201-1858"
+    },
+    {
+     "family": "Terwilliger",
+     "given": "Thomas C.",
+     "orcid": "0000-0001-6384-0320"
+    },
+    {
+     "family": "Afonine",
+     "given": "Pavel V.",
+     "orcid": "0000-0002-5052-991X"
+    },
+    {
+     "family": "Ginn",
+     "given": "Helen M.",
+     "orcid": "0000-0002-7894-4939"
+    },
+    {
+     "family": "Holton",
+     "given": "James M.",
+     "orcid": "0000-0002-0596-0137"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.02.21.706873",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

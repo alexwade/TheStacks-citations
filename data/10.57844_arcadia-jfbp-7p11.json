@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-jfbp-7p11",
  "count": 13,
- "generated": "2026-12-08",
+ "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-jfbp-7p11"
  ],
@@ -32,7 +32,9 @@
    "url": "https://doi.org/10.3389/fbinf.2026.1891949",
    "sources": [
     "data-citation-corpus",
+    "europepmc",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": [
@@ -60,6 +62,7 @@
    "url": "https://doi.org/10.1111/2041-210x.70419",
    "sources": [
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -154,6 +157,7 @@
    "url": "https://doi.org/10.59717/j.xinn-life.2026.100223",
    "sources": [
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -375,6 +379,7 @@
    "sources": [
     "data-citation-corpus",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -412,6 +417,7 @@
     "data-citation-corpus",
     "europepmc",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -456,6 +462,7 @@
    "sources": [
     "data-citation-corpus",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -625,7 +632,8 @@
    ],
    "url": "https://doi.org/10.21203/rs.3.rs-7905776/v1",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -669,7 +677,8 @@
    ],
    "url": "https://thestacks.org/publications/result-venom-capsids",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -698,7 +707,8 @@
    ],
    "url": "https://thestacks.org/publications/perspective-icebox-lessons",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -757,7 +767,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-protein-cartography",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -791,7 +802,8 @@
    ],
    "url": "https://thestacks.org/publications/result-hgt-neuromodulators",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-9b6j-q683",
- "count": 5,
- "generated": "2026-12-08",
+ "count": 6,
+ "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-9b6j-q683"
  ],
@@ -231,6 +231,25 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.70675/29c87fb3z5fbbz4a1cz9913z400938bb7c89",
+   "title": "Étude intégrée de l’anatomie, du cycle de vie en conditions contrôlées et du microbiome bactérien de la tique tropicale Amblyomma variegatum",
+   "container": "Antilles",
+   "year": null,
+   "type": "dissertation",
+   "authors": [
+    {
+     "family": "Pature",
+     "given": "Naomie",
+     "orcid": "0000-0002-1094-983X"
+    }
+   ],
+   "url": "https://doi.org/10.70675/29c87fb3z5fbbz4a1cz9913z400938bb7c89",
+   "sources": [
     "openalex"
    ],
    "also_as": []

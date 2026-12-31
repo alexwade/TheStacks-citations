@@ -1,8 +1,16 @@
 {
- "generated": "2026-12-08",
- "total_cited_works": 39,
- "total_citations": 151,
+ "generated": "2026-12-30",
+ "total_cited_works": 49,
+ "total_citations": 180,
  "works": {
+  "10.57844/arcadia-084m-a3v2": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-084m-a3v2"
+   ],
+   "title": "Modeling human monogenic diseases using the tunicate Ciona intestinalis",
+   "year": 2025
+  },
   "10.57844/arcadia-14b2-6f27": {
    "count": 2,
    "versions": [
@@ -36,7 +44,7 @@
    "year": 2025
   },
   "10.57844/arcadia-33b4-4dc5": {
-   "count": 12,
+   "count": 13,
    "versions": [
     "10.57844/arcadia-33b4-4dc5"
    ],
@@ -60,7 +68,7 @@
    "year": 2026
   },
   "10.57844/arcadia-570f-5cfb": {
-   "count": 3,
+   "count": 4,
    "versions": [
     "10.57844/arcadia-570f-5cfb"
    ],
@@ -116,7 +124,7 @@
    "year": 2025
   },
   "10.57844/arcadia-9b6j-q683": {
-   "count": 5,
+   "count": 6,
    "versions": [
     "10.57844/arcadia-9b6j-q683"
    ],
@@ -195,6 +203,30 @@
    "title": "PreHGT: A scalable workflow that screens for horizontal gene transfer within and between kingdoms",
    "year": 2023
   },
+  "10.57844/arcadia-mv9a-1yx3": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-mv9a-1yx3"
+   ],
+   "title": "Lessons from our approach to bioprospecting in ticks",
+   "year": 2025
+  },
+  "10.57844/arcadia-q58n-51bk": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-q58n-51bk"
+   ],
+   "title": "Morphological transformation of Chlamydomonas smithii grown in Marine Broth medium",
+   "year": 2026
+  },
+  "10.57844/arcadia-tb5a-ft98": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-tb5a-ft98"
+   ],
+   "title": "Scaling single-cell phenotyping with Cellpose and cloud GPU compute",
+   "year": 2026
+  },
   "10.57844/arcadia-tuvv-w59k": {
    "count": 1,
    "versions": [
@@ -204,7 +236,7 @@
    "year": 2025
   },
   "10.57844/arcadia-ugg5-emyd": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-ugg5-emyd"
    ],
@@ -251,10 +283,33 @@
    "title": "Phylogenies and biological foundation models",
    "year": 2025
   },
-  "10.82153/7a8b-k763": {
-   "count": 5,
+  "10.82153/2me0-hd96": {
+   "count": 1,
    "versions": [
-    "10.82153/7a8b-k763",
+    "10.82153/2me0-hd96"
+   ],
+   "title": "Supplying a user-defined bulk solvent map for refinement",
+   "year": 2026
+  },
+  "10.82153/5rp6-4304": {
+   "count": 1,
+   "versions": [
+    "10.82153/5rp6-4304"
+   ],
+   "title": "Supplying a user-defined bulk solvent map for refinement",
+   "year": 2026
+  },
+  "10.82153/7a8b-k763": {
+   "count": 6,
+   "versions": [
+    "10.82153/7a8b-k763"
+   ],
+   "title": "Reaction-QM transition states reoptimized at g-xTB",
+   "year": 2026
+  },
+  "10.82153/7a8b-k763.1": {
+   "count": 6,
+   "versions": [
     "10.82153/7a8b-k763.1"
    ],
    "title": "Reaction-QM transition states reoptimized at g-xTB",
@@ -263,7 +318,14 @@
   "10.82153/ay4c-w828": {
    "count": 3,
    "versions": [
-    "10.82153/ay4c-w828",
+    "10.82153/ay4c-w828"
+   ],
+   "title": "DFT check of lower routes from reaction channel sampling",
+   "year": 2026
+  },
+  "10.82153/ay4c-w828.1": {
+   "count": 3,
+   "versions": [
     "10.82153/ay4c-w828.1"
    ],
    "title": "DFT check of lower routes from reaction channel sampling",
@@ -278,6 +340,14 @@
    "title": "Reaction channel sampling on Claisen rearrangement",
    "year": 2026
   },
+  "10.82153/h7r4-k741": {
+   "count": 1,
+   "versions": [
+    "10.82153/h7r4-k741"
+   ],
+   "title": "qcopt: an open-source optimizer for minima, transition states and reaction paths",
+   "year": 2026
+  },
   "10.82153/jdq9-e061": {
    "count": 2,
    "versions": [
@@ -288,18 +358,19 @@
    "year": 2026
   },
   "10.82153/jkxj-tw08": {
-   "count": 3,
+   "count": 4,
    "versions": [
     "10.82153/ettm-xg90",
     "10.82153/jkxj-tw08",
     "10.82153/jkxj-tw08.3",
+    "10.82153/jkxj-tw08.4",
     "10.82153/nptr-qp17"
    ],
    "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
    "year": 2026
   },
   "10.82153/jkzg-3q44": {
-   "count": 6,
+   "count": 7,
    "versions": [
     "10.82153/jkzg-3q44",
     "10.82153/jkzg-3q44.1"
@@ -317,12 +388,23 @@
    "year": 2026
   },
   "10.82153/wx9e-fb78": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.82153/wx9e-fb78",
     "10.82153/wx9e-fb78.1"
    ],
    "title": "Reaction channel sampling on Reaction-QM",
+   "year": 2026
+  },
+  "10.82153/zqeh-s710": {
+   "count": 5,
+   "versions": [
+    "10.82153/zqeh-s710",
+    "10.82153/zqeh-s710.1",
+    "10.82153/zqeh-s710.3",
+    "10.82153/zqeh-s710.5"
+   ],
+   "title": "linus: a fast, open source electronic structure program for CPUs and GPUs, written in Rust",
    "year": 2026
   }
  }

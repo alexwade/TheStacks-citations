@@ -1,0 +1,39 @@
+{
+ "doi": "10.57844/arcadia-q58n-51bk",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-q58n-51bk"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/vm8k-0x77",
+   "title": "Peptone and yeast extract shift morphotype balance in Phaeodactylum tricornutum",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/observation-phaeodactylum-morphotype-shift",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

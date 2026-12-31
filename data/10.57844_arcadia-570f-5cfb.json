@@ -1,11 +1,30 @@
 {
  "doi": "10.57844/arcadia-570f-5cfb",
- "count": 3,
- "generated": "2026-12-08",
+ "count": 4,
+ "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-570f-5cfb"
  ],
  "citations": [
+  {
+   "doi": "10.5281/zenodo.20077731",
+   "title": "LUCA Genome Reconstruction: Decoding the Complex Blueprint of Life's Common Ancestor",
+   "container": "Zenodo",
+   "year": 2026,
+   "type": "Report",
+   "authors": [
+    {
+     "family": "molecular evolution science",
+     "given": "",
+     "orcid": ""
+    }
+   ],
+   "url": "https://zenodo.org/doi/10.5281/zenodo.20077731",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.1016/j.sbi.2026.103250",
    "title": "Steering generative models for protein design: Aligning and conditioning strategies",

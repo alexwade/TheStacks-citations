@@ -1,11 +1,35 @@
 {
  "doi": "10.57844/arcadia-ugg5-emyd",
- "count": 1,
- "generated": "2026-12-08",
+ "count": 2,
+ "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-ugg5-emyd"
  ],
  "citations": [
+  {
+   "doi": "10.5281/zenodo.18623411",
+   "title": "Using CRISPR/Cas9 to investigate the developmental roles of Fcho, Pgm3, and Nckap1 in Ciona, Part 3: testing their roles in tail morphogenesis",
+   "container": "Zenodo",
+   "year": 2026,
+   "type": "Text",
+   "authors": [
+    {
+     "family": "Hernández",
+     "given": "Sabrina A.",
+     "orcid": ""
+    },
+    {
+     "family": "Stolfi",
+     "given": "Alberto",
+     "orcid": "0000-0001-7179-9700"
+    }
+   ],
+   "url": "https://zenodo.org/doi/10.5281/zenodo.18623411",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.64898/2026.08.10.743552",
    "title": "Using CRISPR/Cas9 to investigate the role of candidate human disease gene orthologs in Ciona",

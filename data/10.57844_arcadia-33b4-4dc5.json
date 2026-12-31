@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-33b4-4dc5",
- "count": 12,
- "generated": "2026-12-08",
+ "count": 13,
+ "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-33b4-4dc5"
  ],
@@ -31,7 +31,8 @@
    ],
    "url": "https://thestacks.org/publications/dataset-raman-imaging-cerevisiae-mutants",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -60,7 +61,32 @@
    ],
    "url": "https://thestacks.org/publications/dataset-pombe-mutants-srs-cars/",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-m5nb-ru1y",
+   "title": "Label-free imaging of Chlorella vulgaris captures structured phenotypes",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Anyoha",
+     "given": "Rockwell",
+     "orcid": "0000-0002-0363-3095"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae",
+     "orcid": "0000-0002-0907-4597"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlorella-tractability",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -99,7 +125,8 @@
    ],
    "url": "https://thestacks.org/publications/idea-crispr-landing-pads-chlamy",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -128,7 +155,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -172,7 +200,8 @@
    ],
    "url": "https://thestacks.org/publications/method-nematode-motility",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -196,7 +225,8 @@
    ],
    "url": "https://thestacks.org/publications/dataset-archaea-giant-virus-protein-annotation",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -240,7 +270,8 @@
    ],
    "url": "https://thestacks.org/publications/result-chelicerate-detection-suppression",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -326,6 +357,7 @@
    "sources": [
     "data-citation-corpus",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": [
@@ -352,7 +384,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases-salpingoeca-rosetta",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -376,7 +409,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases-ciona-intestinalis",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -400,7 +434,8 @@
    ],
    "url": "https://thestacks.org/publications/idea-selecting-better-models",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -434,7 +469,8 @@
    ],
    "url": "https://thestacks.org/publications/result-chlamy-spgf",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

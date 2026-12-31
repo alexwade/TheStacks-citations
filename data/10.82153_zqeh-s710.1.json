@@ -1,0 +1,108 @@
+{
+ "doi": "10.82153/zqeh-s710",
+ "count": 5,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.82153/zqeh-s710",
+  "10.82153/zqeh-s710.1",
+  "10.82153/zqeh-s710.3",
+  "10.82153/zqeh-s710.5"
+ ],
+ "citations": [
+  {
+   "doi": "10.82153/b2e8-8f36",
+   "title": "Hartree–Fock and DFT reference data from linus, PySCF, Psi4 and ORCA: 91,907 calculations on 1,446 molecules",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Hicks",
+     "given": "Colton",
+     "orcid": "0000-0003-2834-318X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/hf-dft-reference-data-linus-pyscf-psi4-orca",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/q4hb-re58",
+   "title": "With the same method and grid on GPUs, linus computes DFT energies 1.2–4.7× faster than gpu4pyscf with density-fitted integrals; with exact integrals it is up to 3.8× faster to 113 atoms and slower beyond",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Hicks",
+     "given": "Colton",
+     "orcid": "0000-0003-2834-318X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/linus-gpu-speed",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/vh0k-jv14",
+   "title": "With the same method and grid, linus computes DFT energies 1.9–2.5× faster than ORCA, Psi4 and PySCF on 8 CPU cores",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Hicks",
+     "given": "Colton",
+     "orcid": "0000-0003-2834-318X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/linus-cpu-speed",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/rxgq-0f14",
+   "title": "linus agrees with PySCF, Psi4 and ORCA in 98 % of 119,076 comparisons, allowing for known differences between the programs",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Hicks",
+     "given": "Colton",
+     "orcid": "0000-0003-2834-318X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/linus-validation",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/h7r4-k741",
+   "title": "qcopt: an open-source optimizer for minima, transition states and reaction paths",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Hicks",
+     "given": "Colton",
+     "orcid": "0000-0003-2834-318X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/qcopt-geometry-optimizer",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

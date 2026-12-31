@@ -1,0 +1,29 @@
+{
+ "doi": "10.57844/arcadia-mv9a-1yx3",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-mv9a-1yx3"
+ ],
+ "citations": [
+  {
+   "doi": "10.5281/zenodo.19365566",
+   "title": "Biodiversity and Ecosystem Services: Critical Research Frontiers for Scientific and Clinical Innovation",
+   "container": "Zenodo",
+   "year": 2026,
+   "type": "Report",
+   "authors": [
+    {
+     "family": "ecology science",
+     "given": "",
+     "orcid": ""
+    }
+   ],
+   "url": "https://zenodo.org/doi/10.5281/zenodo.19365566",
+   "sources": [
+    "openalex"
+   ],
+   "also_as": []
+  }
+ ]
+}

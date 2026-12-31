@@ -1,7 +1,7 @@
 {
  "doi": "10.57844/arcadia-a5a6-1068",
  "count": 25,
- "generated": "2026-12-08",
+ "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-a5a6-1068"
  ],
@@ -403,7 +403,8 @@
    ],
    "url": "https://doi.org/10.1016/j.ijbiomac.2025.140113",
    "sources": [
-    "data-citation-corpus"
+    "data-citation-corpus",
+    "openalex"
    ],
    "also_as": []
   },
