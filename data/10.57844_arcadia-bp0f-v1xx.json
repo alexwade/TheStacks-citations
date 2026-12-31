@@ -1,0 +1,68 @@
+{
+ "doi": "10.57844/arcadia-bp0f-v1xx",
+ "count": 2,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-bp0f-v1xx"
+ ],
+ "citations": [
+  {
+   "doi": "10.64898/2026.08.10.743552",
+   "title": "Using CRISPR/Cas9 to investigate the role of candidate human disease gene orthologs in Ciona",
+   "container": "bioRxiv",
+   "year": 2026,
+   "type": "posted-content",
+   "authors": [
+    {
+     "family": "Hernandez",
+     "given": "Sabrina A.",
+     "orcid": ""
+    },
+    {
+     "family": "Johnson",
+     "given": "Christopher J.",
+     "orcid": ""
+    },
+    {
+     "family": "Stolfi",
+     "given": "Alberto",
+     "orcid": "0000-0001-7179-9700"
+    }
+   ],
+   "url": "https://doi.org/10.64898/2026.08.10.743552",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-ugg5-emyd",
+   "title": "A framework for modeling human monogenic diseases by deploying organism selection",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-modeling-human-monogenic-diseases",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

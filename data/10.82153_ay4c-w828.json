@@ -1,9 +1,10 @@
 {
  "doi": "10.82153/ay4c-w828",
- "count": 3,
+ "count": 4,
  "generated": "2026-12-30",
  "versions": [
-  "10.82153/ay4c-w828"
+  "10.82153/ay4c-w828",
+  "10.82153/ay4c-w828.1"
  ],
  "citations": [
   {
@@ -21,6 +22,7 @@
    ],
    "url": "https://thestacks.org/publications/result-lower-route-kinds",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -40,9 +42,12 @@
    ],
    "url": "https://thestacks.org/publications/method-reaction-channel-sampling",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
-   "also_as": []
+   "also_as": [
+    "10.82153/jkzg-3q44.1"
+   ]
   },
   {
    "doi": "10.82153/wx9e-fb78",
@@ -60,6 +65,25 @@
    "url": "https://thestacks.org/publications/result-reaction-qm-lower-routes",
    "sources": [
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.82153/1rdc-md60",
+   "title": "Reaction channel sampling on Transition1x",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Estrada",
+     "given": "Jan",
+     "orcid": "0000-0002-8063-8623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-transition1x-lower-routes",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

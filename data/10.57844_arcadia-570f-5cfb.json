@@ -1,11 +1,64 @@
 {
  "doi": "10.57844/arcadia-570f-5cfb",
- "count": 4,
+ "count": 8,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-570f-5cfb"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-2u60-81sg",
+   "title": "Assembly and annotation artifacts can lead to problematic protein structural inferences",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    },
+    {
+     "family": "Kiefl",
+     "given": "Evan",
+     "orcid": "0000-0002-6473-0921"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-tandem-domain-proteins",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-68c2-7g2y",
+   "title": "Biology needs to become prospective",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-prospective-biology",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.5281/zenodo.20077731",
    "title": "LUCA Genome Reconstruction: Decoding the Complex Blueprint of Life's Common Ancestor",
@@ -60,6 +113,94 @@
    ]
   },
   {
+   "doi": "10.57844/arcadia-znum-bm22",
+   "title": "Phylogenies and biological foundation models",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-phylogenies-bfms",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.52202/085713-1536",
+   "title": "Scaling Unlocks Broader Generation and Deeper Functional Understanding of Proteins",
+   "container": "Advances in Neural Information Processing Systems 38",
+   "year": 2025,
+   "type": "proceedings-article",
+   "authors": [
+    {
+     "family": "Bhatnagar",
+     "given": "Aadyot",
+     "orcid": ""
+    },
+    {
+     "family": "Jain",
+     "given": "Sarthak",
+     "orcid": ""
+    },
+    {
+     "family": "Beazer",
+     "given": "Joel",
+     "orcid": ""
+    },
+    {
+     "family": "Curran",
+     "given": "Samuel",
+     "orcid": ""
+    },
+    {
+     "family": "Hoffnagle",
+     "given": "Alexander",
+     "orcid": ""
+    },
+    {
+     "family": "Ching",
+     "given": "Kyle",
+     "orcid": ""
+    },
+    {
+     "family": "Martyn",
+     "given": "Michael",
+     "orcid": ""
+    },
+    {
+     "family": "Nayfach",
+     "given": "Stephen",
+     "orcid": ""
+    },
+    {
+     "family": "Ruffolo",
+     "given": "Jeffrey",
+     "orcid": ""
+    },
+    {
+     "family": "Madani",
+     "given": "Ali",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.52202/085713-1536",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
    "doi": "10.1101/2025.08.02.668173",
    "title": "Scaling down protein language modeling with MSA Pairformer",
    "container": "bioRxiv",
@@ -95,6 +236,7 @@
    "url": "https://doi.org/10.1101/2025.08.02.668173",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -141,6 +283,7 @@
    "url": "https://doi.org/10.1101/2025.10.30.685515",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],

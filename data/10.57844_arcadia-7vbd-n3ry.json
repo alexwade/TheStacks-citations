@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-7vbd-n3ry",
- "count": 1,
+ "count": 4,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-7vbd-n3ry"
@@ -42,7 +42,105 @@
    "url": "https://doi.org/10.1021/acs.analchem.6c00260",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-xemg-d6wv",
+   "title": "Coherent Raman imaging of live, unfixed Schizosaccharomyces pombe and mutants dea2 and pdf1",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-pombe-mutants-srs-cars/",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-f4fe-ep62",
+   "title": "Spontaneous Raman spectroscopy detects chemical perturbation of protein structure",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Mavrici",
+     "given": "Daniela",
+     "orcid": "0000-0001-5843-423X"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-raman-protein-analysis",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-pcd5-kbze",
+   "title": "Which Raman spectroscopy methods scale for high-throughput biology?",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

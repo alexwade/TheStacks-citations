@@ -37,6 +37,7 @@
    "url": "https://doi.org/10.64898/2026.02.17.706292",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

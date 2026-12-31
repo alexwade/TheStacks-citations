@@ -1,8 +1,9 @@
 {
- "doi": "10.82153/7a8b-k763.1",
+ "doi": "10.82153/7a8b-k763",
  "count": 6,
  "generated": "2026-12-30",
  "versions": [
+  "10.82153/7a8b-k763",
   "10.82153/7a8b-k763.1"
  ],
  "citations": [
@@ -21,6 +22,7 @@
    ],
    "url": "https://thestacks.org/publications/result-dft-transfer",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -40,6 +42,7 @@
    ],
    "url": "https://thestacks.org/publications/result-lower-route-kinds",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -59,6 +62,7 @@
    ],
    "url": "https://thestacks.org/publications/observation-reaction-qm-endpoint-disagreements",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -78,9 +82,12 @@
    ],
    "url": "https://thestacks.org/publications/method-reaction-channel-sampling",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
-   "also_as": []
+   "also_as": [
+    "10.82153/jkzg-3q44.1"
+   ]
   },
   {
    "doi": "10.82153/wx9e-fb78",

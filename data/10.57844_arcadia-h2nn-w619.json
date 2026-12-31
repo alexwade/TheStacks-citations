@@ -1,0 +1,34 @@
+{
+ "doi": "10.57844/arcadia-h2nn-w619",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-h2nn-w619"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-m5nb-ru1y",
+   "title": "Label-free imaging of Chlorella vulgaris captures structured phenotypes",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Anyoha",
+     "given": "Rockwell",
+     "orcid": "0000-0002-0363-3095"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae",
+     "orcid": "0000-0002-0907-4597"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlorella-tractability",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

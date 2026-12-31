@@ -281,6 +281,17 @@
    ]
   },
   {
+   "id": "10.1093/genetics/iyag325/9135844",
+   "title": "",
+   "year": null,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1093/genetics/iyag325/9135844"
+   ]
+  },
+  {
    "id": "10.1093/molbev/msaf107",
    "title": "Multiple Horizontal Transfers of Immune Genes Between Distantly Related Teleost Fishes",
    "year": 2025,
@@ -393,6 +404,17 @@
    ]
   },
   {
+   "id": "10.1101/2025.11.11.687924v1",
+   "title": "",
+   "year": null,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1101/2025.11.11.687924v1"
+   ]
+  },
+  {
    "id": "10.1109/access.2026.3734675",
    "title": "Cloud-Agnostic Graph-Based Data Management System (CAGDMS)",
    "year": 2026,
@@ -468,6 +490,17 @@
    "versions": [
     "10.1101/2024.08.19.607962",
     "10.1128/mbio.01770-25"
+   ]
+  },
+  {
+   "id": "10.1167/iovs.67.12.32",
+   "title": "Immune Landscape and Intercellular Crosstalk in the Cornea of an Autoimmune-Mediated Dry Eye Disease",
+   "year": 2026,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.1167/iovs.67.12.32"
    ]
   },
   {
@@ -650,6 +683,28 @@
    ]
   },
   {
+   "id": "10.3389/fruro.2023.1323444",
+   "title": "Peripheral nerve stimulation for pudendal neuralgia and other pelvic pain disorders: current advances",
+   "year": 2023,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.3389/fruro.2023.1323444"
+   ]
+  },
+  {
+   "id": "10.3389/fruro.2024.1329305",
+   "title": "Updates in pelvic neuromodulation: the role of pelvic neuromodulation in pelvic disorders",
+   "year": 2024,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.3389/fruro.2024.1329305"
+   ]
+  },
+  {
    "id": "10.37099/mtu.dc.etdr/1925",
    "title": "COMPUTATIONAL TOOLS FOR PROTEIN CLASSIFICATION IN METAGENOMES",
    "year": null,
@@ -669,6 +724,17 @@
    "cites": 1,
    "versions": [
     "10.3897/mbmg.9.144935"
+   ]
+  },
+  {
+   "id": "10.52202/085713-1536",
+   "title": "Scaling Unlocks Broader Generation and Deeper Functional Understanding of Proteins",
+   "year": 2025,
+   "corpus": false,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.52202/085713-1536"
    ]
   },
   {
@@ -720,8 +786,8 @@
    "title": "Modeling human monogenic diseases using the tunicate Ciona intestinalis",
    "year": 2025,
    "corpus": true,
-   "cited_by": 1,
-   "cites": 1,
+   "cited_by": 3,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-084m-a3v2"
    ]
@@ -731,10 +797,21 @@
    "title": "Raman spectroscopy enables rapid and inexpensive exploration of biology",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 3,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-085e-3ecf"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-0bfv-2fby",
+   "title": "A high-throughput method for genomic DNA extraction from Chlamydomonas",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-0bfv-2fby"
    ]
   },
   {
@@ -742,7 +819,7 @@
    "title": "Paired long- and short-read metagenomics of cheese rind microbial communities at multiple time points",
    "year": 2023,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 4,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-0zvp-xz86"
@@ -753,7 +830,7 @@
    "title": "The phenotype-o-mat: A flexible tool for collecting visual phenotypes",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 3,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-112f-5023"
@@ -764,8 +841,8 @@
    "title": "Identification of capsid-like proteins in venomous and parasitic animals",
    "year": 2024,
    "corpus": true,
-   "cited_by": 2,
-   "cites": 2,
+   "cited_by": 3,
+   "cites": 5,
    "versions": [
     "10.57844/arcadia-14b2-6f27"
    ]
@@ -782,14 +859,47 @@
    ]
   },
   {
-   "id": "10.57844/arcadia-1e5d-e272",
-   "title": "How can we biochemically validate protein function predictions with the deoxycytidine kinase family?",
-   "year": 2024,
+   "id": "10.57844/arcadia-1a71-ef4d",
+   "title": "A capsid-based search recovers viral sequences from human brain sequencing data",
+   "year": 2023,
    "corpus": true,
    "cited_by": 0,
    "cites": 1,
    "versions": [
+    "10.57844/arcadia-1a71-ef4d"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-1c73-8cb5",
+   "title": "The experiment continues: Arcadia publishing 2.0",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-1c73-8cb5"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-1e5d-e272",
+   "title": "How can we biochemically validate protein function predictions with the deoxycytidine kinase family?",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 3,
+   "cites": 3,
+   "versions": [
     "10.57844/arcadia-1e5d-e272"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-1eu9-gcsx",
+   "title": "A method for computational discovery of viral structural mimics",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-1eu9-gcsx"
    ]
   },
   {
@@ -797,8 +907,8 @@
    "title": "A workflow to isolate phage DNA and identify nucleosides by HPLC and mass spectrometry",
    "year": 2022,
    "corpus": true,
-   "cited_by": 2,
-   "cites": 0,
+   "cited_by": 3,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-1ey9-j808"
    ]
@@ -808,10 +918,32 @@
    "title": "Epistasis and deep learning in quantitative genetics",
    "year": 2025,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 4,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-25nt-guw3"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-27pw-kx6m",
+   "title": "A benchmark for the next generation of genotype\u2013phenotype mapping",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-27pw-kx6m"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-2a89-51c1",
+   "title": "Early update on Arcadia publishing 2.0: Scientists are in charge, speed is an issue",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-2a89-51c1"
    ]
   },
   {
@@ -819,10 +951,43 @@
    "title": "A high-throughput imaging approach to track and quantify single-cell swimming",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 2,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-2d61-fb05"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-2mmy-8h28",
+   "title": "Raman spectroscopy may assist natural therapeutic discovery",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-2mmy-8h28"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-2u60-81sg",
+   "title": "Assembly and annotation artifacts can lead to problematic protein structural inferences",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-2u60-81sg"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-3207-4695",
+   "title": "Compound 48/80 is toxic in HMC1.2 and RBL-2H3 cells",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-3207-4695"
    ]
   },
   {
@@ -831,7 +996,7 @@
    "year": 2024,
    "corpus": true,
    "cited_by": 13,
-   "cites": 0,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-33b4-4dc5"
    ]
@@ -841,8 +1006,8 @@
    "title": "Phenotypic differences between interfertile Chlamydomonas species",
    "year": 2023,
    "corpus": true,
-   "cited_by": 7,
-   "cites": 0,
+   "cited_by": 8,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-35f0-3e16"
    ]
@@ -852,8 +1017,8 @@
    "title": "Strategizing the search for bio-utility: A framework for evolution-integrated in silico bioprospecting",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
-   "cites": 1,
+   "cited_by": 3,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-3sg3-zwn1"
    ]
@@ -863,8 +1028,8 @@
    "title": "A data-driven approach to match organisms and research problems",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-48b0-607a"
    ]
@@ -874,10 +1039,21 @@
    "title": "Comparative phylogenomic analysis of chelicerates points to gene families associated with long-term suppression of host detection",
    "year": 2025,
    "corpus": true,
+   "cited_by": 4,
+   "cites": 3,
+   "versions": [
+    "10.57844/arcadia-4e3b-bbea"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-4ye8-8tun",
+   "title": "Glass Box UMAP: A Python package for interpretable UMAP via exact feature contributions",
+   "year": 2026,
+   "corpus": true,
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.57844/arcadia-4e3b-bbea"
+    "10.57844/arcadia-4ye8-8tun"
    ]
   },
   {
@@ -885,10 +1061,21 @@
    "title": "The known protein universe is phylogenetically biased",
    "year": 2024,
    "corpus": true,
-   "cited_by": 4,
+   "cited_by": 8,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-570f-5cfb"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-5951-an21",
+   "title": "HiPR-FISH spatial mapping of cheese rind microbial communities",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-5951-an21"
    ]
   },
   {
@@ -896,10 +1083,21 @@
    "title": "Harnessing genotype-phenotype nonlinearity to accelerate biological prediction",
    "year": 2023,
    "corpus": true,
-   "cited_by": 2,
+   "cited_by": 3,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-5953-995f"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-5b41-637f",
+   "title": "How can we improve upon and expand the scope of our phylogenomic inferences?",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-5b41-637f"
    ]
   },
   {
@@ -907,7 +1105,7 @@
    "title": "Modular CRISPR landing pads for Chlamydomonas reinhardtii",
    "year": 2026,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-61hk-a7gd"
@@ -919,9 +1117,31 @@
    "year": 2024,
    "corpus": true,
    "cited_by": 1,
-   "cites": 0,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-6500-9be8"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-66aw-aa84",
+   "title": "Joint steering of protein generation across multiple target properties",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-66aw-aa84"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-6833-4117",
+   "title": "An interactive visualization tool for Amblyomma americanum differential expression data",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-6833-4117"
    ]
   },
   {
@@ -929,8 +1149,8 @@
    "title": "Biology needs to become prospective",
    "year": 2026,
    "corpus": true,
-   "cited_by": 2,
-   "cites": 0,
+   "cited_by": 3,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-68c2-7g2y"
    ]
@@ -941,7 +1161,7 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-6ec1-0c09"
    ]
@@ -952,7 +1172,7 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 2,
-   "cites": 0,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-743p-ty94"
    ]
@@ -962,10 +1182,21 @@
    "title": "How can we biochemically validate protein function predictions with the Ras GTPase family?",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 1,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-74ad-345f"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-75v2-nj84",
+   "title": "Streamlining genome assembly and QC with the reads2genome workflow",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-75v2-nj84"
    ]
   },
   {
@@ -973,8 +1204,8 @@
    "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
    "year": 2025,
    "corpus": true,
-   "cited_by": 1,
-   "cites": 1,
+   "cited_by": 2,
+   "cites": 4,
    "versions": [
     "10.57844/arcadia-77d4-1c5d"
    ]
@@ -984,8 +1215,8 @@
    "title": "Quickly preprocessing and profiling microbial community sequencing data with a Nextflow workflow for metagenomics",
    "year": 2023,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 1,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-7etp-pj24"
    ]
@@ -995,10 +1226,21 @@
    "title": "AutoOpenRaman: Low-cost, automated Raman spectroscopy",
    "year": 2025,
    "corpus": true,
-   "cited_by": 1,
-   "cites": 1,
+   "cited_by": 4,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-7vbd-n3ry"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-8391-465f",
+   "title": "Predicting antimicrobial resistance phenotypes across 7,000 E. coli genomes",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-8391-465f"
    ]
   },
   {
@@ -1007,9 +1249,20 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 0,
-   "cites": 2,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-8c5c-e47c"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-9602-3351",
+   "title": "Predicted genes from the Amblyomma americanum draft genome assembly",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-9602-3351"
    ]
   },
   {
@@ -1017,8 +1270,8 @@
    "title": "A structurally divergent actin conserved in fungi has no association with specific traits",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 2,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-9768-f6c5"
    ]
@@ -1028,7 +1281,7 @@
    "title": "De novo assembly of a long-read Amblyomma americanum tick genome",
    "year": 2023,
    "corpus": true,
-   "cited_by": 6,
+   "cited_by": 8,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-9b6j-q683"
@@ -1040,7 +1293,7 @@
    "year": 2025,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-9k9s-1pg7"
    ]
@@ -1051,7 +1304,7 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 25,
-   "cites": 1,
+   "cites": 6,
    "versions": [
     "10.57844/arcadia-a5a6-1068"
    ]
@@ -1062,7 +1315,7 @@
    "year": 2025,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-a757-3651"
    ]
@@ -1072,8 +1325,8 @@
    "title": "Exploring the actin family: A case study for ProteinCartography",
    "year": 2024,
    "corpus": true,
-   "cited_by": 1,
-   "cites": 1,
+   "cited_by": 3,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-a7cb-9f5c"
    ]
@@ -1083,10 +1336,32 @@
    "title": "Discovering shared protein structure signatures connected to polyphosphate accumulation in diverse bacteria",
    "year": 2023,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 3,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-ac10-23e7"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-ad7f-7a6d",
+   "title": "Identifying circular DNA using short-read mapping",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-ad7f-7a6d"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-b670-4291",
+   "title": "Comparison of spontaneous Raman spectrometers",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 4,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-b670-4291"
    ]
   },
   {
@@ -1095,9 +1370,20 @@
    "year": 2025,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-b89a-7e76"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-b963-15ac",
+   "title": "Label-free neuroimaging in mice captures sensory activity in response to tactile stimuli and acute pain",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-b963-15ac"
    ]
   },
   {
@@ -1105,10 +1391,21 @@
    "title": "Modeling human monogenic diseases using the choanoflagellate Salpingoeca rosetta",
    "year": 2025,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 2,
+   "cited_by": 2,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-bp0f-v1xx"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-ca21-23bb",
+   "title": "Closing the divide between analysis and publication: The notebook pub",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 3,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-ca21-23bb"
    ]
   },
   {
@@ -1116,8 +1413,8 @@
    "title": "A strategy to validate protein function predictions in vitro",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 3,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-cae9-96c4"
    ]
@@ -1127,8 +1424,8 @@
    "title": "Creating reproducible workflows for complex computational pipelines",
    "year": 2023,
    "corpus": true,
-   "cited_by": 3,
-   "cites": 0,
+   "cited_by": 7,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-cc5j-a519"
    ]
@@ -1139,9 +1436,20 @@
    "year": 2025,
    "corpus": true,
    "cited_by": 5,
-   "cites": 0,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-cd7e-443b"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-cxn6-ch62",
+   "title": "Speeding up the quality control of raw sequencing data using seqqc, a Nextflow-based solution",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 3,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-cxn6-ch62"
    ]
   },
   {
@@ -1149,10 +1457,32 @@
    "title": "Creating a 7,000-strain E. coli genotype dataset with antimicrobial resistance phenotypes",
    "year": 2024,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-d2cf-ebe5"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-d316-721f",
+   "title": "G\u2013P Atlas: A neural network framework for mapping genotypes to many phenotypes",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-d316-721f"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-d3dc-7499",
+   "title": "Identifying candidate accessory domains by mining putative venom protein fusions",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-d3dc-7499"
    ]
   },
   {
@@ -1160,10 +1490,43 @@
    "title": "Streamlining microscopy datasets by enriching for in-focus frames",
    "year": 2023,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-d86f-498c"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-duqm-9rrk",
+   "title": "Phenotypic geometry is heterogeneous across the biological hierarchy",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-duqm-9rrk"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-e367-8b55",
+   "title": "Repeat expansions associated with human disease are present in diverse organisms",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-e367-8b55"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-eqg7-kf54",
+   "title": "Chlorarachniophytes form light- and Arp2/3 complex-dependent extensions that are involved in motility and predation",
+   "year": 2022,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-eqg7-kf54"
    ]
   },
   {
@@ -1171,10 +1534,43 @@
    "title": "Spontaneous Raman spectroscopy detects chemical perturbation of protein structure",
    "year": 2026,
    "corpus": true,
+   "cited_by": 2,
+   "cites": 3,
+   "versions": [
+    "10.57844/arcadia-f4fe-ep62"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-f52b-1451",
+   "title": "Paired residue prediction dependencies in ESM2",
+   "year": 2025,
+   "corpus": true,
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.57844/arcadia-f4fe-ep62"
+    "10.57844/arcadia-f52b-1451"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-f7x4-dcgs",
+   "title": "Equivalent linear mappings of deep networks are a promising path for biology",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-f7x4-dcgs"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-fa56-ee23",
+   "title": "Using protein language models to predict coding and non-coding transcripts with plm-utils",
+   "year": 2024,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-fa56-ee23"
    ]
   },
   {
@@ -1182,8 +1578,8 @@
    "title": "Rescuing Chlamydomonas motility in mutants modeling spermatogenic failure",
    "year": 2024,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 3,
+   "cites": 4,
    "versions": [
     "10.57844/arcadia-fe2a-711e"
    ]
@@ -1194,9 +1590,20 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 6,
-   "cites": 0,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-fh8f-xz51"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-gfhy-d2f3",
+   "title": "Predicting peptides from tick salivary glands that suppress host detection",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 3,
+   "versions": [
+    "10.57844/arcadia-gfhy-d2f3"
    ]
   },
   {
@@ -1204,10 +1611,21 @@
    "title": "Agentic PyMOL: Structural analysis in PyMOL through natural language",
    "year": 2026,
    "corpus": true,
-   "cited_by": 2,
+   "cited_by": 3,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-gsbx-phd2"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-h2nn-w619",
+   "title": "A tractability atlas for experimental organism selection",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-h2nn-w619"
    ]
   },
   {
@@ -1216,7 +1634,7 @@
    "year": 2023,
    "corpus": true,
    "cited_by": 13,
-   "cites": 0,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-jfbp-7p11"
    ]
@@ -1226,8 +1644,8 @@
    "title": "Putative horizontal gene transfer events point to candidate genes involved in cross-species neuromodulation",
    "year": 2023,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 2,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-jqq0-y385"
    ]
@@ -1238,7 +1656,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-kdw3-emfz"
    ]
@@ -1248,8 +1666,8 @@
    "title": "SpectraLoRA: A graph neural network to predict simulated and experimental Raman spectra",
    "year": 2026,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 1,
+   "cited_by": 2,
+   "cites": 4,
    "versions": [
     "10.57844/arcadia-kn60-kxsk"
    ]
@@ -1260,7 +1678,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-m5nb-ru1y"
    ]
@@ -1270,8 +1688,8 @@
    "title": "Lessons from our approach to bioprospecting in ticks",
    "year": 2025,
    "corpus": true,
-   "cited_by": 1,
-   "cites": 0,
+   "cited_by": 3,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-mv9a-1yx3"
    ]
@@ -1281,10 +1699,21 @@
    "title": "Coherent Raman imaging of live, unfixed Saccharomyces cerevisiae and mutants aah1\u2206 and rad6\u2206",
    "year": 2026,
    "corpus": true,
+   "cited_by": 1,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-mxf9-th4q"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-n03x-vb23",
+   "title": "An automated workflow for kit-based ELISAs",
+   "year": 2026,
+   "corpus": true,
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.57844/arcadia-mxf9-th4q"
+    "10.57844/arcadia-n03x-vb23"
    ]
   },
   {
@@ -1293,7 +1722,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 11,
    "versions": [
     "10.57844/arcadia-pcd5-kbze"
    ]
@@ -1304,7 +1733,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 2,
    "versions": [
     "10.57844/arcadia-pdu7-q2zz"
    ]
@@ -1314,8 +1743,8 @@
    "title": "Assembling and annotating an Asgard archaea and giant virus dataset of over 840,000 proteins",
    "year": 2025,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 2,
+   "cited_by": 1,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-prc5-56p7"
    ]
@@ -1325,10 +1754,32 @@
    "title": "Morphological transformation of Chlamydomonas smithii grown in Marine Broth medium",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 1,
    "versions": [
     "10.57844/arcadia-q58n-51bk"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-qcgh-g28u",
+   "title": "Multi-wavelength Raman mapping of unicellular algae",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-qcgh-g28u"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-t13e-evyk",
+   "title": "An evolutionarily guided bioprospecting pipeline and its application to the fungal genus Aspergillus",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-t13e-evyk"
    ]
   },
   {
@@ -1336,10 +1787,32 @@
    "title": "Scaling single-cell phenotyping with Cellpose and cloud GPU compute",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-tb5a-ft98"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-tftt-snz8",
+   "title": "Interpretable neural networks reveal global epistasis in yeast",
+   "year": 2026,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-tftt-snz8"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-tnr4-7n9h",
+   "title": "From black box to glass box: Making UMAP interpretable with exact feature contributions",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-tnr4-7n9h"
    ]
   },
   {
@@ -1358,8 +1831,8 @@
    "title": "A framework for modeling human monogenic diseases by deploying organism selection",
    "year": 2025,
    "corpus": true,
-   "cited_by": 2,
-   "cites": 1,
+   "cited_by": 5,
+   "cites": 3,
    "versions": [
     "10.57844/arcadia-ugg5-emyd"
    ]
@@ -1369,10 +1842,21 @@
    "title": "Gotta catch \u2018em all: Agar microchambers for high-throughput single-cell live imaging",
    "year": 2023,
    "corpus": true,
-   "cited_by": 2,
-   "cites": 0,
+   "cited_by": 5,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-v1bg-6b60"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-v4qf-vw3k",
+   "title": "A quantitative-genetic decomposition of a neural network",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 2,
+   "cites": 2,
+   "versions": [
+    "10.57844/arcadia-v4qf-vw3k"
    ]
   },
   {
@@ -1391,10 +1875,21 @@
    "title": "Clustering the NCBI nr database to reduce database size and enable faster BLAST searches",
    "year": 2023,
    "corpus": true,
-   "cited_by": 9,
+   "cited_by": 13,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-w8xt-pc81"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-x8wk-sf94",
+   "title": "Raman spectra reflect complex phylogenetic relationships",
+   "year": 2023,
+   "corpus": true,
+   "cited_by": 3,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-x8wk-sf94"
    ]
   },
   {
@@ -1402,7 +1897,7 @@
    "title": "Leave-one-batch-out cross-validation reveals strong batch effects in Raman spectroscopy of yeast cultures",
    "year": 2026,
    "corpus": true,
-   "cited_by": 2,
+   "cited_by": 3,
    "cites": 0,
    "versions": [
     "10.57844/arcadia-xdmk-yq0w"
@@ -1413,10 +1908,43 @@
    "title": "Coherent Raman imaging of live, unfixed Schizosaccharomyces pombe and mutants dea2 and pdf1",
    "year": 2026,
    "corpus": true,
-   "cited_by": 0,
-   "cites": 2,
+   "cited_by": 2,
+   "cites": 4,
    "versions": [
     "10.57844/arcadia-xemg-d6wv"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-xfqs-5k8a",
+   "title": "Mapping the spectrum of archaeal protein sequence\u2013structure relationships",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 0,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-xfqs-5k8a"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-ybvc-e6zm",
+   "title": "How do we balance labor and yield in high-throughput protein expression?",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-ybvc-e6zm"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-ynth-kh70",
+   "title": "Defining actin: Combining sequence, structure, and functional analysis to propose useful boundaries",
+   "year": 2022,
+   "corpus": true,
+   "cited_by": 3,
+   "cites": 0,
+   "versions": [
+    "10.57844/arcadia-ynth-kh70"
    ]
   },
   {
@@ -1424,10 +1952,32 @@
    "title": "NovelTree: Highly parallelized phylogenomic inference",
    "year": 2023,
    "corpus": true,
-   "cited_by": 4,
-   "cites": 0,
+   "cited_by": 13,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-z08x-v798"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-z6hb-fs28",
+   "title": "Microchamber slide design for cell confinement during imaging",
+   "year": 2022,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-z6hb-fs28"
+   ]
+  },
+  {
+   "id": "10.57844/arcadia-zf7s-3264",
+   "title": "Automating identification and quantification of mouse scratch behavior in video recordings",
+   "year": 2025,
+   "corpus": true,
+   "cited_by": 1,
+   "cites": 1,
+   "versions": [
+    "10.57844/arcadia-zf7s-3264"
    ]
   },
   {
@@ -1435,8 +1985,8 @@
    "title": "Phylogenies and biological foundation models",
    "year": 2025,
    "corpus": true,
-   "cited_by": 2,
-   "cites": 0,
+   "cited_by": 6,
+   "cites": 1,
    "versions": [
     "10.57844/arcadia-znum-bm22"
    ]
@@ -1480,7 +2030,7 @@
    "year": 2026,
    "corpus": false,
    "cited_by": 0,
-   "cites": 3,
+   "cites": 2,
    "versions": [
     "10.64898/2026.02.21.706873"
    ]
@@ -1524,7 +2074,7 @@
    "year": 2026,
    "corpus": false,
    "cited_by": 0,
-   "cites": 1,
+   "cites": 3,
    "versions": [
     "10.64898/2026.08.10.743552"
    ]
@@ -1660,7 +2210,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 0,
-   "cites": 6,
+   "cites": 5,
    "versions": [
     "10.82153/0kqz-tx86",
     "10.82153/0kqz-tx86.1"
@@ -1671,7 +2221,7 @@
    "title": "Reaction channel sampling on Transition1x",
    "year": 2026,
    "corpus": true,
-   "cited_by": 0,
+   "cited_by": 1,
    "cites": 4,
    "versions": [
     "10.82153/1rdc-md60",
@@ -1683,20 +2233,10 @@
    "title": "Supplying a user-defined bulk solvent map for refinement",
    "year": 2026,
    "corpus": true,
-   "cited_by": 1,
+   "cited_by": 2,
    "cites": 0,
    "versions": [
-    "10.82153/2me0-hd96"
-   ]
-  },
-  {
-   "id": "10.82153/5rp6-4304",
-   "title": "Supplying a user-defined bulk solvent map for refinement",
-   "year": 2026,
-   "corpus": true,
-   "cited_by": 1,
-   "cites": 0,
-   "versions": [
+    "10.82153/2me0-hd96",
     "10.82153/5rp6-4304"
    ]
   },
@@ -1708,17 +2248,7 @@
    "cited_by": 6,
    "cites": 2,
    "versions": [
-    "10.82153/7a8b-k763"
-   ]
-  },
-  {
-   "id": "10.82153/7a8b-k763.1",
-   "title": "Reaction-QM transition states reoptimized at g-xTB",
-   "year": 2026,
-   "corpus": true,
-   "cited_by": 6,
-   "cites": 0,
-   "versions": [
+    "10.82153/7a8b-k763",
     "10.82153/7a8b-k763.1"
    ]
   },
@@ -1727,20 +2257,10 @@
    "title": "DFT check of lower routes from reaction channel sampling",
    "year": 2026,
    "corpus": true,
-   "cited_by": 3,
-   "cites": 3,
+   "cited_by": 4,
+   "cites": 2,
    "versions": [
-    "10.82153/ay4c-w828"
-   ]
-  },
-  {
-   "id": "10.82153/ay4c-w828.1",
-   "title": "DFT check of lower routes from reaction channel sampling",
-   "year": 2026,
-   "corpus": true,
-   "cited_by": 3,
-   "cites": 0,
-   "versions": [
+    "10.82153/ay4c-w828",
     "10.82153/ay4c-w828.1"
    ]
   },
@@ -1752,7 +2272,11 @@
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.82153/b2e8-8f36"
+    "10.82153/b2e8-8f36",
+    "10.82153/b2e8-8f36.1",
+    "10.82153/b2e8-8f36.2",
+    "10.82153/b2e8-8f36.3",
+    "10.82153/b2e8-8f36.4"
    ]
   },
   {
@@ -1763,7 +2287,8 @@
    "cited_by": 0,
    "cites": 1,
    "versions": [
-    "10.82153/dqk7-wh19"
+    "10.82153/dqk7-wh19",
+    "10.82153/dqk7-wh19.1"
    ]
   },
   {
@@ -1774,7 +2299,8 @@
    "cited_by": 0,
    "cites": 6,
    "versions": [
-    "10.82153/efgy-m204"
+    "10.82153/efgy-m204",
+    "10.82153/efgy-m204.1"
    ]
   },
   {
@@ -1797,7 +2323,8 @@
    "cited_by": 1,
    "cites": 1,
    "versions": [
-    "10.82153/h7r4-k741"
+    "10.82153/h7r4-k741",
+    "10.82153/h7r4-k741.1"
    ]
   },
   {
@@ -1819,7 +2346,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 2,
-   "cites": 3,
+   "cites": 2,
    "versions": [
     "10.82153/jdq9-e061",
     "10.82153/jdq9-e061.1"
@@ -1830,7 +2357,7 @@
    "title": "_sampleworks:_ A Modular Platform for Experimentally Guided Biomolecular Ensemble Generation",
    "year": 2026,
    "corpus": true,
-   "cited_by": 4,
+   "cited_by": 5,
    "cites": 0,
    "versions": [
     "10.82153/ettm-xg90",
@@ -1846,7 +2373,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 7,
-   "cites": 6,
+   "cites": 4,
    "versions": [
     "10.82153/jkzg-3q44",
     "10.82153/jkzg-3q44.1"
@@ -1858,7 +2385,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 2,
-   "cites": 0,
+   "cites": 2,
    "versions": [
     "10.82153/fjj4-gv26",
     "10.82153/pff0-ck46"
@@ -1930,7 +2457,7 @@
    "year": 2026,
    "corpus": true,
    "cited_by": 2,
-   "cites": 5,
+   "cites": 3,
    "versions": [
     "10.82153/wx9e-fb78",
     "10.82153/wx9e-fb78.1"
@@ -1961,6 +2488,102 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-ugg5-emyd",
+   "target": "10.57844/arcadia-084m-a3v2",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.64898/2026.08.10.743552",
+   "target": "10.57844/arcadia-084m-a3v2",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-cd7e-443b",
+   "target": "10.57844/arcadia-085e-3ecf",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-kn60-kxsk",
+   "target": "10.57844/arcadia-085e-3ecf",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-085e-3ecf",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-1ey9-j808",
+   "target": "10.57844/arcadia-0zvp-xz86",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-5951-an21",
+   "target": "10.57844/arcadia-0zvp-xz86",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-743p-ty94",
+   "target": "10.57844/arcadia-0zvp-xz86",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-7etp-pj24",
+   "target": "10.57844/arcadia-0zvp-xz86",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-66aw-aa84",
+   "target": "10.57844/arcadia-112f-5023",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-cd7e-443b",
+   "target": "10.57844/arcadia-112f-5023",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-fe2a-711e",
+   "target": "10.57844/arcadia-112f-5023",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.1007/s11274-026-05118-2",
    "target": "10.57844/arcadia-14b2-6f27",
    "kind": "extra",
@@ -1969,10 +2592,19 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-ad7f-7a6d",
+   "target": "10.57844/arcadia-14b2-6f27",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.82153/efgy-m204",
    "target": "10.57844/arcadia-14b2-6f27",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2057,10 +2689,59 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-2a89-51c1",
+   "target": "10.57844/arcadia-1c73-8cb5",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-ca21-23bb",
+   "target": "10.57844/arcadia-1c73-8cb5",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-74ad-345f",
+   "target": "10.57844/arcadia-1e5d-e272",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a757-3651",
+   "target": "10.57844/arcadia-1e5d-e272",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-cae9-96c4",
+   "target": "10.57844/arcadia-1e5d-e272",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-743p-ty94",
+   "target": "10.57844/arcadia-1ey9-j808",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.64898/2025.12.10.693272",
    "target": "10.57844/arcadia-1ey9-j808",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2069,6 +2750,7 @@
    "target": "10.57844/arcadia-1ey9-j808",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2077,7 +2759,80 @@
    "target": "10.57844/arcadia-25nt-guw3",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-27pw-kx6m",
+   "target": "10.57844/arcadia-25nt-guw3",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-d316-721f",
+   "target": "10.57844/arcadia-25nt-guw3",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-v4qf-vw3k",
+   "target": "10.57844/arcadia-25nt-guw3",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-ca21-23bb",
+   "target": "10.57844/arcadia-2a89-51c1",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-b89a-7e76",
+   "target": "10.57844/arcadia-2d61-fb05",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-fe2a-711e",
+   "target": "10.57844/arcadia-2d61-fb05",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-2mmy-8h28",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-gfhy-d2f3",
+   "target": "10.57844/arcadia-3207-4695",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-mv9a-1yx3",
+   "target": "10.57844/arcadia-3207-4695",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2203,7 +2958,16 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-0bfv-2fby",
+   "target": "10.57844/arcadia-35f0-3e16",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2211,7 +2975,8 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2219,7 +2984,8 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2227,7 +2993,8 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2235,7 +3002,8 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2243,7 +3011,8 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2251,7 +3020,24 @@
    "target": "10.57844/arcadia-35f0-3e16",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-2u60-81sg",
+   "target": "10.57844/arcadia-3sg3-zwn1",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-t13e-evyk",
+   "target": "10.57844/arcadia-3sg3-zwn1",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2259,7 +3045,48 @@
    "target": "10.57844/arcadia-3sg3-zwn1",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-33b4-4dc5",
+   "target": "10.57844/arcadia-48b0-607a",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-1eu9-gcsx",
+   "target": "10.57844/arcadia-4e3b-bbea",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-3207-4695",
+   "target": "10.57844/arcadia-4e3b-bbea",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-77d4-1c5d",
+   "target": "10.57844/arcadia-4e3b-bbea",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-gfhy-d2f3",
+   "target": "10.57844/arcadia-4e3b-bbea",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2279,6 +3106,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ]
@@ -2289,8 +3117,17 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.52202/085713-1536",
+   "target": "10.57844/arcadia-570f-5cfb",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2302,10 +3139,35 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-2u60-81sg",
+   "target": "10.57844/arcadia-570f-5cfb",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-68c2-7g2y",
+   "target": "10.57844/arcadia-570f-5cfb",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-znum-bm22",
+   "target": "10.57844/arcadia-570f-5cfb",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.1016/j.compbiomed.2024.109324",
    "target": "10.57844/arcadia-5953-995f",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2316,7 +3178,24 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-d316-721f",
+   "target": "10.57844/arcadia-5953-995f",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pdu7-q2zz",
+   "target": "10.57844/arcadia-61hk-a7gd",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2324,7 +3203,24 @@
    "target": "10.57844/arcadia-6500-9be8",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-4e3b-bbea",
+   "target": "10.57844/arcadia-6833-4117",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-77d4-1c5d",
+   "target": "10.57844/arcadia-6833-4117",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2332,7 +3228,16 @@
    "target": "10.57844/arcadia-68c2-7g2y",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-duqm-9rrk",
+   "target": "10.57844/arcadia-68c2-7g2y",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2340,7 +3245,8 @@
    "target": "10.57844/arcadia-68c2-7g2y",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2359,7 +3265,24 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-1e5d-e272",
+   "target": "10.57844/arcadia-74ad-345f",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-1eu9-gcsx",
+   "target": "10.57844/arcadia-77d4-1c5d",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2367,7 +3290,16 @@
    "target": "10.57844/arcadia-77d4-1c5d",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-743p-ty94",
+   "target": "10.57844/arcadia-7etp-pj24",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2376,7 +3308,48 @@
    "kind": "extra",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-f4fe-ep62",
+   "target": "10.57844/arcadia-7vbd-n3ry",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-7vbd-n3ry",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-xemg-d6wv",
+   "target": "10.57844/arcadia-7vbd-n3ry",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a5a6-1068",
+   "target": "10.57844/arcadia-9768-f6c5",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a7cb-9f5c",
+   "target": "10.57844/arcadia-9768-f6c5",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2392,6 +3365,7 @@
    "target": "10.57844/arcadia-9b6j-q683",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ]
@@ -2403,8 +3377,17 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.1101/2025.11.11.687924v1",
+   "target": "10.57844/arcadia-9b6j-q683",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2414,6 +3397,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2423,8 +3407,17 @@
    "kind": "extra",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-75v2-nj84",
+   "target": "10.57844/arcadia-9b6j-q683",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2441,6 +3434,7 @@
    "kind": "extra",
    "sources": [
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2459,6 +3453,7 @@
    "kind": "extra",
    "sources": [
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2469,6 +3464,7 @@
    "sources": [
     "europepmc",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2480,6 +3476,7 @@
     "data-citation-corpus",
     "europepmc",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ]
@@ -2489,7 +3486,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "extra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2498,6 +3496,7 @@
    "kind": "extra",
    "sources": [
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2508,6 +3507,7 @@
    "sources": [
     "data-citation-corpus",
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2524,7 +3524,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2532,7 +3533,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2540,7 +3542,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2548,7 +3551,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2556,7 +3560,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2564,7 +3569,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2572,7 +3578,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2580,7 +3587,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2588,7 +3596,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2596,7 +3605,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2604,7 +3614,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2612,7 +3623,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2620,7 +3632,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2628,7 +3641,8 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2637,6 +3651,7 @@
    "kind": "extra",
    "sources": [
     "google-scholar",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2645,6 +3660,7 @@
    "target": "10.57844/arcadia-a5a6-1068",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2654,8 +3670,41 @@
    "kind": "extra",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-9768-f6c5",
+   "target": "10.57844/arcadia-a7cb-9f5c",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a5a6-1068",
+   "target": "10.57844/arcadia-a7cb-9f5c",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-6ec1-0c09",
+   "target": "10.57844/arcadia-ac10-23e7",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a5a6-1068",
+   "target": "10.57844/arcadia-ac10-23e7",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2663,7 +3712,120 @@
    "target": "10.57844/arcadia-ac10-23e7",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-14b2-6f27",
+   "target": "10.57844/arcadia-ad7f-7a6d",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-7vbd-n3ry",
+   "target": "10.57844/arcadia-b670-4291",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-f4fe-ep62",
+   "target": "10.57844/arcadia-b670-4291",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-b670-4291",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-xemg-d6wv",
+   "target": "10.57844/arcadia-b670-4291",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-mv9a-1yx3",
+   "target": "10.57844/arcadia-b963-15ac",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-ugg5-emyd",
+   "target": "10.57844/arcadia-bp0f-v1xx",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.64898/2026.08.10.743552",
+   "target": "10.57844/arcadia-bp0f-v1xx",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-2a89-51c1",
+   "target": "10.57844/arcadia-ca21-23bb",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-b670-4291",
+   "target": "10.57844/arcadia-ca21-23bb",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-f52b-1451",
+   "target": "10.57844/arcadia-ca21-23bb",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-1e5d-e272",
+   "target": "10.57844/arcadia-cae9-96c4",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-74ad-345f",
+   "target": "10.57844/arcadia-cae9-96c4",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a757-3651",
+   "target": "10.57844/arcadia-cae9-96c4",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2679,6 +3841,7 @@
    "target": "10.57844/arcadia-cc5j-a519",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2688,7 +3851,40 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-75v2-nj84",
+   "target": "10.57844/arcadia-cc5j-a519",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-7etp-pj24",
+   "target": "10.57844/arcadia-cc5j-a519",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-cxn6-ch62",
+   "target": "10.57844/arcadia-cc5j-a519",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-z08x-v798",
+   "target": "10.57844/arcadia-cc5j-a519",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2696,7 +3892,8 @@
    "target": "10.57844/arcadia-cd7e-443b",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2704,7 +3901,8 @@
    "target": "10.57844/arcadia-cd7e-443b",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2712,7 +3910,8 @@
    "target": "10.57844/arcadia-cd7e-443b",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2720,7 +3919,8 @@
    "target": "10.57844/arcadia-cd7e-443b",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2728,7 +3928,40 @@
    "target": "10.57844/arcadia-cd7e-443b",
    "kind": "intra",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-1a71-ef4d",
+   "target": "10.57844/arcadia-cxn6-ch62",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-cc5j-a519",
+   "target": "10.57844/arcadia-cxn6-ch62",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-jfbp-7p11",
+   "target": "10.57844/arcadia-cxn6-ch62",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-8391-465f",
+   "target": "10.57844/arcadia-d2cf-ebe5",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2736,7 +3969,88 @@
    "target": "10.57844/arcadia-d2cf-ebe5",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-v4qf-vw3k",
+   "target": "10.57844/arcadia-d316-721f",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-14b2-6f27",
+   "target": "10.57844/arcadia-d3dc-7499",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-35f0-3e16",
+   "target": "10.57844/arcadia-d86f-498c",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a5a6-1068",
+   "target": "10.57844/arcadia-e367-8b55",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-kn60-kxsk",
+   "target": "10.57844/arcadia-f4fe-ep62",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-f4fe-ep62",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-6500-9be8",
+   "target": "10.57844/arcadia-fa56-ee23",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-33b4-4dc5",
+   "target": "10.57844/arcadia-fe2a-711e",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-48b0-607a",
+   "target": "10.57844/arcadia-fe2a-711e",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-9k9s-1pg7",
+   "target": "10.57844/arcadia-fe2a-711e",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2745,6 +4059,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2761,6 +4076,7 @@
    "target": "10.57844/arcadia-fh8f-xz51",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2777,6 +4093,7 @@
    "target": "10.57844/arcadia-fh8f-xz51",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2789,11 +4106,20 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-kdw3-emfz",
+   "target": "10.57844/arcadia-gsbx-phd2",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.64898/2026.09.08.750039",
    "target": "10.57844/arcadia-gsbx-phd2",
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2803,6 +4129,14 @@
    "kind": "extra",
    "sources": [
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-m5nb-ru1y",
+   "target": "10.57844/arcadia-h2nn-w619",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2935,6 +4269,38 @@
    ]
   },
   {
+   "source": "10.3389/fruro.2023.1323444",
+   "target": "10.57844/arcadia-jqq0-y385",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.3389/fruro.2024.1329305",
+   "target": "10.57844/arcadia-jqq0-y385",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.1167/iovs.67.12.32",
+   "target": "10.57844/arcadia-kn60-kxsk",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-kn60-kxsk",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.5281/zenodo.19365566",
    "target": "10.57844/arcadia-mv9a-1yx3",
    "kind": "extra",
@@ -2943,11 +4309,68 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-2mmy-8h28",
+   "target": "10.57844/arcadia-mv9a-1yx3",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-zf7s-3264",
+   "target": "10.57844/arcadia-mv9a-1yx3",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-mxf9-th4q",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-xfqs-5k8a",
+   "target": "10.57844/arcadia-prc5-56p7",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-0bfv-2fby",
+   "target": "10.57844/arcadia-q58n-51bk",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.82153/vm8k-0x77",
    "target": "10.57844/arcadia-q58n-51bk",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-qcgh-g28u",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-m5nb-ru1y",
+   "target": "10.57844/arcadia-tb5a-ft98",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2955,7 +4378,24 @@
    "target": "10.57844/arcadia-tb5a-ft98",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-4ye8-8tun",
+   "target": "10.57844/arcadia-tnr4-7n9h",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-f7x4-dcgs",
+   "target": "10.57844/arcadia-tnr4-7n9h",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -2964,6 +4404,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2976,10 +4417,35 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-084m-a3v2",
+   "target": "10.57844/arcadia-ugg5-emyd",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-bp0f-v1xx",
+   "target": "10.57844/arcadia-ugg5-emyd",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-prc5-56p7",
+   "target": "10.57844/arcadia-ugg5-emyd",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.64898/2026.08.10.743552",
    "target": "10.57844/arcadia-ugg5-emyd",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -2992,11 +4458,52 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-2d61-fb05",
+   "target": "10.57844/arcadia-v1bg-6b60",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-35f0-3e16",
+   "target": "10.57844/arcadia-v1bg-6b60",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-z6hb-fs28",
+   "target": "10.57844/arcadia-v1bg-6b60",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.64898/2026.11.05.764570",
    "target": "10.57844/arcadia-v1bg-6b60",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-f7x4-dcgs",
+   "target": "10.57844/arcadia-v4qf-vw3k",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-tftt-snz8",
+   "target": "10.57844/arcadia-v4qf-vw3k",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3004,6 +4511,7 @@
    "target": "10.57844/arcadia-w8xt-pc81",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3013,6 +4521,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ]
@@ -3022,6 +4531,7 @@
    "target": "10.57844/arcadia-w8xt-pc81",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3032,6 +4542,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ]
@@ -3061,10 +4572,43 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-14b2-6f27",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-9602-3351",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-jfbp-7p11",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-jqq0-y385",
+   "target": "10.57844/arcadia-w8xt-pc81",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.64898/2026.04.14.718449",
    "target": "10.57844/arcadia-w8xt-pc81",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3074,7 +4618,32 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-085e-3ecf",
+   "target": "10.57844/arcadia-x8wk-sf94",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-7vbd-n3ry",
+   "target": "10.57844/arcadia-x8wk-sf94",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-kn60-kxsk",
+   "target": "10.57844/arcadia-x8wk-sf94",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3092,7 +4661,64 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-xdmk-yq0w",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-mxf9-th4q",
+   "target": "10.57844/arcadia-xemg-d6wv",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-pcd5-kbze",
+   "target": "10.57844/arcadia-xemg-d6wv",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-n03x-vb23",
+   "target": "10.57844/arcadia-ybvc-e6zm",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a7cb-9f5c",
+   "target": "10.57844/arcadia-ynth-kh70",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-eqg7-kf54",
+   "target": "10.57844/arcadia-ynth-kh70",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-fh8f-xz51",
+   "target": "10.57844/arcadia-ynth-kh70",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3101,6 +4727,7 @@
    "kind": "extra",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3111,6 +4738,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ]
@@ -3124,11 +4752,100 @@
    ]
   },
   {
+   "source": "10.57844/arcadia-33b4-4dc5",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-4e3b-bbea",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-5b41-637f",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-77d4-1c5d",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-8c5c-e47c",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-a5a6-1068",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-fe2a-711e",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-gfhy-d2f3",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-t13e-evyk",
+   "target": "10.57844/arcadia-z08x-v798",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.82153/efgy-m204",
    "target": "10.57844/arcadia-z08x-v798",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-v1bg-6b60",
+   "target": "10.57844/arcadia-z6hb-fs28",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-mv9a-1yx3",
+   "target": "10.57844/arcadia-zf7s-3264",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3138,6 +4855,38 @@
    "sources": [
     "data-citation-corpus",
     "openalex"
+   ]
+  },
+  {
+   "source": "10.1093/genetics/iyag325/9135844",
+   "target": "10.57844/arcadia-znum-bm22",
+   "kind": "extra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-3sg3-zwn1",
+   "target": "10.57844/arcadia-znum-bm22",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-68c2-7g2y",
+   "target": "10.57844/arcadia-znum-bm22",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
+   "source": "10.57844/arcadia-duqm-9rrk",
+   "target": "10.57844/arcadia-znum-bm22",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3151,6 +4900,14 @@
    ]
   },
   {
+   "source": "10.82153/0kqz-tx86",
+   "target": "10.82153/1rdc-md60",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.64898/2026.02.21.706873",
    "target": "10.82153/2me0-hd96",
    "kind": "extra",
@@ -3159,11 +4916,11 @@
    ]
   },
   {
-   "source": "10.64898/2026.02.21.706873",
-   "target": "10.82153/5rp6-4304",
-   "kind": "extra",
+   "source": "10.82153/pff0-ck46",
+   "target": "10.82153/2me0-hd96",
+   "kind": "intra",
    "sources": [
-    "openalex"
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3171,6 +4928,7 @@
    "target": "10.82153/7a8b-k763",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3187,6 +4945,7 @@
    "target": "10.82153/7a8b-k763",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3195,6 +4954,7 @@
    "target": "10.82153/7a8b-k763",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3203,6 +4963,7 @@
    "target": "10.82153/7a8b-k763",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3216,58 +4977,19 @@
   },
   {
    "source": "10.82153/0kqz-tx86",
-   "target": "10.82153/7a8b-k763.1",
+   "target": "10.82153/ay4c-w828",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
   {
    "source": "10.82153/1rdc-md60",
-   "target": "10.82153/7a8b-k763.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/ay4c-w828",
-   "target": "10.82153/7a8b-k763.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/jdq9-e061",
-   "target": "10.82153/7a8b-k763.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/jkzg-3q44",
-   "target": "10.82153/7a8b-k763.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/wx9e-fb78",
-   "target": "10.82153/7a8b-k763.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/0kqz-tx86",
    "target": "10.82153/ay4c-w828",
    "kind": "intra",
    "sources": [
-    "openalex"
+    "google-scholar-serpapi"
    ]
   },
   {
@@ -3275,36 +4997,13 @@
    "target": "10.82153/ay4c-w828",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
   {
    "source": "10.82153/wx9e-fb78",
    "target": "10.82153/ay4c-w828",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/0kqz-tx86",
-   "target": "10.82153/ay4c-w828.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/jkzg-3q44",
-   "target": "10.82153/ay4c-w828.1",
-   "kind": "intra",
-   "sources": [
-    "openalex"
-   ]
-  },
-  {
-   "source": "10.82153/wx9e-fb78",
-   "target": "10.82153/ay4c-w828.1",
    "kind": "intra",
    "sources": [
     "openalex"
@@ -3331,6 +5030,7 @@
    "target": "10.82153/jdq9-e061",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3339,6 +5039,7 @@
    "target": "10.82153/jdq9-e061",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3347,6 +5048,7 @@
    "target": "10.82153/jkxj-tw08",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3363,6 +5065,7 @@
    "target": "10.82153/jkxj-tw08",
    "kind": "extra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3375,10 +5078,19 @@
    ]
   },
   {
+   "source": "10.82153/pff0-ck46",
+   "target": "10.82153/jkxj-tw08",
+   "kind": "intra",
+   "sources": [
+    "google-scholar-serpapi"
+   ]
+  },
+  {
    "source": "10.82153/0kqz-tx86",
    "target": "10.82153/jkzg-3q44",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3387,6 +5099,7 @@
    "target": "10.82153/jkzg-3q44",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3395,6 +5108,7 @@
    "target": "10.82153/jkzg-3q44",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3403,6 +5117,7 @@
    "target": "10.82153/jkzg-3q44",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3419,6 +5134,7 @@
    "target": "10.82153/jkzg-3q44",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3436,6 +5152,7 @@
    "kind": "extra",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ]
   },
@@ -3444,6 +5161,7 @@
    "target": "10.82153/pff0-ck46",
    "kind": "intra",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ]
   },

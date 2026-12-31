@@ -1,11 +1,45 @@
 {
  "doi": "10.57844/arcadia-gsbx-phd2",
- "count": 2,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-gsbx-phd2"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-kdw3-emfz",
+   "title": "Data Hub: Automated capture and processing of lab instrument data",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Wasim Amiri",
+     "given": "Wasim Amiri",
+     "orcid": "0009-0004-5815-6283"
+    },
+    {
+     "family": "Hosny",
+     "given": "Ahmed",
+     "orcid": "0000-0002-1844-481X"
+    },
+    {
+     "family": "Kohli",
+     "given": "Peter",
+     "orcid": "0009-0007-7637-2897"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-data-hub",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.64898/2026.11.24.768932",
    "title": "Molpylot: a shared workspace for human-AI collaboration in molecular simulation",
@@ -66,6 +100,7 @@
    "url": "https://doi.org/10.64898/2026.09.08.750039",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

@@ -1,11 +1,60 @@
 {
  "doi": "10.57844/arcadia-a7cb-9f5c",
- "count": 1,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-a7cb-9f5c"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-9768-f6c5",
+   "title": "A structurally divergent actin conserved in fungi has no association with specific traits",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Morin",
+     "given": "Manon",
+     "orcid": "0000-0003-2158-0473"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/negative-data-divergent-fungal-actins",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.1242/jcs.261660",
    "title": "Actin network evolution as a key driver of eukaryotic diversification",
@@ -37,8 +86,68 @@
    "url": "https://doi.org/10.1242/jcs.261660",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-a5a6-1068",
+   "title": "ProteinCartography: Comparing proteins with structure-based maps for interactive exploration",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Cheveralls",
+     "given": "Keith",
+     "orcid": "0000-0002-4157-6087"
+    },
+    {
+     "family": "Gehring",
+     "given": "Jase",
+     "orcid": "0000-0002-3894-9495"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Mishne",
+     "given": "Gilad",
+     "orcid": "0009-0009-6858-0228"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-protein-cartography",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

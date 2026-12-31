@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-9b6j-q683",
- "count": 6,
+ "count": 8,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-9b6j-q683"
@@ -41,6 +41,7 @@
    ],
    "url": "https://doi.org/10.1017/s0031182026102273",
    "sources": [
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -100,6 +101,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -138,6 +140,7 @@
    "url": "https://doi.org/10.3389/fcimb.2024.1427562",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -231,7 +234,45 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-75v2-nj84",
+   "title": "Streamlining genome assembly and QC with the reads2genome workflow",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-reads2genome",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1101/2025.11.11.687924v1",
+   "title": "",
+   "container": "",
+   "year": null,
+   "type": "",
+   "authors": [],
+   "url": "https://doi.org/10.1101/2025.11.11.687924v1",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },

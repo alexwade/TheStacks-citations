@@ -1,0 +1,87 @@
+{
+ "doi": "10.57844/arcadia-085e-3ecf",
+ "count": 3,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-085e-3ecf"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-kn60-kxsk",
+   "title": "SpectraLoRA: A graph neural network to predict simulated and experimental Raman spectra",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Khorana",
+     "given": "Rahul",
+     "orcid": "0000-0001-8795-1623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-spectralora-molecular-alignment",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-pcd5-kbze",
+   "title": "Which Raman spectroscopy methods scale for high-throughput biology?",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-cd7e-443b",
+   "title": "DIY Raman spectroscopy for biological research",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-diy-raman-bio",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

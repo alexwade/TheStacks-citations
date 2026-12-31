@@ -1,0 +1,97 @@
+{
+ "doi": "10.57844/arcadia-ynth-kh70",
+ "count": 3,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-ynth-kh70"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-a7cb-9f5c",
+   "title": "Exploring the actin family: A case study for ProteinCartography",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-actin-structural-clustering",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-fh8f-xz51",
+   "title": "Inducing protoplast formation in Phaeodactylum tricornutum by silica deprivation, enzymatic treatment, or cytoskeletal inhibition",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-phaeodactylum-morphology-cytoskeleton",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-eqg7-kf54",
+   "title": "Chlorarachniophytes form light- and Arp2/3 complex-dependent extensions that are involved in motility and predation",
+   "container": "Astera Institute",
+   "year": 2022,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlorarachniophyte-extensions",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

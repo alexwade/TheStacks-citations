@@ -1,11 +1,45 @@
 {
  "doi": "10.57844/arcadia-q58n-51bk",
- "count": 1,
+ "count": 2,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-q58n-51bk"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-0bfv-2fby",
+   "title": "A high-throughput method for genomic DNA extraction from Chlamydomonas",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Caddell",
+     "given": "Daniel",
+     "orcid": "0000-0003-4005-7151"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    },
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-xanthate-lysis-gdna-extraction/",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.82153/vm8k-0x77",
    "title": "Peptone and yeast extract shift morphotype balance in Phaeodactylum tricornutum",
@@ -31,9 +65,12 @@
    ],
    "url": "https://thestacks.org/publications/observation-phaeodactylum-morphotype-shift",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
-   "also_as": []
+   "also_as": [
+    "10.82153/vm8k-0x77.1"
+   ]
   }
  ]
 }

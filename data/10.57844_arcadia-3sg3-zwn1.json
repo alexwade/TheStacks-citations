@@ -1,11 +1,79 @@
 {
  "doi": "10.57844/arcadia-3sg3-zwn1",
- "count": 1,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-3sg3-zwn1"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-t13e-evyk",
+   "title": "An evolutionarily guided bioprospecting pipeline and its application to the fungal genus Aspergillus",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    },
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Kiefl",
+     "given": "Evan",
+     "orcid": "0000-0002-6473-0921"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-bioprospecting-pipeline-aspergillus",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-2u60-81sg",
+   "title": "Assembly and annotation artifacts can lead to problematic protein structural inferences",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    },
+    {
+     "family": "Kiefl",
+     "given": "Evan",
+     "orcid": "0000-0002-6473-0921"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-tandem-domain-proteins",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.82153/efgy-m204",
    "title": "Sampled evolutionary distances shape our understanding of protein structural variation",
@@ -26,6 +94,7 @@
    ],
    "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

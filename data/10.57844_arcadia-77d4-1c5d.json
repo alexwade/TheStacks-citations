@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-77d4-1c5d",
- "count": 1,
+ "count": 2,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-77d4-1c5d"
@@ -26,7 +26,42 @@
    ],
    "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-1eu9-gcsx",
+   "title": "A method for computational discovery of viral structural mimics",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-structural-mimicry",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

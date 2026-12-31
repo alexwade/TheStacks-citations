@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-ac10-23e7",
- "count": 1,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-ac10-23e7"
@@ -26,7 +26,101 @@
    ],
    "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-6ec1-0c09",
+   "title": "How can we identify the common molecular signatures underlying polyphosphate accumulation?",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Neal",
+     "given": "Jasmine",
+     "orcid": ""
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-polyphosphate-discovery",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-a5a6-1068",
+   "title": "ProteinCartography: Comparing proteins with structure-based maps for interactive exploration",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Cheveralls",
+     "given": "Keith",
+     "orcid": "0000-0002-4157-6087"
+    },
+    {
+     "family": "Gehring",
+     "given": "Jase",
+     "orcid": "0000-0002-3894-9495"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Mishne",
+     "given": "Gilad",
+     "orcid": "0009-0009-6858-0228"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-protein-cartography",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

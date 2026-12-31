@@ -1,0 +1,141 @@
+{
+ "doi": "10.57844/arcadia-4e3b-bbea",
+ "count": 4,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-4e3b-bbea"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-1eu9-gcsx",
+   "title": "A method for computational discovery of viral structural mimics",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-structural-mimicry",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-3207-4695",
+   "title": "Compound 48/80 is toxic in HMC1.2 and RBL-2H3 cells",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Donnelly",
+     "given": "Justin",
+     "orcid": "0009-0000-1480-7372"
+    },
+    {
+     "family": "Morazan",
+     "given": "Edgard",
+     "orcid": "0009-0000-7226-8792"
+    },
+    {
+     "family": "Rollins",
+     "given": "MaryClare",
+     "orcid": "0000-0001-9677-4702"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-48-80-toxicity",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-77d4-1c5d",
+   "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-protease-inhibitor-target-prediction",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-gfhy-d2f3",
+   "title": "Predicting peptides from tick salivary glands that suppress host detection",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-predicting-detection-suppression-tick-peptides",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

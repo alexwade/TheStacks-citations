@@ -1,0 +1,64 @@
+{
+ "doi": "10.57844/arcadia-d86f-498c",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-d86f-498c"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-35f0-3e16",
+   "title": "Phenotypic differences between interfertile Chlamydomonas species",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Garcia III",
+     "given": "Galo",
+     "orcid": "0000-0002-0790-0891"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Matus",
+     "given": "David Q.",
+     "orcid": "0000-0002-1570-5025"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlamydomonas-phenotypes",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

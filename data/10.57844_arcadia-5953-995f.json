@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-5953-995f",
- "count": 2,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-5953-995f"
@@ -43,7 +43,32 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-d316-721f",
+   "title": "G–P Atlas: A neural network framework for mapping genotypes to many phenotypes",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-g-p-atlas",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -117,6 +142,7 @@
    ],
    "url": "https://doi.org/10.1016/j.compbiomed.2024.109324",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

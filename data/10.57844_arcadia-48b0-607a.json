@@ -1,0 +1,44 @@
+{
+ "doi": "10.57844/arcadia-48b0-607a",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-48b0-607a"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-33b4-4dc5",
+   "title": "Leveraging evolution to identify novel organismal models of human biology",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-evolutionary-organismal-selection",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

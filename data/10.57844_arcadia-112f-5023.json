@@ -1,0 +1,112 @@
+{
+ "doi": "10.57844/arcadia-112f-5023",
+ "count": 3,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-112f-5023"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-66aw-aa84",
+   "title": "Joint steering of protein generation across multiple target properties",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bircher",
+     "given": "Josie",
+     "orcid": "0000-0002-8024-9409"
+    },
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Zhou",
+     "given": "Zhengqing",
+     "orcid": "0009-0000-9987-5832"
+    }
+   ],
+   "url": "https://thestacks.org/publications/informative-failure-fpguide",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-cd7e-443b",
+   "title": "DIY Raman spectroscopy for biological research",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-diy-raman-bio",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-fe2a-711e",
+   "title": "Rescuing Chlamydomonas motility in mutants modeling spermatogenic failure",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlamy-spgf",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

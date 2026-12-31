@@ -1,11 +1,69 @@
 {
  "doi": "10.57844/arcadia-25nt-guw3",
- "count": 1,
+ "count": 4,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-25nt-guw3"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-27pw-kx6m",
+   "title": "A benchmark for the next generation of genotype–phenotype mapping",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Brewer",
+     "given": "Alyssa Lyn",
+     "orcid": "0000-0001-5964-2540"
+    },
+    {
+     "family": "Sandler",
+     "given": "George",
+     "orcid": "0000-0001-9420-1521"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-gpmapping-linear-benchmark",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-v4qf-vw3k",
+   "title": "A quantitative-genetic decomposition of a neural network",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Sandler",
+     "given": "George",
+     "orcid": "0000-0001-9420-1521"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-qg-nn-decomposition",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.1101/2025.11.08.687335",
    "title": "Estimating haplotype values and mutation effects in the context of a local DNA tree",
@@ -36,7 +94,32 @@
    ],
    "url": "https://doi.org/10.1101/2025.11.08.687335",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-d316-721f",
+   "title": "G–P Atlas: A neural network framework for mapping genotypes to many phenotypes",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-g-p-atlas",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

@@ -1,0 +1,59 @@
+{
+ "doi": "10.57844/arcadia-z6hb-fs28",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-z6hb-fs28"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-v1bg-6b60",
+   "title": "Gotta catch ‘em all: Agar microchambers for high-throughput single-cell live imaging",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Garcia III",
+     "given": "Galo",
+     "orcid": "0000-0002-0790-0891"
+    },
+    {
+     "family": "Gehring",
+     "given": "Jase",
+     "orcid": "0000-0002-3894-9495"
+    },
+    {
+     "family": "Matus",
+     "given": "David Q.",
+     "orcid": "0000-0002-1570-5025"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-agar-microchambers",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

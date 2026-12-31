@@ -1,11 +1,50 @@
 {
  "doi": "10.57844/arcadia-z08x-v798",
- "count": 4,
+ "count": 13,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-z08x-v798"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-t13e-evyk",
+   "title": "An evolutionarily guided bioprospecting pipeline and its application to the fungal genus Aspergillus",
+   "container": "The Stacks",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    },
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Kiefl",
+     "given": "Evan",
+     "orcid": "0000-0002-6473-0921"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-bioprospecting-pipeline-aspergillus",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.82153/efgy-m204",
    "title": "Sampled evolutionary distances shape our understanding of protein structural variation",
@@ -26,7 +65,115 @@
    ],
    "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-4e3b-bbea",
+   "title": "Comparative phylogenomic analysis of chelicerates points to gene families associated with long-term suppression of host detection",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chelicerate-detection-suppression",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-77d4-1c5d",
+   "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-protease-inhibitor-target-prediction",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-gfhy-d2f3",
+   "title": "Predicting peptides from tick salivary glands that suppress host detection",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-predicting-detection-suppression-tick-peptides",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -67,6 +214,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -105,7 +253,203 @@
    "url": "https://doi.org/10.1002/aps3.11627",
    "sources": [
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-5b41-637f",
+   "title": "How can we improve upon and expand the scope of our phylogenomic inferences?",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    },
+    {
+     "family": "Neal",
+     "given": "Jasmine",
+     "orcid": ""
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-noveltree-extensions",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-33b4-4dc5",
+   "title": "Leveraging evolution to identify novel organismal models of human biology",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-evolutionary-organismal-selection",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-fe2a-711e",
+   "title": "Rescuing Chlamydomonas motility in mutants modeling spermatogenic failure",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlamy-spgf",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-8c5c-e47c",
+   "title": "Icebox is a science-sharing strategy designed to encourage risk-taking",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-icebox-lessons",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-a5a6-1068",
+   "title": "ProteinCartography: Comparing proteins with structure-based maps for interactive exploration",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Cheveralls",
+     "given": "Keith",
+     "orcid": "0000-0002-4157-6087"
+    },
+    {
+     "family": "Gehring",
+     "given": "Jase",
+     "orcid": "0000-0002-3894-9495"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Mishne",
+     "given": "Gilad",
+     "orcid": "0009-0009-6858-0228"
+    },
+    {
+     "family": "Radkov",
+     "given": "Atanas",
+     "orcid": "0000-0001-7418-279X"
+    },
+    {
+     "family": "Sun",
+     "given": "Dennis A.",
+     "orcid": "0000-0003-1000-7276"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-protein-cartography",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },

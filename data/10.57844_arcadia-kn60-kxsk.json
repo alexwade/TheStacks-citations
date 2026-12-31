@@ -1,0 +1,88 @@
+{
+ "doi": "10.57844/arcadia-kn60-kxsk",
+ "count": 2,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-kn60-kxsk"
+ ],
+ "citations": [
+  {
+   "doi": "10.1167/iovs.67.12.32",
+   "title": "Immune Landscape and Intercellular Crosstalk in the Cornea of an Autoimmune-Mediated Dry Eye Disease",
+   "container": "Investigative Ophthalmology & Visual Science",
+   "year": 2026,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "An",
+     "given": "Luye",
+     "orcid": ""
+    },
+    {
+     "family": "Robledo",
+     "given": "Mario A.",
+     "orcid": ""
+    },
+    {
+     "family": "Niknezhad",
+     "given": "Seyyed Vahid",
+     "orcid": ""
+    },
+    {
+     "family": "Ko",
+     "given": "Wendy",
+     "orcid": ""
+    },
+    {
+     "family": "Zhang",
+     "given": "Beryl",
+     "orcid": ""
+    },
+    {
+     "family": "Chen",
+     "given": "Yu Ting",
+     "orcid": ""
+    },
+    {
+     "family": "McNamara",
+     "given": "Nancy A.",
+     "orcid": ""
+    },
+    {
+     "family": "Knox",
+     "given": "Sarah M.",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.1167/iovs.67.12.32",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-pcd5-kbze",
+   "title": "Which Raman spectroscopy methods scale for high-throughput biology?",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

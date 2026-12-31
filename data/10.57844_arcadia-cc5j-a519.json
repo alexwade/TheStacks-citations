@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-cc5j-a519",
- "count": 3,
+ "count": 7,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-cc5j-a519"
@@ -95,6 +95,7 @@
    ],
    "url": "https://doi.org/10.1109/bigdata66926.2025.11401604",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -130,7 +131,119 @@
    "url": "https://doi.org/10.1109/cibcb58642.2024.10702116",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-z08x-v798",
+   "title": "NovelTree: Highly parallelized phylogenomic inference",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "McGeever",
+     "given": "Erin",
+     "orcid": "0000-0003-1596-207X"
+    },
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-noveltree",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-7etp-pj24",
+   "title": "Quickly preprocessing and profiling microbial community sequencing data with a Nextflow workflow for metagenomics",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-metagenomics-workflow",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-cxn6-ch62",
+   "title": "Speeding up the quality control of raw sequencing data using seqqc, a Nextflow-based solution",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-seqqc",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-75v2-nj84",
+   "title": "Streamlining genome assembly and QC with the reads2genome workflow",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-reads2genome",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

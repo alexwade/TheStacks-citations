@@ -63,6 +63,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

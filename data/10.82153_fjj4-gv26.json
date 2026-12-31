@@ -52,9 +52,12 @@
    ],
    "url": "https://thestacks.org/publications/diffuse-scattering-east-west",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
-   "also_as": []
+   "also_as": [
+    "10.82153/hrpy-t681.1"
+   ]
   },
   {
    "doi": "10.64898/2026.09.17.752399",
@@ -87,6 +90,7 @@
    "url": "https://doi.org/10.64898/2026.09.17.752399",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

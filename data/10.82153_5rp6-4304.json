@@ -1,11 +1,33 @@
 {
- "doi": "10.82153/5rp6-4304",
- "count": 1,
+ "doi": "10.82153/2me0-hd96",
+ "count": 2,
  "generated": "2026-12-30",
  "versions": [
+  "10.82153/2me0-hd96",
   "10.82153/5rp6-4304"
  ],
  "citations": [
+  {
+   "doi": "10.82153/pff0-ck46",
+   "title": "Recovering Conformational Heterogeneity from the Protein Data Bank at Scale",
+   "container": "Radial",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Wankowicz",
+     "given": "Stephanie A",
+     "orcid": "0000-0002-4225-7459"
+    }
+   ],
+   "url": "https://thestacks.org/publications/qfit-at-scale",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": [
+    "10.82153/fjj4-gv26"
+   ]
+  },
   {
    "doi": "10.64898/2026.02.21.706873",
    "title": "The Untangle Challenge for accurate ensemble models",

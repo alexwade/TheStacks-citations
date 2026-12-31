@@ -1,0 +1,58 @@
+{
+ "doi": "10.57844/arcadia-f4fe-ep62",
+ "count": 2,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-f4fe-ep62"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-kn60-kxsk",
+   "title": "SpectraLoRA: A graph neural network to predict simulated and experimental Raman spectra",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Khorana",
+     "given": "Rahul",
+     "orcid": "0000-0001-8795-1623"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-spectralora-molecular-alignment",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-pcd5-kbze",
+   "title": "Which Raman spectroscopy methods scale for high-throughput biology?",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

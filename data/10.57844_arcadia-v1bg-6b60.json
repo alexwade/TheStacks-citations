@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-v1bg-6b60",
- "count": 2,
+ "count": 5,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-v1bg-6b60"
@@ -36,6 +36,7 @@
    ],
    "url": "https://doi.org/10.64898/2026.11.05.764570",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -66,6 +67,118 @@
    "url": "https://doi.org/10.1038/s41467-025-60470-5",
    "sources": [
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-2d61-fb05",
+   "title": "A high-throughput imaging approach to track and quantify single-cell swimming",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-swimtracker-htp-swimming-assay",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-35f0-3e16",
+   "title": "Phenotypic differences between interfertile Chlamydomonas species",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Garcia III",
+     "given": "Galo",
+     "orcid": "0000-0002-0790-0891"
+    },
+    {
+     "family": "MacQuarrie",
+     "given": "Cameron Dale",
+     "orcid": "0000-0001-9504-6375"
+    },
+    {
+     "family": "Matus",
+     "given": "David Q.",
+     "orcid": "0000-0002-1570-5025"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-chlamydomonas-phenotypes",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-z6hb-fs28",
+   "title": "Microchamber slide design for cell confinement during imaging",
+   "container": "Astera Institute",
+   "year": 2022,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Garcia III",
+     "given": "Galo",
+     "orcid": "0000-0002-0790-0891"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-microchamber-slide",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

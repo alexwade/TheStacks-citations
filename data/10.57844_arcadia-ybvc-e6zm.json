@@ -1,0 +1,39 @@
+{
+ "doi": "10.57844/arcadia-ybvc-e6zm",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-ybvc-e6zm"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-n03x-vb23",
+   "title": "An automated workflow for kit-based ELISAs",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Braverman",
+     "given": "Ben",
+     "orcid": "0009-0005-0334-7004"
+    },
+    {
+     "family": "Bulow",
+     "given": "Christopher",
+     "orcid": "0000-0001-5784-6662"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-cayman-his-elisa-opentrons-workflow",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

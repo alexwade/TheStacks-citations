@@ -1,0 +1,39 @@
+{
+ "doi": "10.57844/arcadia-zf7s-3264",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-zf7s-3264"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-mv9a-1yx3",
+   "title": "Lessons from our approach to bioprospecting in ticks",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Farboud",
+     "given": "Behnom",
+     "orcid": "0000-0001-7439-3095"
+    },
+    {
+     "family": "Rollins",
+     "given": "MaryClare",
+     "orcid": "0000-0001-9677-4702"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-approach-bioprospecting-ticks",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

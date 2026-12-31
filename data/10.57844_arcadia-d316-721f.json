@@ -1,0 +1,39 @@
+{
+ "doi": "10.57844/arcadia-d316-721f",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-d316-721f"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-v4qf-vw3k",
+   "title": "A quantitative-genetic decomposition of a neural network",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Golden",
+     "given": "James",
+     "orcid": "0000-0002-9411-9680"
+    },
+    {
+     "family": "Sandler",
+     "given": "George",
+     "orcid": "0000-0001-9420-1521"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-qg-nn-decomposition",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-w8xt-pc81",
- "count": 9,
+ "count": 13,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-w8xt-pc81"
@@ -121,6 +121,7 @@
    ],
    "url": "https://doi.org/10.1038/s41564-026-02313-7",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -236,6 +237,7 @@
    "url": "https://doi.org/10.64898/2026.09.01.748675",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -270,6 +272,7 @@
    ],
    "url": "https://doi.org/10.64898/2026.04.14.718449",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -304,6 +307,7 @@
    ],
    "url": "https://doi.org/10.1002/9781394242474.ch13",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -365,6 +369,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -496,6 +501,7 @@
    "url": "https://doi.org/10.1007/s10661-025-14781-1",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex",
     "opencitations"
    ],
@@ -667,6 +673,147 @@
    "url": "https://doi.org/10.21203/rs.3.rs-7905776/v1",
    "sources": [
     "europepmc"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-14b2-6f27",
+   "title": "Identification of capsid-like proteins in venomous and parasitic animals",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Poskanzer",
+     "given": "Kira E.",
+     "orcid": "0000-0003-4830-8891"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-venom-capsids",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-9602-3351",
+   "title": "Predicted genes from the Amblyomma americanum draft genome assembly",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/dataset-amblyomma-americanum-predicted-genes",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-jfbp-7p11",
+   "title": "PreHGT: A scalable workflow that screens for horizontal gene transfer within and between kingdoms",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-prehgt",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-jqq0-y385",
+   "title": "Putative horizontal gene transfer events point to candidate genes involved in cross-species neuromodulation",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    },
+    {
+     "family": "Weiss",
+     "given": "Emily C.P.",
+     "orcid": "0000-0002-9960-0270"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-hgt-neuromodulators",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

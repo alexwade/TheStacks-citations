@@ -1,0 +1,97 @@
+{
+ "doi": "10.57844/arcadia-cxn6-ch62",
+ "count": 3,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-cxn6-ch62"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-1a71-ef4d",
+   "title": "A capsid-based search recovers viral sequences from human brain sequencing data",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Poskanzer",
+     "given": "Kira E.",
+     "orcid": "0000-0003-4830-8891"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-viral-search-brain-seq-data",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-cc5j-a519",
+   "title": "Creating reproducible workflows for complex computational pipelines",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-reproducible-workflows",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-jfbp-7p11",
+   "title": "PreHGT: A scalable workflow that screens for horizontal gene transfer within and between kingdoms",
+   "container": "Astera Institute",
+   "year": 2023,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Dutton",
+     "given": "Rachel J.",
+     "orcid": "0000-0002-2944-2182"
+    },
+    {
+     "family": "Reiter",
+     "given": "Taylor",
+     "orcid": "0000-0002-7388-421X"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-prehgt",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

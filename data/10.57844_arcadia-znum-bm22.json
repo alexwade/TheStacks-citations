@@ -1,11 +1,59 @@
 {
  "doi": "10.57844/arcadia-znum-bm22",
- "count": 2,
+ "count": 6,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-znum-bm22"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-68c2-7g2y",
+   "title": "Biology needs to become prospective",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-prospective-biology",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-duqm-9rrk",
+   "title": "Phenotypic geometry is heterogeneous across the biological hierarchy",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-phenotypic-geometry",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.7554/elife.109644",
    "title": "Separating selection from mutation in antibody language models",
@@ -73,6 +121,30 @@
    ]
   },
   {
+   "doi": "10.57844/arcadia-3sg3-zwn1",
+   "title": "Strategizing the search for bio-utility: A framework for evolution-integrated in silico bioprospecting",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "De-Kayne",
+     "given": "Rishi",
+     "orcid": "0000-0001-5569-8061"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-search-strategy-bio-utility",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
    "doi": "10.1093/genetics/iyag325",
    "title": "The tape of life has run once, and what that means for biological foundation models",
    "container": "GENETICS",
@@ -94,6 +166,19 @@
    "sources": [
     "data-citation-corpus",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.1093/genetics/iyag325/9135844",
+   "title": "",
+   "container": "",
+   "year": null,
+   "type": "",
+   "authors": [],
+   "url": "https://doi.org/10.1093/genetics/iyag325/9135844",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

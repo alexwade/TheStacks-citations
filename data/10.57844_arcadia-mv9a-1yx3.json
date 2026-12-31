@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-mv9a-1yx3",
- "count": 1,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-mv9a-1yx3"
@@ -22,6 +22,69 @@
    "url": "https://zenodo.org/doi/10.5281/zenodo.19365566",
    "sources": [
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-2mmy-8h28",
+   "title": "Raman spectroscopy may assist natural therapeutic discovery",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/idea-raman-therapeutic-discovery",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-zf7s-3264",
+   "title": "Automating identification and quantification of mouse scratch behavior in video recordings",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Chou",
+     "given": "Seemay",
+     "orcid": "0000-0002-7271-303X"
+    },
+    {
+     "family": "Farboud",
+     "given": "Behnom",
+     "orcid": "0000-0001-7439-3095"
+    },
+    {
+     "family": "Rollins",
+     "given": "MaryClare",
+     "orcid": "0000-0001-9677-4702"
+    }
+   ],
+   "url": "https://thestacks.org/publications/resource-automating-mouse-scratch-behavior",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

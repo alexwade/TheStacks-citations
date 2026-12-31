@@ -1,0 +1,102 @@
+{
+ "doi": "10.57844/arcadia-ca21-23bb",
+ "count": 3,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-ca21-23bb"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-b670-4291",
+   "title": "Comparison of spontaneous Raman spectrometers",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Essock-Burns",
+     "given": "Tara",
+     "orcid": "0000-0003-4159-6974"
+    },
+    {
+     "family": "Kolb",
+     "given": "Ilya",
+     "orcid": "0000-0001-5100-849X"
+    },
+    {
+     "family": "Lane",
+     "given": "Ryan",
+     "orcid": "0000-0002-5887-2069"
+    },
+    {
+     "family": "Mets",
+     "given": "David G.",
+     "orcid": "0000-0002-0803-0912"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-raman-spec-comparison",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-f52b-1451",
+   "title": "Paired residue prediction dependencies in ESM2",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Kiefl",
+     "given": "Evan",
+     "orcid": "0000-0002-6473-0921"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-paired-token-masking",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-2a89-51c1",
+   "title": "Early update on Arcadia publishing 2.0: Scientists are in charge, speed is an issue",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    },
+    {
+     "family": "Roth",
+     "given": "Robert",
+     "orcid": "0000-0003-2604-1866"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-early-publishing-v2-assessment",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

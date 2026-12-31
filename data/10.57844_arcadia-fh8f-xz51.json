@@ -52,6 +52,7 @@
    "url": "https://doi.org/10.1038/s41467-026-68562-6",
    "sources": [
     "data-citation-corpus",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -131,6 +132,7 @@
    ],
    "url": "https://doi.org/10.64898/2026.10.12.758572",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -209,6 +211,7 @@
    ],
    "url": "https://doi.org/10.21203/rs.3.rs-7699470/v1",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

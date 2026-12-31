@@ -1,18 +1,42 @@
 {
  "generated": "2026-12-30",
- "total_cited_works": 49,
- "total_citations": 180,
+ "total_cited_works": 91,
+ "total_citations": 317,
  "works": {
   "10.57844/arcadia-084m-a3v2": {
-   "count": 1,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-084m-a3v2"
    ],
    "title": "Modeling human monogenic diseases using the tunicate Ciona intestinalis",
    "year": 2025
   },
+  "10.57844/arcadia-085e-3ecf": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-085e-3ecf"
+   ],
+   "title": "Raman spectroscopy enables rapid and inexpensive exploration of biology",
+   "year": 2024
+  },
+  "10.57844/arcadia-0zvp-xz86": {
+   "count": 4,
+   "versions": [
+    "10.57844/arcadia-0zvp-xz86"
+   ],
+   "title": "Paired long- and short-read metagenomics of cheese rind microbial communities at multiple time points",
+   "year": 2023
+  },
+  "10.57844/arcadia-112f-5023": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-112f-5023"
+   ],
+   "title": "The phenotype-o-mat: A flexible tool for collecting visual phenotypes",
+   "year": 2024
+  },
   "10.57844/arcadia-14b2-6f27": {
-   "count": 2,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-14b2-6f27"
    ],
@@ -27,8 +51,24 @@
    "title": "A new R package, sourmashconsumr, for analyzing and visualizing the outputs of sourmash",
    "year": 2023
   },
-  "10.57844/arcadia-1ey9-j808": {
+  "10.57844/arcadia-1c73-8cb5": {
    "count": 2,
+   "versions": [
+    "10.57844/arcadia-1c73-8cb5"
+   ],
+   "title": "The experiment continues: Arcadia publishing 2.0",
+   "year": 2024
+  },
+  "10.57844/arcadia-1e5d-e272": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-1e5d-e272"
+   ],
+   "title": "How can we biochemically validate protein function predictions with the deoxycytidine kinase family?",
+   "year": 2024
+  },
+  "10.57844/arcadia-1ey9-j808": {
+   "count": 3,
    "versions": [
     "10.57844/arcadia-1ey9-j808"
    ],
@@ -36,11 +76,43 @@
    "year": 2022
   },
   "10.57844/arcadia-25nt-guw3": {
-   "count": 1,
+   "count": 4,
    "versions": [
     "10.57844/arcadia-25nt-guw3"
    ],
    "title": "Epistasis and deep learning in quantitative genetics",
+   "year": 2025
+  },
+  "10.57844/arcadia-2a89-51c1": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-2a89-51c1"
+   ],
+   "title": "Early update on Arcadia publishing 2.0: Scientists are in charge, speed is an issue",
+   "year": 2024
+  },
+  "10.57844/arcadia-2d61-fb05": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-2d61-fb05"
+   ],
+   "title": "A high-throughput imaging approach to track and quantify single-cell swimming",
+   "year": 2024
+  },
+  "10.57844/arcadia-2mmy-8h28": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-2mmy-8h28"
+   ],
+   "title": "Raman spectroscopy may assist natural therapeutic discovery",
+   "year": 2026
+  },
+  "10.57844/arcadia-3207-4695": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-3207-4695"
+   ],
+   "title": "Compound 48/80 is toxic in HMC1.2 and RBL-2H3 cells",
    "year": 2025
   },
   "10.57844/arcadia-33b4-4dc5": {
@@ -52,7 +124,7 @@
    "year": 2024
   },
   "10.57844/arcadia-35f0-3e16": {
-   "count": 7,
+   "count": 8,
    "versions": [
     "10.57844/arcadia-35f0-3e16"
    ],
@@ -60,15 +132,31 @@
    "year": 2023
   },
   "10.57844/arcadia-3sg3-zwn1": {
-   "count": 1,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-3sg3-zwn1"
    ],
    "title": "Strategizing the search for bio-utility: A framework for evolution-integrated in silico bioprospecting",
    "year": 2026
   },
-  "10.57844/arcadia-570f-5cfb": {
+  "10.57844/arcadia-48b0-607a": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-48b0-607a"
+   ],
+   "title": "A data-driven approach to match organisms and research problems",
+   "year": 2024
+  },
+  "10.57844/arcadia-4e3b-bbea": {
    "count": 4,
+   "versions": [
+    "10.57844/arcadia-4e3b-bbea"
+   ],
+   "title": "Comparative phylogenomic analysis of chelicerates points to gene families associated with long-term suppression of host detection",
+   "year": 2025
+  },
+  "10.57844/arcadia-570f-5cfb": {
+   "count": 8,
    "versions": [
     "10.57844/arcadia-570f-5cfb"
    ],
@@ -76,12 +164,20 @@
    "year": 2024
   },
   "10.57844/arcadia-5953-995f": {
-   "count": 2,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-5953-995f"
    ],
    "title": "Harnessing genotype-phenotype nonlinearity to accelerate biological prediction",
    "year": 2023
+  },
+  "10.57844/arcadia-61hk-a7gd": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-61hk-a7gd"
+   ],
+   "title": "Modular CRISPR landing pads for Chlamydomonas reinhardtii",
+   "year": 2026
   },
   "10.57844/arcadia-6500-9be8": {
    "count": 1,
@@ -91,8 +187,16 @@
    "title": "Predicting bioactive peptides from transcriptome assemblies with the peptigate workflow",
    "year": 2024
   },
-  "10.57844/arcadia-68c2-7g2y": {
+  "10.57844/arcadia-6833-4117": {
    "count": 2,
+   "versions": [
+    "10.57844/arcadia-6833-4117"
+   ],
+   "title": "An interactive visualization tool for Amblyomma americanum differential expression data",
+   "year": 2025
+  },
+  "10.57844/arcadia-68c2-7g2y": {
+   "count": 3,
    "versions": [
     "10.57844/arcadia-68c2-7g2y"
    ],
@@ -107,24 +211,48 @@
    "title": "Isolation of a phage with an arabinosylated genome from a cheese microbial community",
    "year": 2023
   },
-  "10.57844/arcadia-77d4-1c5d": {
+  "10.57844/arcadia-74ad-345f": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-74ad-345f"
+   ],
+   "title": "How can we biochemically validate protein function predictions with the Ras GTPase family?",
+   "year": 2024
+  },
+  "10.57844/arcadia-77d4-1c5d": {
+   "count": 2,
    "versions": [
     "10.57844/arcadia-77d4-1c5d"
    ],
    "title": "How confident should we be in potential targets of tick protease inhibitors predicted by AlphaFold-Multimer?",
    "year": 2025
   },
-  "10.57844/arcadia-7vbd-n3ry": {
+  "10.57844/arcadia-7etp-pj24": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-7etp-pj24"
+   ],
+   "title": "Quickly preprocessing and profiling microbial community sequencing data with a Nextflow workflow for metagenomics",
+   "year": 2023
+  },
+  "10.57844/arcadia-7vbd-n3ry": {
+   "count": 4,
    "versions": [
     "10.57844/arcadia-7vbd-n3ry"
    ],
    "title": "AutoOpenRaman: Low-cost, automated Raman spectroscopy",
    "year": 2025
   },
+  "10.57844/arcadia-9768-f6c5": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-9768-f6c5"
+   ],
+   "title": "A structurally divergent actin conserved in fungi has no association with specific traits",
+   "year": 2024
+  },
   "10.57844/arcadia-9b6j-q683": {
-   "count": 6,
+   "count": 8,
    "versions": [
     "10.57844/arcadia-9b6j-q683"
    ],
@@ -140,7 +268,7 @@
    "year": 2023
   },
   "10.57844/arcadia-a7cb-9f5c": {
-   "count": 1,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-a7cb-9f5c"
    ],
@@ -148,15 +276,63 @@
    "year": 2024
   },
   "10.57844/arcadia-ac10-23e7": {
-   "count": 1,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-ac10-23e7"
    ],
    "title": "Discovering shared protein structure signatures connected to polyphosphate accumulation in diverse bacteria",
    "year": 2023
   },
-  "10.57844/arcadia-cc5j-a519": {
+  "10.57844/arcadia-ad7f-7a6d": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-ad7f-7a6d"
+   ],
+   "title": "Identifying circular DNA using short-read mapping",
+   "year": 2024
+  },
+  "10.57844/arcadia-b670-4291": {
+   "count": 4,
+   "versions": [
+    "10.57844/arcadia-b670-4291"
+   ],
+   "title": "Comparison of spontaneous Raman spectrometers",
+   "year": 2025
+  },
+  "10.57844/arcadia-b963-15ac": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-b963-15ac"
+   ],
+   "title": "Label-free neuroimaging in mice captures sensory activity in response to tactile stimuli and acute pain",
+   "year": 2024
+  },
+  "10.57844/arcadia-bp0f-v1xx": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-bp0f-v1xx"
+   ],
+   "title": "Modeling human monogenic diseases using the choanoflagellate Salpingoeca rosetta",
+   "year": 2025
+  },
+  "10.57844/arcadia-ca21-23bb": {
    "count": 3,
+   "versions": [
+    "10.57844/arcadia-ca21-23bb"
+   ],
+   "title": "Closing the divide between analysis and publication: The notebook pub",
+   "year": 2025
+  },
+  "10.57844/arcadia-cae9-96c4": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-cae9-96c4"
+   ],
+   "title": "A strategy to validate protein function predictions in vitro",
+   "year": 2024
+  },
+  "10.57844/arcadia-cc5j-a519": {
+   "count": 7,
    "versions": [
     "10.57844/arcadia-cc5j-a519"
    ],
@@ -171,12 +347,76 @@
    "title": "DIY Raman spectroscopy for biological research",
    "year": 2025
   },
+  "10.57844/arcadia-cxn6-ch62": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-cxn6-ch62"
+   ],
+   "title": "Speeding up the quality control of raw sequencing data using seqqc, a Nextflow-based solution",
+   "year": 2023
+  },
   "10.57844/arcadia-d2cf-ebe5": {
-   "count": 1,
+   "count": 2,
    "versions": [
     "10.57844/arcadia-d2cf-ebe5"
    ],
    "title": "Creating a 7,000-strain E. coli genotype dataset with antimicrobial resistance phenotypes",
+   "year": 2024
+  },
+  "10.57844/arcadia-d316-721f": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-d316-721f"
+   ],
+   "title": "G–P Atlas: A neural network framework for mapping genotypes to many phenotypes",
+   "year": 2025
+  },
+  "10.57844/arcadia-d3dc-7499": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-d3dc-7499"
+   ],
+   "title": "Identifying candidate accessory domains by mining putative venom protein fusions",
+   "year": 2023
+  },
+  "10.57844/arcadia-d86f-498c": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-d86f-498c"
+   ],
+   "title": "Streamlining microscopy datasets by enriching for in-focus frames",
+   "year": 2023
+  },
+  "10.57844/arcadia-e367-8b55": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-e367-8b55"
+   ],
+   "title": "Repeat expansions associated with human disease are present in diverse organisms",
+   "year": 2023
+  },
+  "10.57844/arcadia-f4fe-ep62": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-f4fe-ep62"
+   ],
+   "title": "Spontaneous Raman spectroscopy detects chemical perturbation of protein structure",
+   "year": 2026
+  },
+  "10.57844/arcadia-fa56-ee23": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-fa56-ee23"
+   ],
+   "title": "Using protein language models to predict coding and non-coding transcripts with plm-utils",
+   "year": 2024
+  },
+  "10.57844/arcadia-fe2a-711e": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-fe2a-711e"
+   ],
+   "title": "Rescuing Chlamydomonas motility in mutants modeling spermatogenic failure",
    "year": 2024
   },
   "10.57844/arcadia-fh8f-xz51": {
@@ -188,11 +428,19 @@
    "year": 2023
   },
   "10.57844/arcadia-gsbx-phd2": {
-   "count": 2,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-gsbx-phd2"
    ],
    "title": "Agentic PyMOL: Structural analysis in PyMOL through natural language",
+   "year": 2026
+  },
+  "10.57844/arcadia-h2nn-w619": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-h2nn-w619"
+   ],
+   "title": "A tractability atlas for experimental organism selection",
    "year": 2026
   },
   "10.57844/arcadia-jfbp-7p11": {
@@ -203,29 +451,77 @@
    "title": "PreHGT: A scalable workflow that screens for horizontal gene transfer within and between kingdoms",
    "year": 2023
   },
+  "10.57844/arcadia-jqq0-y385": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-jqq0-y385"
+   ],
+   "title": "Putative horizontal gene transfer events point to candidate genes involved in cross-species neuromodulation",
+   "year": 2023
+  },
+  "10.57844/arcadia-kn60-kxsk": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-kn60-kxsk"
+   ],
+   "title": "SpectraLoRA: A graph neural network to predict simulated and experimental Raman spectra",
+   "year": 2026
+  },
   "10.57844/arcadia-mv9a-1yx3": {
-   "count": 1,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-mv9a-1yx3"
    ],
    "title": "Lessons from our approach to bioprospecting in ticks",
    "year": 2025
   },
-  "10.57844/arcadia-q58n-51bk": {
+  "10.57844/arcadia-mxf9-th4q": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-mxf9-th4q"
+   ],
+   "title": "Coherent Raman imaging of live, unfixed Saccharomyces cerevisiae and mutants aah1∆ and rad6∆",
+   "year": 2026
+  },
+  "10.57844/arcadia-prc5-56p7": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-prc5-56p7"
+   ],
+   "title": "Assembling and annotating an Asgard archaea and giant virus dataset of over 840,000 proteins",
+   "year": 2025
+  },
+  "10.57844/arcadia-q58n-51bk": {
+   "count": 2,
    "versions": [
     "10.57844/arcadia-q58n-51bk"
    ],
    "title": "Morphological transformation of Chlamydomonas smithii grown in Marine Broth medium",
    "year": 2026
   },
-  "10.57844/arcadia-tb5a-ft98": {
+  "10.57844/arcadia-qcgh-g28u": {
    "count": 1,
+   "versions": [
+    "10.57844/arcadia-qcgh-g28u"
+   ],
+   "title": "Multi-wavelength Raman mapping of unicellular algae",
+   "year": 2026
+  },
+  "10.57844/arcadia-tb5a-ft98": {
+   "count": 2,
    "versions": [
     "10.57844/arcadia-tb5a-ft98"
    ],
    "title": "Scaling single-cell phenotyping with Cellpose and cloud GPU compute",
    "year": 2026
+  },
+  "10.57844/arcadia-tnr4-7n9h": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-tnr4-7n9h"
+   ],
+   "title": "From black box to glass box: Making UMAP interpretable with exact feature contributions",
+   "year": 2025
   },
   "10.57844/arcadia-tuvv-w59k": {
    "count": 1,
@@ -236,7 +532,7 @@
    "year": 2025
   },
   "10.57844/arcadia-ugg5-emyd": {
-   "count": 2,
+   "count": 5,
    "versions": [
     "10.57844/arcadia-ugg5-emyd"
    ],
@@ -244,56 +540,114 @@
    "year": 2025
   },
   "10.57844/arcadia-v1bg-6b60": {
-   "count": 2,
+   "count": 5,
    "versions": [
     "10.57844/arcadia-v1bg-6b60"
    ],
    "title": "Gotta catch ‘em all: Agar microchambers for high-throughput single-cell live imaging",
    "year": 2023
   },
+  "10.57844/arcadia-v4qf-vw3k": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-v4qf-vw3k"
+   ],
+   "title": "A quantitative-genetic decomposition of a neural network",
+   "year": 2025
+  },
   "10.57844/arcadia-w8xt-pc81": {
-   "count": 9,
+   "count": 13,
    "versions": [
     "10.57844/arcadia-w8xt-pc81"
    ],
    "title": "Clustering the NCBI nr database to reduce database size and enable faster BLAST searches",
    "year": 2023
   },
+  "10.57844/arcadia-x8wk-sf94": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-x8wk-sf94"
+   ],
+   "title": "Raman spectra reflect complex phylogenetic relationships",
+   "year": 2023
+  },
   "10.57844/arcadia-xdmk-yq0w": {
-   "count": 2,
+   "count": 3,
    "versions": [
     "10.57844/arcadia-xdmk-yq0w"
    ],
    "title": "Leave-one-batch-out cross-validation reveals strong batch effects in Raman spectroscopy of yeast cultures",
    "year": 2026
   },
+  "10.57844/arcadia-xemg-d6wv": {
+   "count": 2,
+   "versions": [
+    "10.57844/arcadia-xemg-d6wv"
+   ],
+   "title": "Coherent Raman imaging of live, unfixed Schizosaccharomyces pombe and mutants dea2 and pdf1",
+   "year": 2026
+  },
+  "10.57844/arcadia-ybvc-e6zm": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-ybvc-e6zm"
+   ],
+   "title": "How do we balance labor and yield in high-throughput protein expression?",
+   "year": 2025
+  },
+  "10.57844/arcadia-ynth-kh70": {
+   "count": 3,
+   "versions": [
+    "10.57844/arcadia-ynth-kh70"
+   ],
+   "title": "Defining actin: Combining sequence, structure, and functional analysis to propose useful boundaries",
+   "year": 2022
+  },
   "10.57844/arcadia-z08x-v798": {
-   "count": 4,
+   "count": 13,
    "versions": [
     "10.57844/arcadia-z08x-v798"
    ],
    "title": "NovelTree: Highly parallelized phylogenomic inference",
    "year": 2023
   },
+  "10.57844/arcadia-z6hb-fs28": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-z6hb-fs28"
+   ],
+   "title": "Microchamber slide design for cell confinement during imaging",
+   "year": 2022
+  },
+  "10.57844/arcadia-zf7s-3264": {
+   "count": 1,
+   "versions": [
+    "10.57844/arcadia-zf7s-3264"
+   ],
+   "title": "Automating identification and quantification of mouse scratch behavior in video recordings",
+   "year": 2025
+  },
   "10.57844/arcadia-znum-bm22": {
-   "count": 2,
+   "count": 6,
    "versions": [
     "10.57844/arcadia-znum-bm22"
    ],
    "title": "Phylogenies and biological foundation models",
    "year": 2025
   },
-  "10.82153/2me0-hd96": {
+  "10.82153/1rdc-md60": {
    "count": 1,
    "versions": [
-    "10.82153/2me0-hd96"
+    "10.82153/1rdc-md60",
+    "10.82153/1rdc-md60.1"
    ],
-   "title": "Supplying a user-defined bulk solvent map for refinement",
+   "title": "Reaction channel sampling on Transition1x",
    "year": 2026
   },
-  "10.82153/5rp6-4304": {
-   "count": 1,
+  "10.82153/2me0-hd96": {
+   "count": 2,
    "versions": [
+    "10.82153/2me0-hd96",
     "10.82153/5rp6-4304"
    ],
    "title": "Supplying a user-defined bulk solvent map for refinement",
@@ -302,30 +656,16 @@
   "10.82153/7a8b-k763": {
    "count": 6,
    "versions": [
-    "10.82153/7a8b-k763"
-   ],
-   "title": "Reaction-QM transition states reoptimized at g-xTB",
-   "year": 2026
-  },
-  "10.82153/7a8b-k763.1": {
-   "count": 6,
-   "versions": [
+    "10.82153/7a8b-k763",
     "10.82153/7a8b-k763.1"
    ],
    "title": "Reaction-QM transition states reoptimized at g-xTB",
    "year": 2026
   },
   "10.82153/ay4c-w828": {
-   "count": 3,
+   "count": 4,
    "versions": [
-    "10.82153/ay4c-w828"
-   ],
-   "title": "DFT check of lower routes from reaction channel sampling",
-   "year": 2026
-  },
-  "10.82153/ay4c-w828.1": {
-   "count": 3,
-   "versions": [
+    "10.82153/ay4c-w828",
     "10.82153/ay4c-w828.1"
    ],
    "title": "DFT check of lower routes from reaction channel sampling",
@@ -343,7 +683,8 @@
   "10.82153/h7r4-k741": {
    "count": 1,
    "versions": [
-    "10.82153/h7r4-k741"
+    "10.82153/h7r4-k741",
+    "10.82153/h7r4-k741.1"
    ],
    "title": "qcopt: an open-source optimizer for minima, transition states and reaction paths",
    "year": 2026
@@ -358,7 +699,7 @@
    "year": 2026
   },
   "10.82153/jkxj-tw08": {
-   "count": 4,
+   "count": 5,
    "versions": [
     "10.82153/ettm-xg90",
     "10.82153/jkxj-tw08",

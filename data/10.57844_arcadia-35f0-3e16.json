@@ -1,11 +1,45 @@
 {
  "doi": "10.57844/arcadia-35f0-3e16",
- "count": 7,
+ "count": 8,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-35f0-3e16"
  ],
  "citations": [
+  {
+   "doi": "10.57844/arcadia-0bfv-2fby",
+   "title": "A high-throughput method for genomic DNA extraction from Chlamydomonas",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Caddell",
+     "given": "Daniel",
+     "orcid": "0000-0003-4005-7151"
+    },
+    {
+     "family": "Futia",
+     "given": "Raymond",
+     "orcid": "0000-0002-8672-2519"
+    },
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Mets",
+     "given": "David",
+     "orcid": "0000-0002-0803-0912"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-xanthate-lysis-gdna-extraction/",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
   {
    "doi": "10.57844/arcadia-pdu7-q2zz",
    "title": "Evaluation of Alcalase pretreatment for Chlamydomonas reinhardtii CRISPR knock-in",
@@ -31,7 +65,8 @@
    ],
    "url": "https://thestacks.org/publications/informative-failure-alcalase-crispr-chlamydomonas",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -55,7 +90,8 @@
    ],
    "url": "https://thestacks.org/publications/observation-marine-broth-chlamy",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -79,7 +115,8 @@
    ],
    "url": "https://thestacks.org/publications/observation-chlamy-cpc1-growth",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -108,7 +145,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-swimtracker-htp-swimming-assay",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -162,7 +200,8 @@
    ],
    "url": "https://thestacks.org/publications/result-easy-raman-spectroscopy",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -191,7 +230,8 @@
    ],
    "url": "https://thestacks.org/publications/method-automated-phenotype-imaging",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -230,7 +270,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-filtering-in-focus-frames",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

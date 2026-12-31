@@ -31,7 +31,8 @@
    ],
    "url": "https://thestacks.org/publications/dataset-pombe-mutants-srs-cars/",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -55,7 +56,8 @@
    ],
    "url": "https://thestacks.org/publications/result-spectralora-molecular-alignment",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -99,7 +101,8 @@
    ],
    "url": "https://thestacks.org/publications/result-raman-protein-analysis",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -123,7 +126,8 @@
    ],
    "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -157,7 +161,8 @@
    ],
    "url": "https://thestacks.org/publications/resource-autoopenraman",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

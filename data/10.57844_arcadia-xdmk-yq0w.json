@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-xdmk-yq0w",
- "count": 2,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-xdmk-yq0w"
@@ -53,6 +53,7 @@
    "sources": [
     "data-citation-corpus",
     "europepmc",
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -78,6 +79,30 @@
    "url": "https://doi.org/10.26434/chemrxiv.15011898/v1",
    "sources": [
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-pcd5-kbze",
+   "title": "Which Raman spectroscopy methods scale for high-throughput biology?",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Kraemer",
+     "given": "James Aaron",
+     "orcid": "0009-0009-5871-3808"
+    },
+    {
+     "family": "Sharma",
+     "given": "Sunanda",
+     "orcid": "0000-0001-8822-7960"
+    }
+   ],
+   "url": "https://thestacks.org/publications/open-question-raman-strategies-biology",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

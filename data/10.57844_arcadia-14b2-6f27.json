@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-14b2-6f27",
- "count": 2,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-14b2-6f27"
@@ -65,7 +65,42 @@
    ],
    "url": "https://thestacks.org/publications/result-evolutionary-distance-structural-similarity",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-ad7f-7a6d",
+   "title": "Identifying circular DNA using short-read mapping",
+   "container": "Astera Institute",
+   "year": 2024,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Borges",
+     "given": "Adair L.",
+     "orcid": "0000-0002-1477-7908"
+    },
+    {
+     "family": "Celebi",
+     "given": "Feridun Mert",
+     "orcid": "0000-0002-8289-4030"
+    },
+    {
+     "family": "Cooper",
+     "given": "Reilly O.",
+     "orcid": "0000-0001-6665-2261"
+    },
+    {
+     "family": "McDaniel",
+     "given": "Elizabeth A.",
+     "orcid": "0000-0003-4692-0913"
+    }
+   ],
+   "url": "https://thestacks.org/publications/method-circular-dna-id",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

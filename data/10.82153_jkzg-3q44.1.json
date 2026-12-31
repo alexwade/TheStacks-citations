@@ -22,6 +22,7 @@
    ],
    "url": "https://thestacks.org/publications/result-dft-transfer",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -41,6 +42,7 @@
    ],
    "url": "https://thestacks.org/publications/result-lower-route-kinds",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -60,6 +62,7 @@
    ],
    "url": "https://thestacks.org/publications/observation-reaction-qm-endpoint-disagreements",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -117,6 +120,7 @@
    ],
    "url": "https://thestacks.org/publications/result-transition1x-lower-routes",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []
@@ -136,6 +140,7 @@
    ],
    "url": "https://thestacks.org/publications/dataset-reaction-qm-gxtb-reference-ts",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
    ],
    "also_as": []

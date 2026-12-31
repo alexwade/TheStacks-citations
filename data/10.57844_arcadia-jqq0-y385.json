@@ -1,0 +1,73 @@
+{
+ "doi": "10.57844/arcadia-jqq0-y385",
+ "count": 2,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-jqq0-y385"
+ ],
+ "citations": [
+  {
+   "doi": "10.3389/fruro.2024.1329305",
+   "title": "Updates in pelvic neuromodulation: the role of pelvic neuromodulation in pelvic disorders",
+   "container": "Frontiers in Urology",
+   "year": 2024,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Alsannan",
+     "given": "Baydaa",
+     "orcid": ""
+    },
+    {
+     "family": "Banakhar",
+     "given": "Mai",
+     "orcid": ""
+    },
+    {
+     "family": "Hassouna",
+     "given": "Magdy",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.3389/fruro.2024.1329305",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.3389/fruro.2023.1323444",
+   "title": "Peripheral nerve stimulation for pudendal neuralgia and other pelvic pain disorders: current advances",
+   "container": "Frontiers in Urology",
+   "year": 2023,
+   "type": "journal-article",
+   "authors": [
+    {
+     "family": "Kovacevic",
+     "given": "Natalija",
+     "orcid": ""
+    },
+    {
+     "family": "Sirls",
+     "given": "Larry",
+     "orcid": ""
+    },
+    {
+     "family": "Gilleran",
+     "given": "Jason",
+     "orcid": ""
+    },
+    {
+     "family": "Peters",
+     "given": "Kenneth",
+     "orcid": ""
+    }
+   ],
+   "url": "https://doi.org/10.3389/fruro.2023.1323444",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-68c2-7g2y",
- "count": 2,
+ "count": 3,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-68c2-7g2y"
@@ -36,7 +36,32 @@
    ],
    "url": "https://thestacks.org/publications/resource-data-hub",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-duqm-9rrk",
+   "title": "Phenotypic geometry is heterogeneous across the biological hierarchy",
+   "container": "Astera Institute",
+   "year": 2026,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-phenotypic-geometry",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   },
@@ -60,7 +85,8 @@
    ],
    "url": "https://thestacks.org/publications/perspective-search-strategy-bio-utility",
    "sources": [
-    "google-scholar"
+    "google-scholar",
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }

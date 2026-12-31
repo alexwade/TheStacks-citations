@@ -1,0 +1,59 @@
+{
+ "doi": "10.57844/arcadia-2a89-51c1",
+ "count": 1,
+ "generated": "2026-12-30",
+ "versions": [
+  "10.57844/arcadia-2a89-51c1"
+ ],
+ "citations": [
+  {
+   "doi": "10.57844/arcadia-ca21-23bb",
+   "title": "Closing the divide between analysis and publication: The notebook pub",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Preprint",
+   "authors": [
+    {
+     "family": "Avasthi",
+     "given": "Prachee",
+     "orcid": "0000-0002-1688-722X"
+    },
+    {
+     "family": "Bigge",
+     "given": "Brae M.",
+     "orcid": "0000-0002-0907-4597"
+    },
+    {
+     "family": "Hochstrasser",
+     "given": "Megan L.",
+     "orcid": "0000-0002-4404-078X"
+    },
+    {
+     "family": "Kiefl",
+     "given": "Evan",
+     "orcid": "0000-0002-6473-0921"
+    },
+    {
+     "family": "Roth",
+     "given": "Robert",
+     "orcid": "0000-0003-2604-1866"
+    },
+    {
+     "family": "Sabbagh",
+     "given": "Ubadah",
+     "orcid": "0000-0002-5324-0265"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/perspective-notebook-pub-format",
+   "sources": [
+    "google-scholar-serpapi"
+   ],
+   "also_as": []
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "doi": "10.57844/arcadia-d2cf-ebe5",
- "count": 1,
+ "count": 2,
  "generated": "2026-12-30",
  "versions": [
   "10.57844/arcadia-d2cf-ebe5"
@@ -56,7 +56,37 @@
    ],
    "url": "https://doi.org/10.64898/2026.04.04.715981",
    "sources": [
+    "google-scholar-serpapi",
     "openalex"
+   ],
+   "also_as": []
+  },
+  {
+   "doi": "10.57844/arcadia-8391-465f",
+   "title": "Predicting antimicrobial resistance phenotypes across 7,000 E. coli genomes",
+   "container": "Astera Institute",
+   "year": 2025,
+   "type": "Other",
+   "authors": [
+    {
+     "family": "Patton",
+     "given": "Austin H.",
+     "orcid": "0000-0003-1286-9005"
+    },
+    {
+     "family": "Sandler",
+     "given": "George",
+     "orcid": "0000-0001-9420-1521"
+    },
+    {
+     "family": "York",
+     "given": "Ryan",
+     "orcid": "0000-0002-1073-1494"
+    }
+   ],
+   "url": "https://thestacks.org/publications/result-ecoli-amr-popgen-genomic-prediction",
+   "sources": [
+    "google-scholar-serpapi"
    ],
    "also_as": []
   }
