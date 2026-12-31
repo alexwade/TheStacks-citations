@@ -41,7 +41,12 @@
     // resolved to DOIs by title, so their provenance is softer than the
     // DOI-matched sources. Hue 99 sits in the widest gap in the palette
     // (48→150) and is the furthest of the candidates from every other badge.
-    "google-scholar":       { label: "gs",    name: "Google Scholar (via Publish or Perish)", hue: 99 }
+    "google-scholar":       { label: "gs",    name: "Google Scholar (via Publish or Perish)", hue: 99 },
+    // The same Scholar data fetched through SerpApi (experiment; see SERPAPI.md).
+    // A separate id rather than a source_ref on google-scholar, so an edge both
+    // routes found shows both badges. Hue 301 sits mid-way in the 262→340 gap,
+    // the widest left in the palette, and well away from gs's 99.
+    "google-scholar-serpapi": { label: "gs-api", name: "Google Scholar (via SerpApi)", hue: 301 }
   };
 
   function sourceMeta(id) {
