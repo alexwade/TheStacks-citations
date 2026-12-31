@@ -3,7 +3,7 @@
 Finds out who cites publications in The Stacks, and shows it on the page.
 
 The Stacks DOIs - Arcadia Science (`10.57844`) and Radial (`10.82153`) - are registered 
-with DataCite, which records that a publication exists. This projects exists to track *what papers*
+with DataCite, which records that a publication exists. This projects was created to track *what papers*
 are citing (or mentioning) papers in The Stacks. OpenAlex and OpenCitations read parsed
 reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
 Count Data Citation Corpus mines for dataset mentions, and Google Scholar tracks specific HTML 
