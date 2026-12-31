@@ -1,6 +1,5 @@
 __pycache__/
 *.pyc
-citations.db
 harvest.log
 .env
 poller.log

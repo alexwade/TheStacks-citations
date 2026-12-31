@@ -1,0 +1,67 @@
+# Daily citation poller.
+#
+# poller.py decides what is due (each source has its own adaptive interval), so
+# most days it finds little or nothing due and exits in seconds. When something
+# ran, the updated store and exports are committed back to main.
+#
+# State lives in citations.db, which is committed: each runner starts empty, and
+# actions/cache would evict it after 7 days unused.
+#
+# Not run here (see TODO.md):
+#   data-citation-corpus  needs BigQuery auth (open decision); run it locally
+#   datacite-events       paused; has never contributed an edge
+# Skipped sources keep their schedule, so a local run still picks them up.
+
+name: Citation poller
+
+on:
+  schedule:
+    - cron: "17 6 * * *"          # 06:17 UTC daily
+  workflow_dispatch:
+    inputs:
+      poke:
+        description: "Run every source now, ignoring the schedule"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: poller                   # two runs must never share citations.db
+  cancel-in-progress: false
+
+jobs:
+  poll:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      # Third-party actions are pinned to a commit, not a tag.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1   # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0   # v7.1.0
+        with:
+          python-version: "3.x"    # standard library only; nothing to install
+
+      - name: Run poller
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+          POLLER_SKIP: data-citation-corpus,datacite-events
+          POKE: ${{ inputs.poke }}
+        run: |
+          args=()
+          if [ "$POKE" = "true" ]; then args+=(--poke); fi
+          python3 poller.py "${args[@]}"
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add citations.db seed_dois.txt seed_exclusions.txt data graph.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed; no commit."
+            exit 0
+          fi
+          git commit -m "Poller run $(date -u +%F) [skip ci]"
+          git pull --rebase           # picks up README edits made on GitHub meanwhile
+          git push

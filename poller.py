@@ -39,6 +39,8 @@ yield history collected before those DOIs existed does not describe it.
     python3 poller.py --status     # what is due, and why — no network
     python3 poller.py --poke       # run everything now, ignore the schedule
     python3 poller.py --dry-run    # decide and print, touch nothing
+    python3 poller.py --skip data-citation-corpus,datacite-events
+                                   # leave sources out of this run (CI has no BigQuery)
 """
 import argparse, os, subprocess, sys
 from datetime import date, datetime, timedelta
@@ -209,6 +211,9 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="decide and print only")
     ap.add_argument("--no-slack", action="store_true")
     ap.add_argument("--no-seed", action="store_true", help="skip the DataCite seed check")
+    ap.add_argument("--skip", default=os.environ.get("POLLER_SKIP", ""),
+                    help="comma-separated sources to leave out of this run; their "
+                         "schedule is untouched, so they stay due for a run that can reach them")
     args = ap.parse_args()
 
     con = connect()
@@ -256,7 +261,10 @@ def main():
     # ---- 2. poll what is due ----------------------------------------------
     # Recomputed AFTER seeding on purpose: new DOIs reset every source to its
     # minimum interval, which can make sources due that were not a moment ago.
-    pending = [s for s in (DEFAULTS if args.poke else due(con)) if s in DEFAULTS]
+    skip = {x.strip() for x in args.skip.split(",") if x.strip()}
+    pending = [s for s in (DEFAULTS if args.poke else due(con)) if s in DEFAULTS and s not in skip]
+    if skip:
+        lines.append("skipped this run: " + ", ".join(sorted(skip)))
 
     if args.dry_run:
         print("would poll:", ", ".join(pending) if pending else "(nothing due)")
