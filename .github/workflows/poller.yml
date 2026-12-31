@@ -1,8 +1,8 @@
 # Weekly citation poller.
 #
-# poller.py decides what is due (each source has its own adaptive interval), so
-# most days it finds little or nothing due and exits in seconds. When something
-# ran, the updated store and exports are committed back to main.
+# poller.py decides what is due (each source has its own adaptive interval, from
+# 3 to 90 days), so a weekly run polls only the sources due by then. When
+# something ran, the updated store and exports are committed back to main.
 #
 # State lives in citations.db, which is committed: each runner starts empty, and
 # actions/cache would evict it after 7 days unused.
