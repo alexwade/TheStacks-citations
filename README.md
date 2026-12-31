@@ -3,21 +3,20 @@
 Finds out who cites publications in The Stacks, and shows it on the page.
 
 The Stacks DOIs - Arcadia Science (`10.57844`) and Radial (`10.82153`) - are registered 
-with DataCite, which records that a publication exists but not who went on to cite
-it. No single citation index answers that: OpenAlex and OpenCitations read parsed
+with DataCite, which records that a publication exists. This projects exists to track *what papers*
+are citing (or mentioning) papers in The Stacks. OpenAlex and OpenCitations read parsed
 reference lists, Europe PMC matches DOIs anywhere in full text, the Make Data
-Count Data Citation Corpus text mines data mentions, and Google Scholar sees
-things none of them do (but has no API). Of the 118 distinct citation edges
-currently held, **76 are reported by exactly one source** — so this harvests
+Count Data Citation Corpus mines for dataset mentions, and Google Scholar tracks specific HTML 
+<META> tags do (but also has no API). Of the current distinct citation edges
+currently held, **many reported by exactly one source** — so this service harvests
 all of them, keeps a single deduplicated store with provenance per source, and 
-publishes a static JSON feed that a small JavaScript widget that can be used to render a 
+publishes a static JSON feed that a small JavaScript widget that could be used to render a 
 *"Show citing publications"* on a The Stacks page.
 
-Two things to note:  **Counting DOIs is not counting
-works** — one paper can be cited by a bioRxiv preprint, a journal article and
-three eLife reviewed-preprint versions that are all versions of the same *Work*, 
-and one The Stacks pub can be cited under any of its version DOIs — so, edges 
-are clustered into **works** before anything is counted or displayed. 
+Two things to note:  **Counting DOIs is not counting works** — one paper can be cited by a 
+bioRxiv preprint, a journal article and three eLife reviewed-preprint versions that are all 
+versions of the same *Work*,  and one The Stacks pub can be cited under any of its version DOIs.
+So, edges  are clustered into **works** before anything is counted or displayed. 
 
 `poller.py` is the cron entry point: it checks DataCite for newly registered publications, 
 polls the sources whose turn has come — each on an interval that contracts when it yields 
